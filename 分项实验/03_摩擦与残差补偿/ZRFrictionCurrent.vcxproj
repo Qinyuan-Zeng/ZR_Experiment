@@ -9,6 +9,10 @@
       <Configuration>Release</Configuration>
       <Platform>x64</Platform>
     </ProjectConfiguration>
+    <ProjectConfiguration Include="TurnProbe|x64">
+      <Configuration>TurnProbe</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
@@ -26,11 +30,12 @@
   <PropertyGroup Condition="'$(Configuration)'=='Debug'" Label="Configuration">
     <UseDebugLibraries>true</UseDebugLibraries>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)'=='Release'" Label="Configuration">
+  <PropertyGroup Condition="'$(Configuration)'=='Release' Or '$(Configuration)'=='TurnProbe'" Label="Configuration">
     <UseDebugLibraries>false</UseDebugLibraries>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
   <PropertyGroup>
+    <EntryPoint Condition="'$(EntryPoint)'=='' And '$(Configuration)'=='TurnProbe'">turn_probe_menu</EntryPoint>
     <EntryPoint Condition="'$(EntryPoint)'==''">a0_scan</EntryPoint>
     <OutDir>$(ProjectDir)bin\$(Platform)\$(Configuration)\$(EntryPoint)\</OutDir>
     <IntDir>$(ProjectDir)obj\$(Platform)\$(Configuration)\$(EntryPoint)\</IntDir>
@@ -59,10 +64,16 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="..\01_位置相关空载电流辨识\src\stage1.cpp">
-      <ExcludedFromBuild Condition="'$(EntryPoint)'=='b1_scan' Or '$(EntryPoint)'=='c_scan' Or '$(EntryPoint)'=='d_hold' Or '$(EntryPoint)'=='supplement_scan' Or '$(EntryPoint)'=='e_scan' Or '$(EntryPoint)'=='turn_probe'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(EntryPoint)'=='b1_scan' Or '$(EntryPoint)'=='c_scan' Or '$(EntryPoint)'=='d_hold' Or '$(EntryPoint)'=='supplement_scan' Or '$(EntryPoint)'=='e_scan' Or '$(EntryPoint)'=='turn_probe' Or '$(EntryPoint)'=='turn_probe_menu' Or '$(EntryPoint)'=='turn_probe_diag'">true</ExcludedFromBuild>
     </ClCompile>
     <ClCompile Include="src\turn_probe.cpp">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='turn_probe'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="src\turn_probe_diag.cpp">
+      <ExcludedFromBuild Condition="'$(EntryPoint)'!='turn_probe_diag'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="src\turn_probe_menu.cpp">
+      <ExcludedFromBuild Condition="'$(EntryPoint)'!='turn_probe_menu'">true</ExcludedFromBuild>
     </ClCompile>
     <ClCompile Include="src\closeout_capture.cpp">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='supplement_scan' And '$(EntryPoint)'!='e_scan'">true</ExcludedFromBuild>
@@ -93,7 +104,7 @@
   <ItemGroup>
     <None Include="README.md" />
   </ItemGroup>
-  <Target Name="ValidateEntryPoint" BeforeTargets="PrepareForBuild" Condition="'$(EntryPoint)' != 'a0_scan' And '$(EntryPoint)' != 'a_scan' And '$(EntryPoint)' != 'b1_scan' And '$(EntryPoint)' != 'c_scan' And '$(EntryPoint)' != 'd_hold' And '$(EntryPoint)' != 'supplement_scan' And '$(EntryPoint)' != 'e_scan' And '$(EntryPoint)' != 'turn_probe'">
+  <Target Name="ValidateEntryPoint" BeforeTargets="PrepareForBuild" Condition="'$(EntryPoint)' != 'a0_scan' And '$(EntryPoint)' != 'a_scan' And '$(EntryPoint)' != 'b1_scan' And '$(EntryPoint)' != 'c_scan' And '$(EntryPoint)' != 'd_hold' And '$(EntryPoint)' != 'supplement_scan' And '$(EntryPoint)' != 'e_scan' And '$(EntryPoint)' != 'turn_probe' And '$(EntryPoint)' != 'turn_probe_menu' And '$(EntryPoint)' != 'turn_probe_diag'">
     <Error Text="Unknown EntryPoint: $(EntryPoint)" />
   </Target>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

@@ -149,7 +149,7 @@ bool capture(Recorder& card, Axis& motor, Guard& guard, const Limits& l,
     sdk << "phase,host_begin_us,host_end_us,encoder_pulse,velocity_pulse_ms,status,planner_pulse,"
            "planner_pos_card_ms,planner_vel_pulse_ms,planner_vel_card_ms,following_error_pulse,following_error_card_ms,"
            "rc_x,rc_v,rc_sts,rc_mode,rc_planner,rc_limits,rc_plan_x,rc_plan_v,rc_error\n";
-    batches << "column,type,host_begin_us,host_end_us,rc,capacity,count\n";
+    batches << "column,type,host_begin_us,host_end_us,count,rc,capacity\n";
     log << "schema=closeout_watch_v1\nslot_id=" << t.id
         << "\nstart_pulse=" << t.start() << "\ncore_period_ns=" << tickNs << '\n';
     bool started = false, complete = false;
