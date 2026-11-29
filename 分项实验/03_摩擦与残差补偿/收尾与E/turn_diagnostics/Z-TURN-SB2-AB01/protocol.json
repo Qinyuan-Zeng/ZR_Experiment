@@ -1,0 +1,149 @@
+{
+  "id": "Z-TURN-SB2-AB01",
+  "limits": {
+    "lo": 0,
+    "hi": 37000,
+    "reserve": 4000,
+    "follow": 500,
+    "stop": 0.99,
+    "response": 50
+  },
+  "table": 1,
+  "transfer_mm_s": 2,
+  "transfer_cap_mm_s": 5,
+  "scope": "LONG and SHIFT; SOFT if both offsets >=10 pulse",
+  "routes": {
+    "LONG": {
+      "knots": [
+        [
+          0.0,
+          18000.0,
+          0.0
+        ],
+        [
+          25.0,
+          17875.0,
+          -10.0
+        ],
+        [
+          300.0,
+          15125.0,
+          -10.0
+        ],
+        [
+          325.0,
+          15000.0,
+          0.0
+        ],
+        [
+          350.0,
+          15125.0,
+          10.0
+        ],
+        [
+          625.0,
+          17875.0,
+          10.0
+        ],
+        [
+          650.0,
+          18000.0,
+          0.0
+        ]
+      ],
+      "remaining_stop_margin_pulse": 6727.373737373737
+    },
+    "SHIFT": {
+      "knots": [
+        [
+          0.0,
+          18000.0,
+          0.0
+        ],
+        [
+          25.0,
+          17875.0,
+          -10.0
+        ],
+        [
+          200.0,
+          16125.0,
+          -10.0
+        ],
+        [
+          225.0,
+          16000.0,
+          0.0
+        ],
+        [
+          250.0,
+          16125.0,
+          10.0
+        ],
+        [
+          425.0,
+          17875.0,
+          10.0
+        ],
+        [
+          450.0,
+          18000.0,
+          0.0
+        ]
+      ],
+      "remaining_stop_margin_pulse": 7727.373737373737
+    },
+    "SOFT": {
+      "knots": [
+        [
+          0.0,
+          17000.0,
+          0.0
+        ],
+        [
+          33.333333333333336,
+          16833.333333333332,
+          -10.0
+        ],
+        [
+          200.0,
+          15166.666666666666,
+          -10.0
+        ],
+        [
+          233.33333333333331,
+          15000.0,
+          0.0
+        ],
+        [
+          266.66666666666663,
+          15166.666666666666,
+          10.0
+        ],
+        [
+          433.33333333333326,
+          16833.333333333332,
+          10.0
+        ],
+        [
+          466.66666666666663,
+          17000.0,
+          0.0
+        ]
+      ],
+      "remaining_stop_margin_pulse": 6727.373737373737
+    }
+  },
+  "code": {
+    "ZRFrictionCurrent.exe": "5bec22c1338396de04606d2a72a270499c4dc13e1894cbc864e8ac00059bb525",
+    "gts.dll": "e06871528fbcb9c94495745adce75cc28e1a200cd2c20dee36f38f04ceb144ed",
+    "turn_probe_variants.cpp": "c1a6d01fd8e7ab90eb5e6b79bc201b08c885c531103c01a60f389bd195cf31cd",
+    "run_sb2_variants.py": "ac3223bea8116073fe3bdd60d3621a5b30a222e83096c30ad38a1af8df0f2e88",
+    "turn_probe_diag.cpp": "d372f04b7a1503effbe48328b3718e3c552591da11392589f8d6f1f7edaef234",
+    "turn_probe.py": "fd62bbf16e35aca3a37f8081bffe3f131fddb8edd17e770e20628fbdd92941b7",
+    "turn_diagnostic.py": "20ac9b26db1893c07da88dd17a2eb2d8c5d271b5da45b57ad6622286a4fb943c",
+    "matched_batch.hpp": "9789bdcae5609cca26128058d1727977a629d43c10ea292d5a27de9ef505d338",
+    "matched_motion.hpp": "e4d5f9e41342dd369f4856c0f57dc2a98fc72fbf68f6cf1191d40fcff91875a4",
+    "watch_capture.hpp": "710c264963f8402b1d4b013038a843a1da804460ceeec45975c17d2214aa690d"
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "planner_min_pulse": 15000.0,
+    "encoder_min_pulse": 15011.0,
+    "offset_pulse": 11.0,
+    "encoder_at_planner_apex_pulse": 15011.0,
+    "planner_at_encoder_apex_pulse": 15000.060485839844,
+    "encoder_apex_ms": 324.35,
+    "measured_p95_speed_mm_s": [
+      10.184999999999999,
+      10.1
+    ],
+    "sign_bracket_ms": 15.0,
+    "route": "LONG",
+    "target_pulse": 15000,
+    "frames": 53596,
+    "state": "diagnostic_only",
+    "position_within_10_pulse": false
+  },
+  {
+    "planner_min_pulse": 16000.0,
+    "encoder_min_pulse": 16011.0,
+    "offset_pulse": 11.0,
+    "encoder_at_planner_apex_pulse": 16011.0,
+    "planner_at_encoder_apex_pulse": 16000.220489501951,
+    "encoder_apex_ms": 223.85000000000002,
+    "measured_p95_speed_mm_s": [
+      10.184999999999999,
+      10.0
+    ],
+    "sign_bracket_ms": 15.0,
+    "route": "SHIFT",
+    "target_pulse": 16000,
+    "frames": 50143,
+    "state": "diagnostic_only",
+    "position_within_10_pulse": false
+  },
+  {
+    "planner_min_pulse": 15000.000030517578,
+    "encoder_min_pulse": 15007.0,
+    "offset_pulse": 7.0,
+    "encoder_at_planner_apex_pulse": 15007.0,
+    "planner_at_encoder_apex_pulse": 15000.092041015623,
+    "encoder_apex_ms": 232.45000000000002,
+    "measured_p95_speed_mm_s": [
+      10.1,
+      10.1
+    ],
+    "sign_bracket_ms": 15.0,
+    "route": "SOFT",
+    "target_pulse": 15000,
+    "frames": 51013,
+    "state": "diagnostic_only",
+    "position_within_10_pulse": true
+  }
+]

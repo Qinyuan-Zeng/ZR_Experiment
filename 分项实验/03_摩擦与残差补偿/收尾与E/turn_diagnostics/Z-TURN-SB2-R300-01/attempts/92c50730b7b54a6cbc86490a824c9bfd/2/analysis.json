@@ -1,0 +1,30 @@
+{
+  "planner_min_pulse": 15000.000030517578,
+  "encoder_min_pulse": 15012.0,
+  "offset_pulse": 12.0,
+  "encoder_at_planner_apex_pulse": 15012.0,
+  "planner_at_encoder_apex_pulse": 15000.035034179688,
+  "encoder_apex_ms": 232.75,
+  "measured_p95_speed_mm_s": [
+    10.1,
+    10.1
+  ],
+  "sign_bracket_ms": 15.0,
+  "route": "SOFT",
+  "target_pulse": 15000,
+  "frames": 50470,
+  "state": "diagnostic_only",
+  "position_within_10_pulse": false,
+  "repeat": 2,
+  "post_pulse": 17001.0,
+  "evidence": {
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "limits.txt": "b8397a6a5d4488a7e10d89a8f22b165e096b593ddd1a5ddcbc2847cae4b88a23",
+    "native.txt": "3e2fe769b2966003a870007162a88d8f4233269d385dbbf9f247f32dd1317321",
+    "post.txt": "d2e0c63f3d278dc8b78a8e01e79b7adae7339b0a0d0cfa1446961b0ff30a0660",
+    "pre.txt": "d2e0c63f3d278dc8b78a8e01e79b7adae7339b0a0d0cfa1446961b0ff30a0660",
+    "sdk_velocity.csv": "720a9f3086f1c2ac3efc7d59a0b39037fc5669c1df0c46e9d9b2c6ebaa93fd9b",
+    "watch.csv": "f3bb4d1c895720b10dc7185b92182fb3ed7654401c784ace5a2fcf40912fcebd",
+    "watch_batches.csv": "12831c574f9fda85bc2d56c45864696b007dccdad797bd221ba46f0ec29177f0"
+  }
+}
