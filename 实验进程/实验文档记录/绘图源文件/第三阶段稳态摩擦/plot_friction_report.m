@@ -1,5 +1,7 @@
-function plot_friction_report(waveformOnly)
+function plot_friction_report(waveformOnly,fitOnly,validationOnly)
 if nargin==0, waveformOnly=false; end
+if nargin<2, fitOnly=false; end
+if nargin<3, validationOnly=false; end
 out=fileparts(mfilename('fullpath'));
 root=fullfile(out,'..','..','..','..');
 base=fullfile(root,'分项实验','03_摩擦与残差补偿');
@@ -10,6 +12,7 @@ z=readtable(fullfile(folder,'profiles.csv'),TextType='string');
 models=jsondecode(fileread(fullfile(base,'manifest','formal_a',id,'models_frozen.json')));
 blue=[0 .447 .741]; orange=[.85 .325 .098]; gray=[.35 .35 .35];
 colors=[blue;orange];
+if ~fitOnly && ~validationOnly
 pair=p(p.pair=="R1-V20000",:);
 raw=readtable(fullfile(base,'data','raw',pair.session+".csv"),TextType='string');
 f=canvas(2,1,500);
@@ -73,7 +76,11 @@ end
 plot(a,v,mean(M,2),'k-',LineWidth=2,DisplayName='五轮均值');
 xlabel(a,'指令速度幅值（脉冲/s）',FontName='SimSun');leg(a);
 finish(f,'15_speed_repeats');
-for validation=[false true]
+end
+validationModes=[false true];
+if fitOnly, validationModes=false; end
+if validationOnly, validationModes=true; end
+for validation=validationModes
     f=canvas(2,1+validation,410+160*validation);
     for j=1:2
         a=tile('摩擦电流（mA）',pick(j,'(a) 正向','(b) 反向'));
@@ -83,9 +90,19 @@ for validation=[false true]
         [G,nominal]=findgroups(q.speed);
         speed=splitapply(@mean,abs(q.(vf)),G);
         y=splitapply(@mean,1.2*q.(yf),G);
-        low=splitapply(@min,1.2*q.(yf),G);
-        high=splitapply(@max,1.2*q.(yf),G);
-        errorbar(a,speed,y,y-low,high-y,'-o',Color=blue,MarkerSize=3,LineWidth=1.1,DisplayName='实测均值及范围');
+        if validation
+            plot(a,speed,y,'-o',Color=blue,MarkerSize=3.5,LineWidth=1.3,DisplayName='实测位置均值');
+        else
+            for roundNumber=1:4
+                rows=q(q.round==roundNumber,:);
+                groups=findgroups(rows.speed);
+                roundSpeed=splitapply(@mean,abs(rows.(vf)),groups);
+                roundCurrent=splitapply(@mean,1.2*rows.(yf),groups);
+                line=plot(a,roundSpeed,roundCurrent,'-',Color=[.56 .73 .84],LineWidth=.85,DisplayName='各轮均值');
+                if roundNumber>1, line.HandleVisibility='off'; end
+            end
+            plot(a,speed,y,'o-',Color=blue,MarkerSize=3.5,LineWidth=1.5,DisplayName='四轮均值');
+        end
         branch=pick(j,'x1','x_1');
         names=fieldnames(models.models.F1);
         branch=names{j};
