@@ -1,0 +1,22 @@
+{
+  "id": "Z-TURN-PROBE-SB-2-D01",
+  "route": "SB-2",
+  "table": 1,
+  "limits": {
+    "lo": 0.0,
+    "hi": 37000.0,
+    "reserve": 4000.0,
+    "follow": 500.0,
+    "stop": 0.99,
+    "response": 50.0
+  },
+  "code": {
+    "ZRFrictionCurrent.exe": "7de5fe670a275d5487a9295765ff1ea79125baf5d91ee66f883fae04aa4c261f",
+    "gts.dll": "e06871528fbcb9c94495745adce75cc28e1a200cd2c20dee36f38f04ceb144ed",
+    "turn_probe_diag.cpp": "d372f04b7a1503effbe48328b3718e3c552591da11392589f8d6f1f7edaef234",
+    "turn_diagnostic.py": "20ac9b26db1893c07da88dd17a2eb2d8c5d271b5da45b57ad6622286a4fb943c",
+    "turn_probe.py": "fd62bbf16e35aca3a37f8081bffe3f131fddb8edd17e770e20628fbdd92941b7"
+  },
+  "source_protocol_sha": "0753af07560618fb16fe1cb469cbbd9c30e932d5bf43650013f54094f3030f87",
+  "purpose": "Same trajectory, extra Watch channels only"
+}

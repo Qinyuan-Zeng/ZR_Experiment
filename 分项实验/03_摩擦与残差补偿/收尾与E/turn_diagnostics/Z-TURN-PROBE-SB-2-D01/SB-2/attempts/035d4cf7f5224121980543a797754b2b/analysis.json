@@ -1,0 +1,27 @@
+{
+  "planner_apex_pulse": 15000.0,
+  "feedback_at_planner_apex_pulse": 15010.0,
+  "actual_apex_pulse": 15010.0,
+  "planner_at_actual_apex_pulse": 15000.241989135742,
+  "planned_apex_ms": 224.9,
+  "actual_apex_ms": 223.8,
+  "planner_to_target_pulse": 0.0,
+  "actual_to_target_pulse": 10.0,
+  "feedback_minus_plan_at_planner_apex_pulse": 10.0,
+  "feedback_minus_plan_at_actual_apex_pulse": 9.758010864257812,
+  "original_apex_pass": true,
+  "route": "SB-2",
+  "frames": 49983,
+  "state": "diagnostic_only",
+  "planner_velocity_apex_watch": -0.00048828125,
+  "inputs": {
+    "native.txt": "ce977968844102eff5b9ce0338b7007c60e0e612adbf186fea2298dfe1ca748d",
+    "watch.csv": "a51b23651146dfe936f4e52a1f41b5405c63a6edb097bafbde52656562978a0a",
+    "sdk_velocity.csv": "31e6bd854d2e36cb56c3039720dc319bc7ee129cd0d66763ca0123fa33cacea7",
+    "watch_batches.csv": "df94790758f86e3ce3bc2388b3de55ff9fcac0f949790a2af65bb015e775fbc1",
+    "pre.txt": "76c4bfc33b0ada0b081384aedc7e08ad059ffeb42b392a1987926eee43ddc17b",
+    "post.txt": "76c4bfc33b0ada0b081384aedc7e08ad059ffeb42b392a1987926eee43ddc17b",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "limits.txt": "83fa185c4e375cf743480868f79c36e46ecd7b0941ea2e95dc4fb9776ab07278"
+  }
+}

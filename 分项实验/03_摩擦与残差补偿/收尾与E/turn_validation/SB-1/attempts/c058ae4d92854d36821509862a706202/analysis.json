@@ -1,0 +1,31 @@
+{
+  "route": "SB-1",
+  "frames": 49948,
+  "apex_frame": 25131,
+  "apex_pulse": 16992,
+  "planned_turn_ms": 225.0,
+  "observed_apex_ms": 225.0,
+  "reference_bracket_ms": 15.0,
+  "sdk_velocity_good_rows": 167,
+  "sdk_velocity_unique_values": 3,
+  "sdk_velocity_clock_distinct": 167,
+  "sdk_host_poll_p95_ms": 16.1035,
+  "achieved_p95_speed_mm_s": [
+    10.1,
+    10.1
+  ],
+  "planner_restored": true,
+  "state": "engineering_capture_checked",
+  "inputs": {
+    "native.txt": "00b103b923ba848446ec1d69584a86eea1f0ea72f368f2345730b62d4403468a",
+    "watch.csv": "b51d466ce70a034e6bd74d7a846c6b0c2ccaa12edd393547a9f429915bcf2076",
+    "sdk_velocity.csv": "aa6b204877deb6a3008c3a87503fb99dcc2dd4865706d579510544916a9a1c6b",
+    "watch_batches.csv": "8aa042d2df4fd91a457d443b40f2d7df3f9b59f813710c7628b24b5fddbeec9b",
+    "pre.txt": "29969146569182a0b46b6d5715fedc57cc68145bb74425ec5dce06f22d0e71c5",
+    "post.txt": "c8c999032fb8145895733ea0f65a0193fc2fc3cd61d692700d2c689050ff923e",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "limits.txt": "83fa185c4e375cf743480868f79c36e46ecd7b0941ea2e95dc4fb9776ab07278"
+  },
+  "recovery_script_sha256": "97b71466aed7eec7d0bea615b4152c3aeff91c11c770b19894da4d3a52f0d45c",
+  "recovery": "Shared Watch writer serialized count, rc, unavailable under legacy rc, capacity, count header. Fields verified against native GTN_ReadWatch return codes and stopped.time. Native files unchanged."
+}
