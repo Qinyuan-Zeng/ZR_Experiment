@@ -1,0 +1,6 @@
+GTN_OpenCard.rc=0
+GTN_GetVersionEx.rc=0
+firmware=100
+GTN_PrfTrap.rc=0
+GTN_Close.rc=0
+outcome=TRAP_restored_without_motion
