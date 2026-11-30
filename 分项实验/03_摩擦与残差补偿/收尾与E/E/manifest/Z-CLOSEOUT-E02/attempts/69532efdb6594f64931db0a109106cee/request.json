@@ -1,0 +1,27 @@
+{
+  "slot": {
+    "id": "E1-S2-R2",
+    "family": "E1",
+    "positions": [
+      11000,
+      19000
+    ],
+    "speed": [
+      18
+    ],
+    "acc": [
+      500
+    ],
+    "dec": [
+      500
+    ],
+    "hold_ms": [
+      6000
+    ],
+    "session": 2,
+    "repeat": 2,
+    "mirror": false
+  },
+  "session": "Z-E-20261130-S2",
+  "protocol_sha256": "73400168a491d5406e18645500573512462b93506b1cef408502c8bc5d4214c6"
+}

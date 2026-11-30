@@ -1,0 +1,29 @@
+{
+  "id": "E2-S2-R3",
+  "session": "Z-E-20261130-S2",
+  "route": "E2-mirror",
+  "pvt": true,
+  "apex_pulse": 10529.0,
+  "frames": 98438,
+  "prefix": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366",
+  "inputs": {
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\after_transfer.txt": "2af7d66a6a2002c8130f93c02c97d40022170ef4b7773ad4ac4465fb20244f35",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\before_transfer.txt": "7314c5d7652d9f28f418b72c246ad8470f726dc08bf5b43db4260ce2a013fe4e",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\before_transfer_initial_rejected.txt": "910a5f9f717eb69f2ce24fa64a301cea9209483a45f2e7e2ebf6e8a515086f59",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\before_transfer_recheck_1.txt": "7314c5d7652d9f28f418b72c246ad8470f726dc08bf5b43db4260ce2a013fe4e",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\before_transfer_recheck_2.txt": "7314c5d7652d9f28f418b72c246ad8470f726dc08bf5b43db4260ce2a013fe4e",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\before_transfer_recheck_3.txt": "7314c5d7652d9f28f418b72c246ad8470f726dc08bf5b43db4260ce2a013fe4e",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\limits.txt": "83fa185c4e375cf743480868f79c36e46ecd7b0941ea2e95dc4fb9776ab07278",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\native.txt": "12de9c862c4401219046c211f4a9520be5c747bb7633cecddeab936d797dc180",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\post.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\pre.txt": "2af7d66a6a2002c8130f93c02c97d40022170ef4b7773ad4ac4465fb20244f35",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\request.json": "765f63a9def616321bec12072687de9beac685595eb55797393b4dd19b70c9d7",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\sdk_velocity.csv": "53a80cdd2b0cb2c27957330296670b528c2bbd2a085e23f6c5706d953d7817b9",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\transfer.txt": "7069b27e79109f0a4dd2364d87073b9e4bd5e4281419216f43d7a9cefe91e102",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\transfer_exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\transfer_sdk.csv": "d6548135d3a75b4a96e7d4d1a555cda1a935d0190d9f09867c0ce05b2ce85606",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\watch.csv": "032bde548d1e57e0c0b49db605a6ffbf5d9741540547af347e30ad709cbae9cb",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\attempts\\fbf301e3b6df4d00bfdfcdd6ea5b7366\\watch_batches.csv": "8442fc16151c660bff4c54193ac7db0f3552dccecd5d315f6f9da79154744779"
+  }
+}
