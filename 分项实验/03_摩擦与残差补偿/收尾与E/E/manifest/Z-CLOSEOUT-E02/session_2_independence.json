@@ -1,0 +1,6 @@
+{
+  "protocol": "Z-CLOSEOUT-E02",
+  "session": "Z-E-20261130-S2",
+  "attestation": "已分开开机并独立就绪，授权第二会话",
+  "completed_slots": 12
+}
