@@ -1,0 +1,86 @@
+{
+  "accepted": [
+    {
+      "id": "S2-12000-V7500-R3",
+      "session": 2,
+      "target": 12000,
+      "start": 8000,
+      "sign": 1,
+      "speed": 7.5,
+      "role": "fit",
+      "repeat": 3,
+      "measured_speed_mm_s": 7.6,
+      "arrival_pulse": 11995.0,
+      "frames": 152352,
+      "watch_period_us": 50.0,
+      "arrival_to_hold_end_ms": 6008.15,
+      "guaranteed_hold_ms": 6007.3,
+      "inputs": {
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202014-25fab718da3d/S2-12000-V7500-R3.txt": "733ff60cb404ba4547a2210fec1cc647f18b98fbcc608560e4f676860b1974fe",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202014-25fab718da3d/S2-12000-V7500-R3.csv": "72f5ae72b389170f0f4a74c95402af818213b411e0925f7ca22a9b4412aa7d59",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202014-25fab718da3d/S2-12000-V7500-R3.sdk.csv": "5617dc15a523652b994ca4d3d884749d9131f51266fa950c278874331f22cb06",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202014-25fab718da3d/S2-12000-V7500-R3.batches.csv": "2d5726f784ded6b90f35a1c15787eb63421adcafe3f8a93ba301a7b20d67881e"
+      },
+      "attempt": "20261130T202014-25fab718da3d",
+      "field_session": "Z-D-EXT-01-S2-20261130T201935"
+    },
+    {
+      "id": "S2-20000-V7500-R2",
+      "session": 2,
+      "target": 20000,
+      "start": 16000,
+      "sign": 1,
+      "speed": 7.5,
+      "role": "fit",
+      "repeat": 2,
+      "measured_speed_mm_s": 7.6,
+      "arrival_pulse": 19999.0,
+      "frames": 152582,
+      "watch_period_us": 50.0,
+      "arrival_to_hold_end_ms": 6014.1,
+      "guaranteed_hold_ms": 6013.4,
+      "inputs": {
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202014-25fab718da3d/S2-20000-V7500-R2.txt": "e03bb3b353ff69abf81a643c666c859e45d3f0ba8ae7c6fa82a1b7ec729fdbaf",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202014-25fab718da3d/S2-20000-V7500-R2.csv": "c5e3cd8945b4048e0bba0ef47650d9995425d5f087fc4c386f920cf53de6346b",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202014-25fab718da3d/S2-20000-V7500-R2.sdk.csv": "0a9b3df6ad93d7e88f05d147ce45aa24ad1b0b3a504b697175e9d7408d2ad539",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202014-25fab718da3d/S2-20000-V7500-R2.batches.csv": "6b7ed35d792a4dd360320a13ed3dc8479d6485a92f822bc76cb6612867257dec"
+      },
+      "attempt": "20261130T202014-25fab718da3d",
+      "field_session": "Z-D-EXT-01-S2-20261130T201935"
+    },
+    {
+      "id": "S2-16000-V7500-R2",
+      "session": 2,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 7.5,
+      "role": "fit",
+      "repeat": 2,
+      "measured_speed_mm_s": 7.6,
+      "arrival_pulse": 15994.0,
+      "frames": 152240,
+      "watch_period_us": 50.0,
+      "arrival_to_hold_end_ms": 6004.8,
+      "guaranteed_hold_ms": 6004.2,
+      "inputs": {
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202014-25fab718da3d/S2-16000-V7500-R2.txt": "82f80d7a2d68da444df102d7b9f727ade807ee3cfb84da5d6132b31ecb10101e",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202014-25fab718da3d/S2-16000-V7500-R2.csv": "09998b3e2bf59b594d68370950139e045153e66229a184166181f933501e7085",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202014-25fab718da3d/S2-16000-V7500-R2.sdk.csv": "a98d755918d1bc7329e3bbc2bbaff97e721c2d5ffee813f0a3cec27c5466b3fa",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202014-25fab718da3d/S2-16000-V7500-R2.batches.csv": "c52b3eb6b97d3c50b638e6794f519bba1ac99d0f96e730c6061e5bcd0ea4eb91"
+      },
+      "attempt": "20261130T202014-25fab718da3d",
+      "field_session": "Z-D-EXT-01-S2-20261130T201935"
+    }
+  ],
+  "rejected": {},
+  "batch": {
+    "pre.txt": "edc9c028a96debe1088a6a07ce3d34b08accbf8faba1abc6ac57bf8ff75349c4",
+    "post.txt": "edc9c028a96debe1088a6a07ce3d34b08accbf8faba1abc6ac57bf8ff75349c4",
+    "request.json": "781bf99591f968f8a554d06d2ebd00fd603c0fb77a0ec80741a4c36ea114e0ac",
+    "request.txt": "eebf8f913ac738f674f84177a98a56e45d16f3922acb08d016091b02748def15",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "native.txt": "873eda368f75a2335bc666a091f36ee791acca3681f5ab28ea08e6d0a48cde24",
+    "console.txt": "f66437dbf214a398b1abf43d21f8eb154dbd6ed45a563461e99dbe2a1fd6e1ad"
+  }
+}
