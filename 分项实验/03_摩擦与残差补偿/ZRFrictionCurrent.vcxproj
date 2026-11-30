@@ -40,6 +40,8 @@
     <OutDir>$(ProjectDir)bin\$(Platform)\$(Configuration)\$(EntryPoint)\</OutDir>
     <IntDir>$(ProjectDir)obj\$(Platform)\$(Configuration)\$(EntryPoint)\</IntDir>
     <TargetName>ZRFrictionCurrent</TargetName>
+    <CloseoutPvtSource Condition="'$(CloseoutPvtSource)'==''">src\turn_probe_diag.cpp</CloseoutPvtSource>
+    <CloseoutCaptureSource Condition="'$(CloseoutCaptureSource)'==''">src\closeout_capture.cpp</CloseoutCaptureSource>
     <LocalDebuggerWorkingDirectory>$(OutDir)</LocalDebuggerWorkingDirectory>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
   </PropertyGroup>
@@ -69,7 +71,7 @@
     <ClCompile Include="src\turn_probe.cpp">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='turn_probe'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="src\turn_probe_diag.cpp">
+    <ClCompile Include="$(CloseoutPvtSource)">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='turn_probe_diag'">true</ExcludedFromBuild>
     </ClCompile>
     <ClCompile Include="src\turn_probe_variants.cpp">
@@ -78,7 +80,7 @@
     <ClCompile Include="src\turn_probe_menu.cpp">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='turn_probe_menu'">true</ExcludedFromBuild>
     </ClCompile>
-    <ClCompile Include="src\closeout_capture.cpp">
+    <ClCompile Include="$(CloseoutCaptureSource)">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='supplement_scan' And '$(EntryPoint)'!='e_scan'">true</ExcludedFromBuild>
     </ClCompile>
     <ClCompile Include="src\supplement_scan.cpp">
