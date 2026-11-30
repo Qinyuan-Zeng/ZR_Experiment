@@ -1,0 +1,29 @@
+{
+  "id": "R1-CN",
+  "terminal_speed_median": 12.0,
+  "apex_pulse": 21471.0,
+  "frames": 96330,
+  "terminal_travel_pulse": 4971.0,
+  "unit_fix_sha": "8d8f173e3ba434c022003b0adeb29055809dbaab4231071f755e3f0740f7c78e",
+  "hashes": {
+    "after_transfer.txt": "d10b3c030980b61619d21b3449b17a342f2a7aeb4e4e351ab3759255956132a7",
+    "before_transfer.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "limits.txt": "83fa185c4e375cf743480868f79c36e46ecd7b0941ea2e95dc4fb9776ab07278",
+    "native.txt": "cf457c09e0ea10270a1b3dfc4e1fb51e819107163e2f4f60f3fad1a49dea7b29",
+    "post.txt": "9c82e083e2f9a07023143a5b0e96e25d286ce20df7f31fadb63db254844fd7b8",
+    "post_recheck_1.txt": "1bae9b7e1c2746ccdc21db721379548968113d4abe254aeaed1d09040790bc47",
+    "post_recovery_verified_1.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "post_recovery_verified_2.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "post_recovery_verified_3.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "pre.txt": "d10b3c030980b61619d21b3449b17a342f2a7aeb4e4e351ab3759255956132a7",
+    "request.json": "6349a6fa162a962a31388de92b575c6dbabef73417588ef96e038b2a01890cbf",
+    "sdk_velocity.csv": "42dbf9320f2ce27e71ec5d3f69267181b5ffa6fba14f334bc77b58f28a6880a6",
+    "transfer.txt": "b66203388c625bcfbdda16edfba2130fd72d497f634b4ca065099659a25ea9d8",
+    "transfer_exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "transfer_sdk.csv": "a879d3f602d3e5fc929e4fe2da638d672e3e364913cd8dc20eff1ace5be22b54",
+    "watch.csv": "45d5b804d89267f19d4a5d1ad183d130b22bf6eadb1d49d479de7b1a9097228b",
+    "watch_batches.csv": "0d591b994e292d6c6a4cd502342fe1ca74e9d567ddad90a91a2b160c7c985ad0"
+  },
+  "recovery": "Three stationary checks passed; original native capture and rejected snapshot retained"
+}
