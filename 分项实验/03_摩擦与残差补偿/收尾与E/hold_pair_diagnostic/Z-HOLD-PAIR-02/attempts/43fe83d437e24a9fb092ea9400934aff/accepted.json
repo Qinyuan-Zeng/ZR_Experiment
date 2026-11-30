@@ -1,0 +1,33 @@
+{
+  "id": "R3-CP",
+  "terminal_speed_median": 12.0,
+  "apex_pulse": 11530.0,
+  "frames": 96347,
+  "terminal_travel_pulse": 4970.0,
+  "hashes": {
+    "after_transfer.txt": "2af7d66a6a2002c8130f93c02c97d40022170ef4b7773ad4ac4465fb20244f35",
+    "before_transfer.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "before_transfer_initial_rejected.txt": "1bae9b7e1c2746ccdc21db721379548968113d4abe254aeaed1d09040790bc47",
+    "before_transfer_verified_1.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "before_transfer_verified_2.txt": "4308e52bb592b93f133145ee7ba4688aa335fe68a4f68c044cfdb7ef69bce5d8",
+    "before_transfer_verified_3.txt": "4308e52bb592b93f133145ee7ba4688aa335fe68a4f68c044cfdb7ef69bce5d8",
+    "before_transfer_verified_4.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "before_transfer_verified_5.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "before_transfer_verified_6.txt": "1bae9b7e1c2746ccdc21db721379548968113d4abe254aeaed1d09040790bc47",
+    "before_transfer_verified_7.txt": "1bfa73d363c151a8038c898db1a40f99ddafa655b0a1257aa7689fe8dba1850b",
+    "before_transfer_verified_8.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "before_transfer_verified_9.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "limits.txt": "83fa185c4e375cf743480868f79c36e46ecd7b0941ea2e95dc4fb9776ab07278",
+    "native.txt": "9763a4a0ded1f72210353ca763585cccba0da1648fc65b3b3491bbf945b82f72",
+    "post.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "pre.txt": "2af7d66a6a2002c8130f93c02c97d40022170ef4b7773ad4ac4465fb20244f35",
+    "request.json": "20d042e1b7653295f2b39441567d287cc29875e762a13f0a1af4df5965a7f399",
+    "sdk_velocity.csv": "6037545f500af914697dd998039969bd6aa78e733bf5682c2ccad4f5f8f104f6",
+    "transfer.txt": "41b987075176d0024fcbaf75690e8b22ae9efe87f75a4497c966b211b7b13ffd",
+    "transfer_exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "transfer_sdk.csv": "a92fda4387940b5ec6438c6a50e6e63d10db5573144b2c26808559c69967be96",
+    "watch.csv": "aab05172d69bc144404dcb5b83046c580eacb9d27d28ca27f0d3cae145bac9e8",
+    "watch_batches.csv": "652f76e50093b230446e6f7734830f106c94d089af73670f8330a820520790eb"
+  }
+}
