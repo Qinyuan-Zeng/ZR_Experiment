@@ -1,0 +1,2 @@
+Type START to execute this batch: S1-R1-P1 none
+S1-R1-P4 closeout_continuous_hold_not_established

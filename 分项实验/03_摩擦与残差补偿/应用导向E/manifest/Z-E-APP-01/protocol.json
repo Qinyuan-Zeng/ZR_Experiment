@@ -1,0 +1,816 @@
+{
+  "id": "Z-E-APP-01",
+  "candidate": "T1",
+  "protected": {
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\02_等效惯性电流辨识\\include\\matched_batch.hpp": "9789bdcae5609cca26128058d1727977a629d43c10ea292d5a27de9ef505d338",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\02_等效惯性电流辨识\\include\\matched_motion.hpp": "e4d5f9e41342dd369f4856c0f57dc2a98fc72fbf68f6cf1191d40fcff91875a4",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\02_等效惯性电流辨识\\include\\watch_capture.hpp": "710c264963f8402b1d4b013038a843a1da804460ceeec45975c17d2214aa690d",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\src\\closeout_capture.cpp": "9f541b77bebee41454788cdc6fa7f6cf583ea541ed215df1f1effda2211ce7a5",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\frozen_replay.py": "8510b6189ec2d80fb4930fda108c5ff0c31788372b0f6dd40123120f25d2be4b",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\replay.py": "f71e1b10b28b8e0fc7c582e22bb0cc065a7b4be2c48a9fa7fb4b4707d054b186",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v1\\prepare_joint.py": "ef95d70172c2f1a6d08058fe0b183d18e77230dde7fa69cb4a2b056c9db15ee3",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v1\\train_joint.py": "c2ba7ec5b1d927999c10ddce5bb24e9b4655537fcd61ce4d6108061e289c7557",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v2_可行性\\compare.py": "5e8a6401e4b3a5a51063d67ce499a4644392ecd90974251d0493beebe56bd740",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v3_状态与时序\\common.py": "9a03324b62592e69be56eefe832a46dd0eefe15720490c4e6a952ee2bd22af61",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v3_状态与时序\\diagnostics.py": "27c86cc15e1fd132d6cc0f1996801e6b463ce7d0b44cb28d93c4cc2d2aa4f437",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v3_状态与时序\\state.py": "6398733a04c90ea60734e1cfe4caf9d3ef0d8f98ed605f57f71d8d3b8ec10586",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\protocol.json": "73400168a491d5406e18645500573512462b93506b1cef408502c8bc5d4214c6",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\设计封条.sha256": "0f942a296c591a0b5f600a3f56d81bcaafcc8af2ab744ba16c2ff2aafbeea807",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\点表.json": "042eff73c2120fda57c3f1c114dc588d8132bd50bfcef9d5a95fe3446cb678b1",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\新版E实验方案.md": "88c848be7b50acb8e918f0fe7c709cdd8ae37d2ecb605a208736504f088fdb52",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\run_app_e.py": "c5c792325685f4053ab3463d3a7a411b11f21538050f779b7473a6ccff058968",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\app_score.py": "aff5ce4f063288db841652361f685034aeea87f9b37b38c220abb4c968055af1",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\src\\app_e_scan.cpp": "ed4ef4ee16a82a8a6ae5eb83089e93b5e828e481a8aecbab6665223f445d0f3c",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\ZRFrictionCurrent.vcxproj": "ab2af2c5e06f1819085f8f23d5a9a599dd30dac858cd5bf965143a2ceed9e1a7",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\app_e_scan\\ZRFrictionCurrent.exe": "8efd8353a85fea06e3cd836c5eba3e9b23849ab75f6e09af352c12174cb3a839",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\app_e_scan\\gts.dll": "e06871528fbcb9c94495745adce75cc28e1a200cd2c20dee36f38f04ceb144ed",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v3_状态与时序\\results\\fit\\internal__S2__MLP__426.npz": "528e981f4e5070c1435ce455ceb8d79a334364baf028b48c019e31abb2726014",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\01_位置相关空载电流辨识\\models\\position_B_primary_v1.json": "e854bcf3816a68e2b3a3952936c7fb1ef970fb2979cdd947c788e3a75e49e195",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\02_等效惯性电流辨识\\results\\d\\Z-DP_20261126-095126_343_29884_summary.json": "ec6ed3bc189df8a7c5493ad750d876ed2e3a58389615b6fbab840c495e3e1907",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\manifest\\formal_a\\Z-AF-20261126-03\\models_frozen.json": "e13fab8c4f2cb1ff8d46a2fee3e731042138344fe1f1a81beeb645bdc7912030",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\B0\\audit_provenance.json": "503ba65d5da93325aa5e31813ee37a8fc7d012c53125f11d80c00f5d20f59257",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\controller.py": "29378338467d3ddea582e387d06669b6b025ba33ac119dca961393c4f3fd0c02",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\scripts\\a_formal.py": "0ca7b5942bb2009c1db33128dc6cb27a244f61ad5bf10eb01e6129c5c4e64579",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\scripts\\b1_run.py": "44fb6b2007b90cd84f5a79c131833105ee2bd5b2b4768ce84097e629e600a2fb"
+  },
+  "trials": [
+    {
+      "id": "S1-R1-P1",
+      "session": "S1",
+      "condition": "P1",
+      "round": 1,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        15500,
+        16500
+      ],
+      "speed": [
+        0.5
+      ],
+      "acc": [
+        20.0
+      ],
+      "dec": [
+        20.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S1-R1-P4",
+      "session": "S1",
+      "condition": "P4",
+      "round": 1,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        550.0
+      ],
+      "dec": [
+        550.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S1-R1-P6",
+      "session": "S1",
+      "condition": "P6",
+      "round": 1,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        13500,
+        18500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S1-R1-P2",
+      "session": "S1",
+      "condition": "P2",
+      "round": 1,
+      "batch": 2,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        6.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S1-R1-P7",
+      "session": "S1",
+      "condition": "P7",
+      "round": 1,
+      "batch": 2,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        4000
+      ]
+    },
+    {
+      "id": "S1-R1-P5",
+      "session": "S1",
+      "condition": "P5",
+      "round": 1,
+      "batch": 2,
+      "family": "APP",
+      "positions": [
+        13500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S1-R1-P8",
+      "session": "S1",
+      "condition": "P8",
+      "round": 1,
+      "batch": 3,
+      "family": "APP",
+      "positions": [
+        12500,
+        18500
+      ],
+      "speed": [
+        6.0
+      ],
+      "acc": [
+        550.0
+      ],
+      "dec": [
+        550.0
+      ],
+      "hold_ms": [
+        4000
+      ]
+    },
+    {
+      "id": "S1-R1-P3",
+      "session": "S1",
+      "condition": "P3",
+      "round": 1,
+      "batch": 3,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S1-R2-P8",
+      "session": "S1",
+      "condition": "P8",
+      "round": 2,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        12500,
+        18500
+      ],
+      "speed": [
+        6.0
+      ],
+      "acc": [
+        550.0
+      ],
+      "dec": [
+        550.0
+      ],
+      "hold_ms": [
+        4000
+      ]
+    },
+    {
+      "id": "S1-R2-P3",
+      "session": "S1",
+      "condition": "P3",
+      "round": 2,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S1-R2-P5",
+      "session": "S1",
+      "condition": "P5",
+      "round": 2,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        13500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S1-R2-P7",
+      "session": "S1",
+      "condition": "P7",
+      "round": 2,
+      "batch": 2,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        4000
+      ]
+    },
+    {
+      "id": "S1-R2-P1",
+      "session": "S1",
+      "condition": "P1",
+      "round": 2,
+      "batch": 2,
+      "family": "APP",
+      "positions": [
+        15500,
+        16500
+      ],
+      "speed": [
+        0.5
+      ],
+      "acc": [
+        20.0
+      ],
+      "dec": [
+        20.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S1-R2-P6",
+      "session": "S1",
+      "condition": "P6",
+      "round": 2,
+      "batch": 2,
+      "family": "APP",
+      "positions": [
+        13500,
+        18500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S1-R2-P4",
+      "session": "S1",
+      "condition": "P4",
+      "round": 2,
+      "batch": 3,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        550.0
+      ],
+      "dec": [
+        550.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S1-R2-P2",
+      "session": "S1",
+      "condition": "P2",
+      "round": 2,
+      "batch": 3,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        6.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S2-R1-P2",
+      "session": "S2",
+      "condition": "P2",
+      "round": 1,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        6.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S2-R1-P4",
+      "session": "S2",
+      "condition": "P4",
+      "round": 1,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        550.0
+      ],
+      "dec": [
+        550.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S2-R1-P6",
+      "session": "S2",
+      "condition": "P6",
+      "round": 1,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        13500,
+        18500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S2-R1-P1",
+      "session": "S2",
+      "condition": "P1",
+      "round": 1,
+      "batch": 2,
+      "family": "APP",
+      "positions": [
+        15500,
+        16500
+      ],
+      "speed": [
+        0.5
+      ],
+      "acc": [
+        20.0
+      ],
+      "dec": [
+        20.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S2-R1-P7",
+      "session": "S2",
+      "condition": "P7",
+      "round": 1,
+      "batch": 2,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        4000
+      ]
+    },
+    {
+      "id": "S2-R1-P5",
+      "session": "S2",
+      "condition": "P5",
+      "round": 1,
+      "batch": 2,
+      "family": "APP",
+      "positions": [
+        13500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S2-R1-P3",
+      "session": "S2",
+      "condition": "P3",
+      "round": 1,
+      "batch": 3,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S2-R1-P8",
+      "session": "S2",
+      "condition": "P8",
+      "round": 1,
+      "batch": 3,
+      "family": "APP",
+      "positions": [
+        12500,
+        18500
+      ],
+      "speed": [
+        6.0
+      ],
+      "acc": [
+        550.0
+      ],
+      "dec": [
+        550.0
+      ],
+      "hold_ms": [
+        4000
+      ]
+    },
+    {
+      "id": "S2-R2-P3",
+      "session": "S2",
+      "condition": "P3",
+      "round": 2,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S2-R2-P8",
+      "session": "S2",
+      "condition": "P8",
+      "round": 2,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        12500,
+        18500
+      ],
+      "speed": [
+        6.0
+      ],
+      "acc": [
+        550.0
+      ],
+      "dec": [
+        550.0
+      ],
+      "hold_ms": [
+        4000
+      ]
+    },
+    {
+      "id": "S2-R2-P5",
+      "session": "S2",
+      "condition": "P5",
+      "round": 2,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        13500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S2-R2-P7",
+      "session": "S2",
+      "condition": "P7",
+      "round": 2,
+      "batch": 2,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        4000
+      ]
+    },
+    {
+      "id": "S2-R2-P2",
+      "session": "S2",
+      "condition": "P2",
+      "round": 2,
+      "batch": 2,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        6.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S2-R2-P6",
+      "session": "S2",
+      "condition": "P6",
+      "round": 2,
+      "batch": 2,
+      "family": "APP",
+      "positions": [
+        13500,
+        18500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        450.0
+      ],
+      "dec": [
+        450.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S2-R2-P4",
+      "session": "S2",
+      "condition": "P4",
+      "round": 2,
+      "batch": 3,
+      "family": "APP",
+      "positions": [
+        11500,
+        16500
+      ],
+      "speed": [
+        12.0
+      ],
+      "acc": [
+        550.0
+      ],
+      "dec": [
+        550.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    },
+    {
+      "id": "S2-R2-P1",
+      "session": "S2",
+      "condition": "P1",
+      "round": 2,
+      "batch": 3,
+      "family": "APP",
+      "positions": [
+        15500,
+        16500
+      ],
+      "speed": [
+        0.5
+      ],
+      "acc": [
+        20.0
+      ],
+      "dec": [
+        20.0
+      ],
+      "hold_ms": [
+        2000
+      ]
+    }
+  ],
+  "limits": {
+    "lo": 0.0,
+    "hi": 37000.0,
+    "reserve": 4000.0,
+    "follow": 500.0,
+    "stop": 0.99,
+    "response": 50.0
+  },
+  "authorization": "现场操作者在本对话确认 S1 全部16条、Z 无接触位置伺服、R固定、现场有人、急停限位抱闸和停车余量；测量保护50000、转场保护5000 pulse/s",
+  "frozen_at": "2026-11-30T15:41:13.413371+08:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "S1-R2-P2",
+  "session": "Z-E-APP-01-S1-20261130T154113-8638ab51",
+  "prefix": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\data\\raw\\Z-E-APP-01\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\S1-R2-P2",
+  "inputs": {
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\data\\raw\\Z-E-APP-01\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\S1-R2-P2.csv": "72dac122ce377bdec24b9a5a54d15bad40161a0f8a4b571e425a711f0846f649",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\data\\raw\\Z-E-APP-01\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\S1-R2-P2.txt": "225621420a40227f759394a72599ca250bb647f9aae477b57088c126f9466657",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\data\\raw\\Z-E-APP-01\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\S1-R2-P2.sdk.csv": "9c73268c03951a529f5b3e0931ece2f5693fb2776d44d7374399658286b6ab20",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\data\\raw\\Z-E-APP-01\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\S1-R2-P2.batches.csv": "99fe97d3a3916358c8035e15a3d13c055cb44950c1ce6bf67e97e3fa44e75ae1",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\native.txt": "8bc0b6edc3faa39cdea42449cda5fc2f1480a965c2a90eb1d1aa066cea7f29e4",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\request.json": "e4b0723d0d134b5ddb718588e4cf86b7d2af5e6f43fda4de19d1a1736cf77a88",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\request.txt": "50d202269c61b057e3aeba8dc52319b04d718dd12974266d22dc26b6cb2cf35e",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\pre.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\post.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\post_check.json": "f77882ac233c5f891c9d240806cbc43e7f2640e81472e9ad8f164f73a7ef1b07",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\release.receipt": "fdc4f026c4cb83436d3e1d3dd58fccbe8aa886e8c3ffffe97c74e34f0a91ca62",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\data\\raw\\Z-E-APP-01\\20261130T155205-a271238e38aa475bb5bc2dcfae557fc7\\guard.csv": "26c7973f6a21b4ae9206709e52b880b7194f37459192a75f36f80aead0c53450"
+  }
+}

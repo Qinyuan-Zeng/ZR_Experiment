@@ -1,0 +1,239 @@
+{
+  "id": "Z-HOLD-PAIR-01",
+  "limits": {
+    "lo": 0.0,
+    "hi": 37000.0,
+    "reserve": 4000.0,
+    "follow": 500.0,
+    "stop": 0.99,
+    "response": 50.0
+  },
+  "table": 1,
+  "routes": {
+    "DP": {
+      "positions": [
+        11500,
+        16500
+      ],
+      "knots": [
+        [
+          0.0,
+          11500.0,
+          0.0
+        ],
+        [
+          30.0,
+          11680.0,
+          12.0
+        ],
+        [
+          416.6666666666667,
+          16320.0,
+          12.0
+        ],
+        [
+          446.6666666666667,
+          16500.0,
+          0.0
+        ]
+      ],
+      "direction": 1,
+      "history": "direct"
+    },
+    "CP": {
+      "positions": [
+        21500,
+        11500,
+        16500
+      ],
+      "knots": [
+        [
+          0.0,
+          21500.0,
+          0.0
+        ],
+        [
+          63.333333333333336,
+          20296.666666666668,
+          -38.0
+        ],
+        [
+          263.1578947368421,
+          12703.333333333334,
+          -38.0
+        ],
+        [
+          326.4912280701754,
+          11500.0,
+          0.0
+        ],
+        [
+          356.4912280701754,
+          11680.0,
+          12.0
+        ],
+        [
+          743.1578947368421,
+          16320.0,
+          12.0
+        ],
+        [
+          773.1578947368421,
+          16500.0,
+          0.0
+        ]
+      ],
+      "direction": 1,
+      "history": "continuous"
+    },
+    "DN": {
+      "positions": [
+        21500,
+        16500
+      ],
+      "knots": [
+        [
+          0.0,
+          21500.0,
+          0.0
+        ],
+        [
+          30.0,
+          21320.0,
+          -12.0
+        ],
+        [
+          416.6666666666667,
+          16680.0,
+          -12.0
+        ],
+        [
+          446.6666666666667,
+          16500.0,
+          0.0
+        ]
+      ],
+      "direction": -1,
+      "history": "direct"
+    },
+    "CN": {
+      "positions": [
+        11500,
+        21500,
+        16500
+      ],
+      "knots": [
+        [
+          0.0,
+          11500.0,
+          0.0
+        ],
+        [
+          63.333333333333336,
+          12703.333333333334,
+          38.0
+        ],
+        [
+          263.1578947368421,
+          20296.666666666668,
+          38.0
+        ],
+        [
+          326.4912280701754,
+          21500.0,
+          0.0
+        ],
+        [
+          356.4912280701754,
+          21320.0,
+          -12.0
+        ],
+        [
+          743.1578947368421,
+          16680.0,
+          -12.0
+        ],
+        [
+          773.1578947368421,
+          16500.0,
+          0.0
+        ]
+      ],
+      "direction": -1,
+      "history": "continuous"
+    }
+  },
+  "trials": [
+    {
+      "id": "R1-DP",
+      "block": 1,
+      "route": "DP"
+    },
+    {
+      "id": "R1-CN",
+      "block": 1,
+      "route": "CN"
+    },
+    {
+      "id": "R1-CP",
+      "block": 1,
+      "route": "CP"
+    },
+    {
+      "id": "R1-DN",
+      "block": 1,
+      "route": "DN"
+    },
+    {
+      "id": "R2-CP",
+      "block": 2,
+      "route": "CP"
+    },
+    {
+      "id": "R2-DN",
+      "block": 2,
+      "route": "DN"
+    },
+    {
+      "id": "R2-DP",
+      "block": 2,
+      "route": "DP"
+    },
+    {
+      "id": "R2-CN",
+      "block": 2,
+      "route": "CN"
+    },
+    {
+      "id": "R3-DN",
+      "block": 3,
+      "route": "DN"
+    },
+    {
+      "id": "R3-CP",
+      "block": 3,
+      "route": "CP"
+    },
+    {
+      "id": "R3-CN",
+      "block": 3,
+      "route": "CN"
+    },
+    {
+      "id": "R3-DP",
+      "block": 3,
+      "route": "DP"
+    }
+  ],
+  "candidate": "T1",
+  "protected": {
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\scripts\\run_hold_pair_pvt.py": "e84fbf82b2dd42205d41c56d06485b3c1eedbaa8cbe7a0843298affbd7234884",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\scripts\\build_hold_pair_pvt.ps1": "e6f648271c5c905869c03c61025fc9ff6ea30abf408d815d80b1c808d5042edf",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\hold_pair_pvt\\ZRFrictionCurrent.exe": "80aee02d0afb842720efdeb7697622ee2ed1283a68e8c25f4ec3a2a1f289a0bb",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\hold_pair_pvt\\gts.dll": "e06871528fbcb9c94495745adce75cc28e1a200cd2c20dee36f38f04ceb144ed",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\protocol.json": "73400168a491d5406e18645500573512462b93506b1cef408502c8bc5d4214c6",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\pvt_qualification\\Z-CLOSEOUT-PVT01\\supplement_selection\\selected.json": "583328cb8253d2616b41762bda7e07dc6f6b56ad5510de8e815703b392166c07",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\obj\\x64\\Release\\hold_pair_pvt\\hold_pair_pvt.cpp": "a80537b25f8082babb3456daae76e59acd6d128fa977ba4155300f064b984e9d",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\obj\\x64\\Release\\hold_pair_pvt\\pair_backend.cpp": "8c475fd152abc7d2a9fc61d5a91584c7b2d47513e8e377ec42f222500ecc99fd"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slots": [
+    {
+      "id": "S1-R2-P8",
+      "session": "S1",
+      "condition": "P8",
+      "round": 2,
+      "batch": 1,
+      "family": "APP",
+      "positions": [
+        12500,
+        18500
+      ],
+      "speed": [
+        6.0
+      ],
+      "acc": [
+        550.0
+      ],
+      "dec": [
+        550.0
+      ],
+      "hold_ms": [
+        4000
+      ]
+    }
+  ],
+  "session": "Z-E-APP-01-S1-20261130T154113-8638ab51",
+  "protocol_sha256": "7c52c9df5295d1fa15e8d20bd40ba59ef945ead0230e5bc7065d7093c4f2702f",
+  "requested_at": "2026-11-30T15:50:59.734016+08:00",
+  "authorization": "Operator authorized completion of all 16 S1 slots regardless of data-quality outcome. Existing safety conditions and frozen limits apply."
+}

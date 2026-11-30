@@ -1,0 +1,25 @@
+{
+  "id": "S1-R1-P6",
+  "session": "Z-E-APP-01-S1-20261130T154113-8638ab51",
+  "prefix": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\data\\raw\\Z-E-APP-01\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\S1-R1-P6",
+  "recovery": "Initial idle read had isolated nonzero velocity. Three independent checks and raw replay passed.",
+  "inputs": {
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\data\\raw\\Z-E-APP-01\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\S1-R1-P6.csv": "8e8c484f1921527306447049c28c53b5bb2ef29e88ae5f97ef5571fd146c731b",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\data\\raw\\Z-E-APP-01\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\S1-R1-P6.txt": "4cb108db760057009b082db287d3212d678558c8f15353e4f76e04b99370103d",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\data\\raw\\Z-E-APP-01\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\S1-R1-P6.sdk.csv": "68c7f3bc01210ae1b99ba818fc3f1f3b8b6e63b1cb34d0fcf0c96057017bf8b6",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\data\\raw\\Z-E-APP-01\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\S1-R1-P6.batches.csv": "9b91c1e8d2471b18408fe998d6eb2be181fdbea433c8cceabd7d41304b990ff9",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\data\\raw\\Z-E-APP-01\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\guard.csv": "963ff2b99177653710b8e46fc164602e3e8f93b0c6b97af46803be0d236efb43",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\post_recheck_1.txt": "c633efdb9ac1dafbec2ed0f2f60408373caf877ca081f7e2194be8db3320834a",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\post_recheck_2.txt": "c633efdb9ac1dafbec2ed0f2f60408373caf877ca081f7e2194be8db3320834a",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\post_recheck_3.txt": "c633efdb9ac1dafbec2ed0f2f60408373caf877ca081f7e2194be8db3320834a",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\native.txt": "d9c085cd2184762a700e810adf0d803a8a7d85b04036b363e8c0af734706c92b",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\request.json": "c4c5b27906c8b62eea45c4eaf44d16aeccc9948a44e877d1ea36fd05cdea7d73",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\request.txt": "7f151a94b1cafcc480983e9202fc38b171275d85fa9735d8efca469287d660a0",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\pre.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\post.txt": "43079312382adc3bc47d4e06b045ee033401fa069926bd72fad6828925f5980f",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\post_check.json": "e7f1330127508e3c1165ffb4bf9ae6ad5cfea38581787f8c2382762b073177ec",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\release.receipt": "fdc4f026c4cb83436d3e1d3dd58fccbe8aa886e8c3ffffe97c74e34f0a91ca62",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154828-75e3a2e57cf24337a91ac84490f14289\\console.txt": "579d0b21118d723ba83a7610072a0b78a5b1a5a74d8bef74ba534bab03d4d34e"
+  }
+}

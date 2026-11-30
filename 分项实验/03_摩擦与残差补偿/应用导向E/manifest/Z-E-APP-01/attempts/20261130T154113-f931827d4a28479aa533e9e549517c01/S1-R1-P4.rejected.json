@@ -1,0 +1,11 @@
+{
+  "id": "S1-R1-P4",
+  "reason": "Continuous HOLD exceeded the 10-pulse position span",
+  "observed_position_range": [
+    16490,
+    16501
+  ],
+  "max_host_gap_ms": 24.563,
+  "sdk_errors": 0,
+  "batch_postcheck": "passed"
+}

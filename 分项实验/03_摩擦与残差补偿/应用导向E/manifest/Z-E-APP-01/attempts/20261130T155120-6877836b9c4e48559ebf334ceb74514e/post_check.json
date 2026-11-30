@@ -1,0 +1,12 @@
+{
+  "session": "Z-E-APP-01-S1-20261130T154113-8638ab51",
+  "observed_at": "2026-11-30T15:51:27.593263+08:00",
+  "state_file": "post_recheck_3.txt",
+  "state_sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+  "initial_failed_state_sha256": "009b2f96fffd8b0485e06a7892eaa0e169f827ea15e39c07b93edc55f49ba3ec",
+  "verified_rechecks": {
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T155120-6877836b9c4e48559ebf334ceb74514e\\post_recheck_1.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T155120-6877836b9c4e48559ebf334ceb74514e\\post_recheck_2.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T155120-6877836b9c4e48559ebf334ceb74514e\\post_recheck_3.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+  }
+}

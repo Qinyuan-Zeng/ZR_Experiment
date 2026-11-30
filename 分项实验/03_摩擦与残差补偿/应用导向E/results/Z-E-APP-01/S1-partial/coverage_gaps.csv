@@ -1,0 +1,4 @@
+trial,phase,first_frame,end_frame_exclusive,duration_s
+S1-R1-P1,motion,20400,61600,2.06
+S1-R1-P1,startup,20400,20800,0.02
+S1-R1-P1,near_zero,20800,61600,2.04

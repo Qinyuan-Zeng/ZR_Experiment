@@ -1,0 +1,48 @@
+{
+  "planned": "S1",
+  "accepted": [
+    "S1-R1-P1"
+  ],
+  "pending": [
+    "S1-R1-P4",
+    "S1-R1-P6",
+    "S1-R1-P2",
+    "S1-R1-P7",
+    "S1-R1-P5",
+    "S1-R1-P8",
+    "S1-R1-P3",
+    "S1-R2-P8",
+    "S1-R2-P3",
+    "S1-R2-P5",
+    "S1-R2-P7",
+    "S1-R2-P1",
+    "S1-R2-P6",
+    "S1-R2-P4",
+    "S1-R2-P2"
+  ],
+  "independence": "unverified",
+  "formal_grade": null,
+  "partial_metrics_only": true,
+  "stopped_on": {
+    "id": "S1-R1-P4",
+    "reason": "closeout_continuous_hold_not_established",
+    "raw_tail_position_range": [
+      16490,
+      16501
+    ],
+    "sdk_position_range": [
+      16490,
+      16501
+    ],
+    "hold_begin_after_settled_s": [
+      0.0008,
+      1.5306000000000002
+    ],
+    "tail_after_last_hold_begin_s": 1.07775,
+    "max_host_gap_ms": 16.274,
+    "sdk_errors": 0,
+    "batch_postcheck": "passed",
+    "observed_at": "2026-11-30T15:45:33.954976+08:00"
+  },
+  "attempt": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\应用导向E\\manifest\\Z-E-APP-01\\attempts\\20261130T154525-0b2b1ddb3a0b456e92d4ca935990571d"
+}

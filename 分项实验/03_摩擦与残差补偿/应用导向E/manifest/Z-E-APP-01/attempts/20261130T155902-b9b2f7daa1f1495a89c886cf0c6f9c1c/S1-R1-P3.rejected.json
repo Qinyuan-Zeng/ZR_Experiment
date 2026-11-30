@@ -1,0 +1,12 @@
+{
+  "id": "S1-R1-P3",
+  "reason": "closeout_continuous_hold_not_established",
+  "target": 16500,
+  "encoder_range": [
+    16490,
+    16501
+  ],
+  "tail_duration_s": 2.61245,
+  "max_host_gap_ms": 17.169,
+  "postcheck": "passed"
+}

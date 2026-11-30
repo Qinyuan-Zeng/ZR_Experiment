@@ -1,0 +1,8 @@
+{
+  "candidate": "T1",
+  "trials": 12,
+  "primary_grade": "insufficient",
+  "primary_metrics_pass": false,
+  "primary_failures": 34,
+  "purpose_review_required": true
+}
