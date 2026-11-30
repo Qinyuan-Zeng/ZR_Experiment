@@ -1,0 +1,18 @@
+{
+  "id": "SA-R1-V40-D400",
+  "session": "Z-SAH-20261130-01",
+  "prefix": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\data\\raw\\Z-CLOSEOUT-S01\\3275cc335f71454db56645806d93ff6f\\SA-R1-V40-D400",
+  "inputs": {
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\data\\raw\\Z-CLOSEOUT-S01\\3275cc335f71454db56645806d93ff6f\\SA-R1-V40-D400.csv": "4ca9c19968d6a6385bc8f7eb64c1881865572a54a81d2ed03bd5c6edeae495d1",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\data\\raw\\Z-CLOSEOUT-S01\\3275cc335f71454db56645806d93ff6f\\SA-R1-V40-D400.txt": "49a257659394d88eaba75f0f10a609426369c60bf16a5754a666b8915ed40dff",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\data\\raw\\Z-CLOSEOUT-S01\\3275cc335f71454db56645806d93ff6f\\SA-R1-V40-D400.sdk.csv": "8880d006ec469465857fe8c1330c0ff274203677dc0aa7d4e2731538c795f116",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\data\\raw\\Z-CLOSEOUT-S01\\3275cc335f71454db56645806d93ff6f\\SA-R1-V40-D400.batches.csv": "4bcf752e6cb4f78d89013721be7950a69b9f1d25a557a92a00878452c4674df2",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\data\\raw\\Z-CLOSEOUT-S01\\3275cc335f71454db56645806d93ff6f\\guard.csv": "43211cc018669afcfe3af8a00915329ea4f51d5f4716c557ca72821945fe50f6",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\3275cc335f71454db56645806d93ff6f\\pre.txt": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\3275cc335f71454db56645806d93ff6f\\post.txt": "494bb25919eeb1cf0a756c2b83593f8070a6863ea6ff42ac58a51b61837cb566",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\3275cc335f71454db56645806d93ff6f\\request.json": "0ac14f3a472fbae9b4cae1898febf54d44455f7a882a4c48f5d9b203ede42798",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\3275cc335f71454db56645806d93ff6f\\request.txt": "81abd58cee4d1f70934e1ea8f5dfdabcf6a342415d97b8a5b06d5717270bf85b",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\3275cc335f71454db56645806d93ff6f\\exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\3275cc335f71454db56645806d93ff6f\\native.txt": "9b11cf5040398135c98cda8defc2a71da63c5ff77ecb5973202729a3ac159551"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "protocol": "Z-CLOSEOUT-S01",
+  "session": "Z-SAH-20261130-01",
+  "scopes": [
+    "SA",
+    "H"
+  ],
+  "authority": "User confirmed in chat: 签署现有规则并授权 S-A/H；确认空载无接触，授权从 15,670 pulse 转场并继续",
+  "observed_stationary_pulse": 15670.0,
+  "limits": {
+    "lo": 0,
+    "hi": 37000,
+    "reserve": 4000,
+    "follow": 500,
+    "stop": 0.99,
+    "response": 50
+  },
+  "notes": "No S-B or E motion within this authorization"
+}

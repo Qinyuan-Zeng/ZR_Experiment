@@ -1,0 +1,1129 @@
+{
+  "kind": "supplement",
+  "id": "Z-CLOSEOUT-S01",
+  "trials": [
+    {
+      "id": "SA-R1-V30-D400",
+      "family": "SA",
+      "positions": [
+        12000,
+        20000,
+        12000
+      ],
+      "speed": [
+        30,
+        30
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        400,
+        400
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 1
+    },
+    {
+      "id": "SA-R1-V30-D600",
+      "family": "SA",
+      "positions": [
+        20000,
+        12000,
+        20000
+      ],
+      "speed": [
+        30,
+        30
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        600,
+        600
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 1
+    },
+    {
+      "id": "SA-R1-V40-D400",
+      "family": "SA",
+      "positions": [
+        20000,
+        12000,
+        20000
+      ],
+      "speed": [
+        40,
+        40
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        400,
+        400
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 1
+    },
+    {
+      "id": "SA-R1-V40-D600",
+      "family": "SA",
+      "positions": [
+        12000,
+        20000,
+        12000
+      ],
+      "speed": [
+        40,
+        40
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        600,
+        600
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 1
+    },
+    {
+      "id": "SA-R2-V30-D400",
+      "family": "SA",
+      "positions": [
+        20000,
+        12000,
+        20000
+      ],
+      "speed": [
+        30,
+        30
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        400,
+        400
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 2
+    },
+    {
+      "id": "SA-R2-V30-D600",
+      "family": "SA",
+      "positions": [
+        12000,
+        20000,
+        12000
+      ],
+      "speed": [
+        30,
+        30
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        600,
+        600
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 2
+    },
+    {
+      "id": "SA-R2-V40-D400",
+      "family": "SA",
+      "positions": [
+        12000,
+        20000,
+        12000
+      ],
+      "speed": [
+        40,
+        40
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        400,
+        400
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 2
+    },
+    {
+      "id": "SA-R2-V40-D600",
+      "family": "SA",
+      "positions": [
+        20000,
+        12000,
+        20000
+      ],
+      "speed": [
+        40,
+        40
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        600,
+        600
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 2
+    },
+    {
+      "id": "SB-1",
+      "family": "SB",
+      "positions": [
+        15000,
+        17000,
+        15000
+      ],
+      "speed": [
+        10,
+        10
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        400,
+        400
+      ],
+      "hold_ms": [
+        0,
+        1000
+      ],
+      "repeat": 1
+    },
+    {
+      "id": "SB-2",
+      "family": "SB",
+      "positions": [
+        17000,
+        15000,
+        17000
+      ],
+      "speed": [
+        10,
+        10
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        400,
+        400
+      ],
+      "hold_ms": [
+        0,
+        1000
+      ],
+      "repeat": 1
+    },
+    {
+      "id": "H-R1-V2-P",
+      "family": "H",
+      "positions": [
+        12000,
+        16000
+      ],
+      "speed": [
+        2
+      ],
+      "acc": [
+        400
+      ],
+      "dec": [
+        400
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "repeat": 1
+    },
+    {
+      "id": "H-R1-V2-N",
+      "family": "H",
+      "positions": [
+        20000,
+        16000
+      ],
+      "speed": [
+        2
+      ],
+      "acc": [
+        400
+      ],
+      "dec": [
+        400
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "repeat": 1
+    },
+    {
+      "id": "H-R1-V5-P",
+      "family": "H",
+      "positions": [
+        12000,
+        16000
+      ],
+      "speed": [
+        5
+      ],
+      "acc": [
+        400
+      ],
+      "dec": [
+        400
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "repeat": 1
+    },
+    {
+      "id": "H-R1-V5-N",
+      "family": "H",
+      "positions": [
+        20000,
+        16000
+      ],
+      "speed": [
+        5
+      ],
+      "acc": [
+        400
+      ],
+      "dec": [
+        400
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "repeat": 1
+    },
+    {
+      "id": "H-R2-V2-P",
+      "family": "H",
+      "positions": [
+        12000,
+        16000
+      ],
+      "speed": [
+        2
+      ],
+      "acc": [
+        400
+      ],
+      "dec": [
+        400
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "repeat": 2
+    },
+    {
+      "id": "H-R2-V2-N",
+      "family": "H",
+      "positions": [
+        20000,
+        16000
+      ],
+      "speed": [
+        2
+      ],
+      "acc": [
+        400
+      ],
+      "dec": [
+        400
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "repeat": 2
+    },
+    {
+      "id": "H-R2-V5-P",
+      "family": "H",
+      "positions": [
+        12000,
+        16000
+      ],
+      "speed": [
+        5
+      ],
+      "acc": [
+        400
+      ],
+      "dec": [
+        400
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "repeat": 2
+    },
+    {
+      "id": "H-R2-V5-N",
+      "family": "H",
+      "positions": [
+        20000,
+        16000
+      ],
+      "speed": [
+        5
+      ],
+      "acc": [
+        400
+      ],
+      "dec": [
+        400
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "repeat": 2
+    }
+  ],
+  "e_reserved": [
+    {
+      "id": "E1-S1-R1",
+      "family": "E1",
+      "positions": [
+        11000,
+        19000
+      ],
+      "speed": [
+        18
+      ],
+      "acc": [
+        500
+      ],
+      "dec": [
+        500
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "session": 1,
+      "repeat": 1,
+      "mirror": false
+    },
+    {
+      "id": "E2-S1-R1",
+      "family": "E2",
+      "positions": [
+        10500,
+        21500,
+        15500
+      ],
+      "speed": [
+        38,
+        12
+      ],
+      "acc": [
+        600,
+        400
+      ],
+      "dec": [
+        600,
+        400
+      ],
+      "hold_ms": [
+        0,
+        3000
+      ],
+      "session": 1,
+      "repeat": 1,
+      "mirror": false
+    },
+    {
+      "id": "E3-S1-R1",
+      "family": "E3",
+      "positions": [
+        13000,
+        18500,
+        14500
+      ],
+      "speed": [
+        28,
+        3
+      ],
+      "acc": [
+        500,
+        400
+      ],
+      "dec": [
+        500,
+        400
+      ],
+      "hold_ms": [
+        350,
+        6000
+      ],
+      "session": 1,
+      "repeat": 1,
+      "mirror": false
+    },
+    {
+      "id": "E4-S1-R1",
+      "family": "E4",
+      "positions": [
+        11500,
+        16500,
+        20500
+      ],
+      "speed": [
+        32,
+        5
+      ],
+      "acc": [
+        400,
+        500
+      ],
+      "dec": [
+        400,
+        500
+      ],
+      "hold_ms": [
+        750,
+        6000
+      ],
+      "session": 1,
+      "repeat": 1,
+      "mirror": false
+    },
+    {
+      "id": "E2-S1-R2",
+      "family": "E2",
+      "positions": [
+        21500,
+        10500,
+        16500
+      ],
+      "speed": [
+        38,
+        12
+      ],
+      "acc": [
+        600,
+        400
+      ],
+      "dec": [
+        600,
+        400
+      ],
+      "hold_ms": [
+        0,
+        3000
+      ],
+      "session": 1,
+      "repeat": 2,
+      "mirror": true
+    },
+    {
+      "id": "E3-S1-R2",
+      "family": "E3",
+      "positions": [
+        19000,
+        13500,
+        17500
+      ],
+      "speed": [
+        28,
+        3
+      ],
+      "acc": [
+        500,
+        400
+      ],
+      "dec": [
+        500,
+        400
+      ],
+      "hold_ms": [
+        350,
+        6000
+      ],
+      "session": 1,
+      "repeat": 2,
+      "mirror": true
+    },
+    {
+      "id": "E4-S1-R2",
+      "family": "E4",
+      "positions": [
+        20500,
+        15500,
+        11500
+      ],
+      "speed": [
+        32,
+        5
+      ],
+      "acc": [
+        400,
+        500
+      ],
+      "dec": [
+        400,
+        500
+      ],
+      "hold_ms": [
+        750,
+        6000
+      ],
+      "session": 1,
+      "repeat": 2,
+      "mirror": true
+    },
+    {
+      "id": "E1-S1-R2",
+      "family": "E1",
+      "positions": [
+        21000,
+        13000
+      ],
+      "speed": [
+        18
+      ],
+      "acc": [
+        500
+      ],
+      "dec": [
+        500
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "session": 1,
+      "repeat": 2,
+      "mirror": true
+    },
+    {
+      "id": "E3-S1-R3",
+      "family": "E3",
+      "positions": [
+        13000,
+        18500,
+        14500
+      ],
+      "speed": [
+        28,
+        3
+      ],
+      "acc": [
+        500,
+        400
+      ],
+      "dec": [
+        500,
+        400
+      ],
+      "hold_ms": [
+        350,
+        6000
+      ],
+      "session": 1,
+      "repeat": 3,
+      "mirror": false
+    },
+    {
+      "id": "E4-S1-R3",
+      "family": "E4",
+      "positions": [
+        11500,
+        16500,
+        20500
+      ],
+      "speed": [
+        32,
+        5
+      ],
+      "acc": [
+        400,
+        500
+      ],
+      "dec": [
+        400,
+        500
+      ],
+      "hold_ms": [
+        750,
+        6000
+      ],
+      "session": 1,
+      "repeat": 3,
+      "mirror": false
+    },
+    {
+      "id": "E1-S1-R3",
+      "family": "E1",
+      "positions": [
+        11000,
+        19000
+      ],
+      "speed": [
+        18
+      ],
+      "acc": [
+        500
+      ],
+      "dec": [
+        500
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "session": 1,
+      "repeat": 3,
+      "mirror": false
+    },
+    {
+      "id": "E2-S1-R3",
+      "family": "E2",
+      "positions": [
+        10500,
+        21500,
+        15500
+      ],
+      "speed": [
+        38,
+        12
+      ],
+      "acc": [
+        600,
+        400
+      ],
+      "dec": [
+        600,
+        400
+      ],
+      "hold_ms": [
+        0,
+        3000
+      ],
+      "session": 1,
+      "repeat": 3,
+      "mirror": false
+    },
+    {
+      "id": "E2-S2-R1",
+      "family": "E2",
+      "positions": [
+        21500,
+        10500,
+        16500
+      ],
+      "speed": [
+        38,
+        12
+      ],
+      "acc": [
+        600,
+        400
+      ],
+      "dec": [
+        600,
+        400
+      ],
+      "hold_ms": [
+        0,
+        3000
+      ],
+      "session": 2,
+      "repeat": 1,
+      "mirror": true
+    },
+    {
+      "id": "E3-S2-R1",
+      "family": "E3",
+      "positions": [
+        19000,
+        13500,
+        17500
+      ],
+      "speed": [
+        28,
+        3
+      ],
+      "acc": [
+        500,
+        400
+      ],
+      "dec": [
+        500,
+        400
+      ],
+      "hold_ms": [
+        350,
+        6000
+      ],
+      "session": 2,
+      "repeat": 1,
+      "mirror": true
+    },
+    {
+      "id": "E4-S2-R1",
+      "family": "E4",
+      "positions": [
+        20500,
+        15500,
+        11500
+      ],
+      "speed": [
+        32,
+        5
+      ],
+      "acc": [
+        400,
+        500
+      ],
+      "dec": [
+        400,
+        500
+      ],
+      "hold_ms": [
+        750,
+        6000
+      ],
+      "session": 2,
+      "repeat": 1,
+      "mirror": true
+    },
+    {
+      "id": "E1-S2-R1",
+      "family": "E1",
+      "positions": [
+        21000,
+        13000
+      ],
+      "speed": [
+        18
+      ],
+      "acc": [
+        500
+      ],
+      "dec": [
+        500
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "session": 2,
+      "repeat": 1,
+      "mirror": true
+    },
+    {
+      "id": "E3-S2-R2",
+      "family": "E3",
+      "positions": [
+        13000,
+        18500,
+        14500
+      ],
+      "speed": [
+        28,
+        3
+      ],
+      "acc": [
+        500,
+        400
+      ],
+      "dec": [
+        500,
+        400
+      ],
+      "hold_ms": [
+        350,
+        6000
+      ],
+      "session": 2,
+      "repeat": 2,
+      "mirror": false
+    },
+    {
+      "id": "E4-S2-R2",
+      "family": "E4",
+      "positions": [
+        11500,
+        16500,
+        20500
+      ],
+      "speed": [
+        32,
+        5
+      ],
+      "acc": [
+        400,
+        500
+      ],
+      "dec": [
+        400,
+        500
+      ],
+      "hold_ms": [
+        750,
+        6000
+      ],
+      "session": 2,
+      "repeat": 2,
+      "mirror": false
+    },
+    {
+      "id": "E1-S2-R2",
+      "family": "E1",
+      "positions": [
+        11000,
+        19000
+      ],
+      "speed": [
+        18
+      ],
+      "acc": [
+        500
+      ],
+      "dec": [
+        500
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "session": 2,
+      "repeat": 2,
+      "mirror": false
+    },
+    {
+      "id": "E2-S2-R2",
+      "family": "E2",
+      "positions": [
+        10500,
+        21500,
+        15500
+      ],
+      "speed": [
+        38,
+        12
+      ],
+      "acc": [
+        600,
+        400
+      ],
+      "dec": [
+        600,
+        400
+      ],
+      "hold_ms": [
+        0,
+        3000
+      ],
+      "session": 2,
+      "repeat": 2,
+      "mirror": false
+    },
+    {
+      "id": "E4-S2-R3",
+      "family": "E4",
+      "positions": [
+        20500,
+        15500,
+        11500
+      ],
+      "speed": [
+        32,
+        5
+      ],
+      "acc": [
+        400,
+        500
+      ],
+      "dec": [
+        400,
+        500
+      ],
+      "hold_ms": [
+        750,
+        6000
+      ],
+      "session": 2,
+      "repeat": 3,
+      "mirror": true
+    },
+    {
+      "id": "E1-S2-R3",
+      "family": "E1",
+      "positions": [
+        21000,
+        13000
+      ],
+      "speed": [
+        18
+      ],
+      "acc": [
+        500
+      ],
+      "dec": [
+        500
+      ],
+      "hold_ms": [
+        6000
+      ],
+      "session": 2,
+      "repeat": 3,
+      "mirror": true
+    },
+    {
+      "id": "E2-S2-R3",
+      "family": "E2",
+      "positions": [
+        21500,
+        10500,
+        16500
+      ],
+      "speed": [
+        38,
+        12
+      ],
+      "acc": [
+        600,
+        400
+      ],
+      "dec": [
+        600,
+        400
+      ],
+      "hold_ms": [
+        0,
+        3000
+      ],
+      "session": 2,
+      "repeat": 3,
+      "mirror": true
+    },
+    {
+      "id": "E3-S2-R3",
+      "family": "E3",
+      "positions": [
+        19000,
+        13500,
+        17500
+      ],
+      "speed": [
+        28,
+        3
+      ],
+      "acc": [
+        500,
+        400
+      ],
+      "dec": [
+        500,
+        400
+      ],
+      "hold_ms": [
+        350,
+        6000
+      ],
+      "session": 2,
+      "repeat": 3,
+      "mirror": true
+    }
+  ],
+  "limits": {
+    "lo": 0.0,
+    "hi": 37000.0,
+    "reserve": 4000.0,
+    "follow": 500.0,
+    "stop": 0.99,
+    "response": 50.0
+  },
+  "reviewer": "site_operator",
+  "protected": {
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\01_位置相关空载电流辨识\\models\\position_B_primary_v1.json": "e854bcf3816a68e2b3a3952936c7fb1ef970fb2979cdd947c788e3a75e49e195",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\02_等效惯性电流辨识\\include\\matched_batch.hpp": "9789bdcae5609cca26128058d1727977a629d43c10ea292d5a27de9ef505d338",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\02_等效惯性电流辨识\\include\\matched_motion.hpp": "e4d5f9e41342dd369f4856c0f57dc2a98fc72fbf68f6cf1191d40fcff91875a4",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\02_等效惯性电流辨识\\include\\watch_capture.hpp": "710c264963f8402b1d4b013038a843a1da804460ceeec45975c17d2214aa690d",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\02_等效惯性电流辨识\\results\\d\\Z-DP_20261126-095126_343_29884_summary.json": "ec6ed3bc189df8a7c5493ad750d876ed2e3a58389615b6fbab840c495e3e1907",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\B0\\audit_provenance.json": "503ba65d5da93325aa5e31813ee37a8fc7d012c53125f11d80c00f5d20f59257",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\e_scan\\gts.dll": "e06871528fbcb9c94495745adce75cc28e1a200cd2c20dee36f38f04ceb144ed",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\e_scan\\ZRFrictionCurrent.exe": "cec011f70a95e5474a0cf61851d14bb2200fa57ae6e7373a35653a93fabd307e",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\supplement_scan\\gts.dll": "e06871528fbcb9c94495745adce75cc28e1a200cd2c20dee36f38f04ceb144ed",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\supplement_scan\\ZRFrictionCurrent.exe": "11f492fe5cb4df201f6aa65f779da8f622e07cdf2258e075f3eabfc0ab845490",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\manifest\\formal_a\\Z-AF-20261126-03\\models_frozen.json": "e13fab8c4f2cb1ff8d46a2fee3e731042138344fe1f1a81beeb645bdc7912030",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\src\\closeout_capture.cpp": "9f541b77bebee41454788cdc6fa7f6cf583ea541ed215df1f1effda2211ce7a5",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\src\\e_scan.cpp": "9e3e73ef62329a6283f6b673baecacdb692a8a9c26f6f50486b8aa82b4e58cbc",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\src\\supplement_scan.cpp": "ca75f0e0b0d06fdeccfcff913c904da570bec4563c219060cd016fb18c3292c6",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\controller.py": "29378338467d3ddea582e387d06669b6b025ba33ac119dca961393c4f3fd0c02",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\evaluate.py": "a3389d1c1b01808f4bce75d6ec42178cbe5d0af0d0e2616a4b940f7a5d9bb47b",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\frozen_replay.py": "8510b6189ec2d80fb4930fda108c5ff0c31788372b0f6dd40123120f25d2be4b",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\historical_reproduction.json": "9266532eb49b7f6151d4b26e41d6f9f6a7fc497a7b0e34d65dd804d5d3f8798c",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\plan.py": "650aefdbd6a39adb49d93705a332acfb4b22a73c45ea0c0e25517781793e9eb2",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\recheck_watch_batch.py": "97b71466aed7eec7d0bea615b4152c3aeff91c11c770b19894da4d3a52f0d45c",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\replay.py": "f71e1b10b28b8e0fc7c582e22bb0cc065a7b4be2c48a9fa7fb4b4707d054b186",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\run_e.py": "1365762759596ac0f81b3f0ff292349eed3febae122df2278dce86d03a8f00e1",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\run_sb2_repeat.py": "62d9b9ed168a6b89308b39d5d91a2b2aa4e3570003f12b7211d31777e5bc254f",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\run_sb2_variants.py": "ac3223bea8116073fe3bdd60d3621a5b30a222e83096c30ad38a1af8df0f2e88",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\run_supplement.py": "59b3efa5853992b1abd0fc87b03d83e1c21f2989ad35a4c2f99953eba7ab9c4b",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\selftest.py": "65f76a380c54335365afc2328d773cd477ff567808b6c096515d73a65ed2cbb0",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\turn_diagnostic.py": "20ac9b26db1893c07da88dd17a2eb2d8c5d271b5da45b57ad6622286a4fb943c",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\turn_menu.py": "81c85ad85b24d2444da144fd5958e9a9849dca9683e7aff7bd8d6fd441d502ac",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\turn_probe.py": "fd62bbf16e35aca3a37f8081bffe3f131fddb8edd17e770e20628fbdd92941b7",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\第三阶段收尾与E独立验证方案.md": "208029e3a6418e77cb027d4996351450044ec95e2c3b40cf01cfba1609f37e77",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v1\\joint_samples.csv.gz": "18b25fe0a45bec723655eb887ccc42a40201a30b7f05615a04ee79f04f291503",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v1\\prepare_joint.py": "ef95d70172c2f1a6d08058fe0b183d18e77230dde7fa69cb4a2b056c9db15ee3",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v1\\train_joint.py": "c2ba7ec5b1d927999c10ddce5bb24e9b4655537fcd61ce4d6108061e289c7557",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v2_可行性\\compare.py": "5e8a6401e4b3a5a51063d67ce499a4644392ecd90974251d0493beebe56bd740",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v3_状态与时序\\common.py": "9a03324b62592e69be56eefe832a46dd0eefe15720490c4e6a952ee2bd22af61",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v3_状态与时序\\diagnostics.py": "27c86cc15e1fd132d6cc0f1996801e6b463ce7d0b44cb28d93c4cc2d2aa4f437",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v3_状态与时序\\protocol.json": "165e002c30754f13eef49be785de5b5d1bfb889f9b8e320a486b86d135b4dce0",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v3_状态与时序\\results\\fit\\internal__S0__MLP__426.npz": "6c3efbdaeea9928328aaf8ac75baa97ff68358360688cae0b92bf5b708e4672b",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v3_状态与时序\\results\\fit\\internal__S2__MLP__426.npz": "528e981f4e5070c1435ce455ceb8d79a334364baf028b48c019e31abb2726014",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v3_状态与时序\\state.py": "6398733a04c90ea60734e1cfe4caf9d3ef0d8f98ed605f57f71d8d3b8ec10586"
+  }
+}

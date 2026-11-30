@@ -1,0 +1,165 @@
+{
+  "id": "Z-CLOSEOUT-S02",
+  "kind": "supplement",
+  "limits": {
+    "lo": 0.0,
+    "hi": 37000.0,
+    "reserve": 4000.0,
+    "follow": 500.0,
+    "stop": 0.99,
+    "response": 50.0
+  },
+  "trials": [
+    {
+      "id": "SA-R1-V30-D600",
+      "family": "SA",
+      "positions": [
+        20000,
+        12000,
+        20000
+      ],
+      "speed": [
+        30,
+        30
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        600,
+        600
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 1
+    },
+    {
+      "id": "SA-R1-V40-D600",
+      "family": "SA",
+      "positions": [
+        12000,
+        20000,
+        12000
+      ],
+      "speed": [
+        40,
+        40
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        600,
+        600
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 1
+    },
+    {
+      "id": "SA-R2-V30-D600",
+      "family": "SA",
+      "positions": [
+        12000,
+        20000,
+        12000
+      ],
+      "speed": [
+        30,
+        30
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        600,
+        600
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 2
+    },
+    {
+      "id": "SA-R2-V40-D400",
+      "family": "SA",
+      "positions": [
+        12000,
+        20000,
+        12000
+      ],
+      "speed": [
+        40,
+        40
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        400,
+        400
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 2
+    },
+    {
+      "id": "SA-R2-V40-D600",
+      "family": "SA",
+      "positions": [
+        20000,
+        12000,
+        20000
+      ],
+      "speed": [
+        40,
+        40
+      ],
+      "acc": [
+        400,
+        400
+      ],
+      "dec": [
+        600,
+        600
+      ],
+      "hold_ms": [
+        1000,
+        1000
+      ],
+      "repeat": 2
+    }
+  ],
+  "parent_sha": "e8e4670f4a80b75e7fd0ebb13512bd0f70684328f773580fa0618e9c79083288",
+  "inherited_slots": [
+    "H-R1-V2-N",
+    "H-R1-V2-P",
+    "H-R1-V5-N",
+    "H-R1-V5-P",
+    "H-R2-V2-N",
+    "H-R2-V2-P",
+    "H-R2-V5-N",
+    "H-R2-V5-P",
+    "SA-R1-V30-D400",
+    "SA-R1-V40-D400",
+    "SA-R2-V30-D400"
+  ],
+  "protected": {
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\scripts\\run_closeout_s02.py": "fa73b965cac08eb057d3025a1fb982d7e313d30e69bea149453cb4d2603d6e42",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\scripts\\build_closeout_s02.ps1": "617acdba0f85eb472f7ef866e65365a8780ca24adaa93138d4a085cc8946d806",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\supplement_s02\\ZRFrictionCurrent.exe": "d477a5bad6266907269453349e0b849f6ca98fbfa881e69a53594c7531bc5147",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\supplement_s02\\gts.dll": "e06871528fbcb9c94495745adce75cc28e1a200cd2c20dee36f38f04ceb144ed",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\obj\\x64\\Release\\supplement_s02\\closeout_capture_s02.cpp": "6abaedae00e769a5568b8409e67a72ad99481d862a53d038bd47a9dce95e5f86"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "slot": {
+    "id": "H-R1-V5-N",
+    "family": "H",
+    "positions": [
+      20000,
+      16000
+    ],
+    "speed": [
+      5
+    ],
+    "acc": [
+      400
+    ],
+    "dec": [
+      400
+    ],
+    "hold_ms": [
+      6000
+    ],
+    "repeat": 1
+  },
+  "session": "Z-SAH-20261130-01",
+  "protocol_sha256": "e8e4670f4a80b75e7fd0ebb13512bd0f70684328f773580fa0618e9c79083288"
+}
