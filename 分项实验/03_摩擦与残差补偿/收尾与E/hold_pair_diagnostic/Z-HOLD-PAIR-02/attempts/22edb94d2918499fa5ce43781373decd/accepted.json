@@ -1,0 +1,23 @@
+{
+  "id": "R1-DN",
+  "terminal_speed_median": 12.0,
+  "apex_pulse": null,
+  "frames": 89707,
+  "terminal_travel_pulse": 5001.0,
+  "hashes": {
+    "after_transfer.txt": "2af7d66a6a2002c8130f93c02c97d40022170ef4b7773ad4ac4465fb20244f35",
+    "before_transfer.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "limits.txt": "83fa185c4e375cf743480868f79c36e46ecd7b0941ea2e95dc4fb9776ab07278",
+    "native.txt": "f75e31aa9cb06be59381e7a2b3d993b7a0621c66b7428ec267388e735eec9a25",
+    "post.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "pre.txt": "2af7d66a6a2002c8130f93c02c97d40022170ef4b7773ad4ac4465fb20244f35",
+    "request.json": "88b3a8e9d45174c13a923ba6540a44d64a73dc78d6ec963f8c43cab1157875c3",
+    "sdk_velocity.csv": "c0e85e3330b982ce9cb61d1146e5a47aa4967d86d9a75b22295d1ef994a40945",
+    "transfer.txt": "e92b5d32923b570f3b35c0b500577563073da5d7be8b52fa2378f52769e3ac2e",
+    "transfer_exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "transfer_sdk.csv": "d42adfe79f99984d83d62423da4fcfd6b799b84a5d7f9a6588033fcdc92d2f6d",
+    "watch.csv": "b066cc552aacb35654c32836f17d4c5fc99c60de43c99946d3213b69f4e9f029",
+    "watch_batches.csv": "3fc93713c7f544ba1066530b0546d70ca2c0402b3cb2ce3709409c66c3d12dac"
+  }
+}
