@@ -1,0 +1,20 @@
+{
+  "id": "R1-DP",
+  "terminal_speed_median": 12.0,
+  "apex_pulse": null,
+  "frames": 114695,
+  "terminal_travel_pulse": 5000.0,
+  "unit_fix_sha": "8d8f173e3ba434c022003b0adeb29055809dbaab4231071f755e3f0740f7c78e",
+  "hashes": {
+    "before_transfer.txt": "c4c6805e756dfd4093a4a2a691b93a1435b1f3571e6f6a8249ed93a594926c26",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "limits.txt": "83fa185c4e375cf743480868f79c36e46ecd7b0941ea2e95dc4fb9776ab07278",
+    "native.txt": "19eb1dc858f2127671e0e8abb5aac59db8b28c71ceb7797d741e926b4c0b4f67",
+    "post.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "pre.txt": "c4c6805e756dfd4093a4a2a691b93a1435b1f3571e6f6a8249ed93a594926c26",
+    "request.json": "c97e9b7996463dd85eb5e7e84b256d061ef647f129b9111b549d06c44fbcb3e0",
+    "sdk_velocity.csv": "ea2de277974d4d167d9b8ee8ab29cc2347c6e84c4fd67b4be03e475e764f0149",
+    "watch.csv": "e34e6f77828b0d156d711a636a8fa36199006ced158153394b5af9d32eb44010",
+    "watch_batches.csv": "98205c7003513904a006e270f425a8459e0ab9fa263e4ef6918fee4ce86264d8"
+  }
+}

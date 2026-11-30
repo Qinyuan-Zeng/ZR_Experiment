@@ -1,0 +1,23 @@
+{
+  "id": "R2-DP",
+  "terminal_speed_median": 12.0,
+  "apex_pulse": null,
+  "frames": 117561,
+  "terminal_travel_pulse": 5000.0,
+  "hashes": {
+    "before_transfer.txt": "21a0e9861daab4eeaecba1385b57864d2ad05115813732bd7ba93613b1fce703",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "limits.txt": "83fa185c4e375cf743480868f79c36e46ecd7b0941ea2e95dc4fb9776ab07278",
+    "native.txt": "75135d7e7d5d14b3ac415460d41c4c764409f39f5d4049459869bb8a5cb05850",
+    "post.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "pre.txt": "c4c6805e756dfd4093a4a2a691b93a1435b1f3571e6f6a8249ed93a594926c26",
+    "pre_initial_rejected.txt": "83e54b79e7f3da1a32ab57c850d458ca6c48605dfa38911a3afe4439bd17fb69",
+    "pre_verified_1.txt": "c4c6805e756dfd4093a4a2a691b93a1435b1f3571e6f6a8249ed93a594926c26",
+    "pre_verified_2.txt": "c4c6805e756dfd4093a4a2a691b93a1435b1f3571e6f6a8249ed93a594926c26",
+    "pre_verified_3.txt": "c4c6805e756dfd4093a4a2a691b93a1435b1f3571e6f6a8249ed93a594926c26",
+    "request.json": "fb7bd7ecf5bb8ad66faeadbdee6050250191f9efa5581d26b36171544485336b",
+    "sdk_velocity.csv": "c2c143184ff8c4430ca9442587a740aac437b82392e9ca130f1ac8588622dac2",
+    "watch.csv": "453bdd8ac0089cc818047497545396a0971cd858cea625e9a947ddfa7423970f",
+    "watch_batches.csv": "04a4628e8222a1bd08acc1668ff26f6acb59bbc21de81d7a7aee855fb7f7809d"
+  }
+}
