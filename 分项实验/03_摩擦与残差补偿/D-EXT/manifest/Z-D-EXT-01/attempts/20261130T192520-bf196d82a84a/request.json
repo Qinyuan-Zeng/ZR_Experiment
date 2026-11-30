@@ -1,0 +1,28 @@
+{
+  "trials": [
+    {
+      "id": "S1-16000-V4000-R3",
+      "session": 1,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 4,
+      "role": "boundary",
+      "repeat": 3
+    },
+    {
+      "id": "S1-16000-V4000-R1",
+      "session": 1,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 4,
+      "role": "boundary",
+      "repeat": 1
+    }
+  ],
+  "session": "Z-D-EXT-01-S1-20261130T192246",
+  "authorization": "现场操作者在本对话确认 Z-D-EXT-01 S1 空载隔离、R 固定、急停限位抱闸与现场就绪，并授权既定 14 槽位和冻结保护",
+  "started_at": "2026-11-30T19:25:20.990614+08:00",
+  "protocol_sha256": "7302d238e950b2f2053b7b3d638e8dfbff74ce2644e7bc5d248e0542dd72e8d5"
+}

@@ -1,0 +1,62 @@
+{
+  "accepted": [
+    {
+      "id": "S1-16000-V4000-R3",
+      "session": 1,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 4,
+      "role": "boundary",
+      "repeat": 3,
+      "measured_speed_mm_s": 4.0,
+      "arrival_pulse": 15998.0,
+      "frames": 161883,
+      "watch_period_us": 50.0,
+      "arrival_to_hold_end_ms": 6015.7,
+      "guaranteed_hold_ms": 6015.1,
+      "inputs": {
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T192520-bf196d82a84a/S1-16000-V4000-R3.txt": "95853765bdd99586cd3598783f107297b409aedc67db74567aab316d9bbc5c69",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T192520-bf196d82a84a/S1-16000-V4000-R3.csv": "236a37dfbee7918109b3f1cec9c26ce3b7730576bad190d70ffd40717da89e8b",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T192520-bf196d82a84a/S1-16000-V4000-R3.sdk.csv": "ae4fb891bf5dfe5dc31d9d377b5b76d2c2032a89f776c783c5572f6bb10f5104",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T192520-bf196d82a84a/S1-16000-V4000-R3.batches.csv": "af1bfda2bc0ff3a51167054be0116d8d08717bd79872af55879ed99504e1274b"
+      },
+      "attempt": "20261130T192520-bf196d82a84a",
+      "field_session": "Z-D-EXT-01-S1-20261130T192246"
+    },
+    {
+      "id": "S1-16000-V4000-R1",
+      "session": 1,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 4,
+      "role": "boundary",
+      "repeat": 1,
+      "measured_speed_mm_s": 4.0,
+      "arrival_pulse": 15998.0,
+      "frames": 161544,
+      "watch_period_us": 50.0,
+      "arrival_to_hold_end_ms": 6015.15,
+      "guaranteed_hold_ms": 6014.6,
+      "inputs": {
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T192520-bf196d82a84a/S1-16000-V4000-R1.txt": "2072ff5ffbedacc41aebdf887cd3f0f7be0cc1fd10e2d567757f58498fac70fd",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T192520-bf196d82a84a/S1-16000-V4000-R1.csv": "453511180df76c523f6fd0d59c11d61580b7e9ce71eb87b3e612be76ac39c488",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T192520-bf196d82a84a/S1-16000-V4000-R1.sdk.csv": "111b22f9b26f1f1fc2fee794b28b8ba17b791cd8e93cdf6a273b66f017b44bd7",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T192520-bf196d82a84a/S1-16000-V4000-R1.batches.csv": "54810ccf5440fc0c6f1c6c0974b2d6fde563cc89019d8035764effcca6a113c8"
+      },
+      "attempt": "20261130T192520-bf196d82a84a",
+      "field_session": "Z-D-EXT-01-S1-20261130T192246"
+    }
+  ],
+  "rejected": {},
+  "batch": {
+    "pre.txt": "edc9c028a96debe1088a6a07ce3d34b08accbf8faba1abc6ac57bf8ff75349c4",
+    "post.txt": "edc9c028a96debe1088a6a07ce3d34b08accbf8faba1abc6ac57bf8ff75349c4",
+    "request.json": "d85f597b3680626c861f94907c983754fab5584be48a6d2665cd3b2573003129",
+    "request.txt": "2b0009ab15accd416f3c1b7327fc43171329d7a3fcc5221baeea7805930ab9ea",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "native.txt": "049ad829465154c35f7cf831198b9e42c5f7eee5a9fb820a2b0d0bff7fb3c9bd",
+    "console.txt": "e0c7f23411eba17898d785eacd9d6319a0ca12ba3b3d9d54c64a81566a04fe58"
+  }
+}
