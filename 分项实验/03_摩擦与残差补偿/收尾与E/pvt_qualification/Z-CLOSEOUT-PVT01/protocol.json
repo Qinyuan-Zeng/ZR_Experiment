@@ -1,0 +1,358 @@
+{
+  "id": "Z-CLOSEOUT-PVT01",
+  "limits": {
+    "lo": 0.0,
+    "hi": 37000.0,
+    "reserve": 4000.0,
+    "follow": 500.0,
+    "stop": 0.99,
+    "response": 50.0
+  },
+  "table": 1,
+  "routes": {
+    "SB-1": {
+      "slot": {
+        "id": "SB-1",
+        "family": "SB",
+        "positions": [
+          15000,
+          17000,
+          15000
+        ],
+        "speed": [
+          10,
+          10
+        ],
+        "acc": [
+          400,
+          400
+        ],
+        "dec": [
+          400,
+          400
+        ],
+        "hold_ms": [
+          0,
+          1000
+        ],
+        "repeat": 1
+      },
+      "knots": [
+        [
+          0.0,
+          15000.0,
+          0.0
+        ],
+        [
+          25.0,
+          15125.0,
+          10.0
+        ],
+        [
+          200.0,
+          16875.0,
+          10.0
+        ],
+        [
+          225.0,
+          17000.0,
+          0.0
+        ],
+        [
+          250.0,
+          16875.0,
+          -10.0
+        ],
+        [
+          425.0,
+          15125.0,
+          -10.0
+        ],
+        [
+          450.0,
+          15000.0,
+          0.0
+        ]
+      ],
+      "scope": "supplement"
+    },
+    "SB-2": {
+      "slot": {
+        "id": "SB-2",
+        "family": "SB",
+        "positions": [
+          17000,
+          15000,
+          17000
+        ],
+        "speed": [
+          10,
+          10
+        ],
+        "acc": [
+          400,
+          400
+        ],
+        "dec": [
+          400,
+          400
+        ],
+        "hold_ms": [
+          0,
+          1000
+        ],
+        "repeat": 1
+      },
+      "knots": [
+        [
+          0.0,
+          17000.0,
+          0.0
+        ],
+        [
+          25.0,
+          16875.0,
+          -10.0
+        ],
+        [
+          200.0,
+          15125.0,
+          -10.0
+        ],
+        [
+          225.0,
+          15000.0,
+          0.0
+        ],
+        [
+          250.0,
+          15125.0,
+          10.0
+        ],
+        [
+          425.0,
+          16875.0,
+          10.0
+        ],
+        [
+          450.0,
+          17000.0,
+          0.0
+        ]
+      ],
+      "scope": "supplement"
+    },
+    "E2-original": {
+      "slot": {
+        "id": "E2-S1-R1",
+        "family": "E2",
+        "positions": [
+          10500,
+          21500,
+          15500
+        ],
+        "speed": [
+          38,
+          12
+        ],
+        "acc": [
+          600,
+          400
+        ],
+        "dec": [
+          600,
+          400
+        ],
+        "hold_ms": [
+          0,
+          3000
+        ],
+        "session": 1,
+        "repeat": 1,
+        "mirror": false
+      },
+      "knots": [
+        [
+          0.0,
+          10500.0,
+          0.0
+        ],
+        [
+          63.333333333333336,
+          11703.333333333334,
+          38.0
+        ],
+        [
+          289.4736842105263,
+          20296.666666666668,
+          38.0
+        ],
+        [
+          352.8070175438596,
+          21500.0,
+          0.0
+        ],
+        [
+          382.8070175438596,
+          21320.0,
+          -12.0
+        ],
+        [
+          852.8070175438596,
+          15680.0,
+          -12.0
+        ],
+        [
+          882.8070175438596,
+          15500.0,
+          0.0
+        ]
+      ],
+      "scope": "qualification_only"
+    },
+    "E2-mirror": {
+      "slot": {
+        "id": "E2-S1-R2",
+        "family": "E2",
+        "positions": [
+          21500,
+          10500,
+          16500
+        ],
+        "speed": [
+          38,
+          12
+        ],
+        "acc": [
+          600,
+          400
+        ],
+        "dec": [
+          600,
+          400
+        ],
+        "hold_ms": [
+          0,
+          3000
+        ],
+        "session": 1,
+        "repeat": 2,
+        "mirror": true
+      },
+      "knots": [
+        [
+          0.0,
+          21500.0,
+          0.0
+        ],
+        [
+          63.333333333333336,
+          20296.666666666668,
+          -38.0
+        ],
+        [
+          289.4736842105263,
+          11703.333333333334,
+          -38.0
+        ],
+        [
+          352.8070175438596,
+          10500.0,
+          0.0
+        ],
+        [
+          382.8070175438596,
+          10680.0,
+          12.0
+        ],
+        [
+          852.8070175438596,
+          16320.0,
+          12.0
+        ],
+        [
+          882.8070175438596,
+          16500.0,
+          0.0
+        ]
+      ],
+      "scope": "qualification_only"
+    }
+  },
+  "inherited": {
+    "H-R2-V2-N": {
+      "sha": "1708be2894a6f1d05522ab26674e958db0263c644053f6c9fadf4f9e36923172",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\1a9cb209601c4528889ed62c3fa8cbf0\\accepted.json"
+    },
+    "H-R1-V2-P": {
+      "sha": "117b004dc6304e6371a7ffe4564e9ba79d89dd8d3c5c8dc3af376c9cfe6ebc09",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\2294ec6cf9a8422cb2223dcb5ea102e9\\accepted.json"
+    },
+    "SA-R1-V40-D400": {
+      "sha": "6af290459a8143c3c1d2ed3b8e89f75bb0023ed2e2e61ffaa47a3956c0e4e567",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\3275cc335f71454db56645806d93ff6f\\accepted.json"
+    },
+    "H-R2-V2-P": {
+      "sha": "c5736bb0458d0ebf1af008561f11e1ebeeeeeef4de103d48e0863abc61486346",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\348b792d591c4916832cb6f14926320e\\accepted.json"
+    },
+    "SA-R1-V30-D400": {
+      "sha": "df0e6f0fe7d2c8031f466a6eee49956ef3817ae034799124b1a70c4f379d705e",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\3d8251ebd53f4400829a5f40434b85b9\\accepted.json"
+    },
+    "H-R1-V2-N": {
+      "sha": "62faee4efa66be22a83d668efe2f8542074c2f443e60726c3dcf7976a92c433a",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\46c2119176d5481b883cae115d69a94b\\accepted.json"
+    },
+    "H-R1-V5-N": {
+      "sha": "ffa7d528cf2bcccf34961dd0e8c8209ce9c8514f2590d2a2508dbefbbbcbd2f6",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\526800bd50d44f818e66717896d8db0b\\accepted.json"
+    },
+    "H-R2-V5-P": {
+      "sha": "ed1aff61ffc727021766857c17f9426a8a5254a2b553c4e7400fc2bfbaa071b2",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\9ee2e5bd2b514bc084b3bace84174749\\accepted.json"
+    },
+    "H-R1-V5-P": {
+      "sha": "460512f9551e75ce188fdc1a51f9eae9602d8249d8284f06e5e99d34dd55e336",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\ac96bbd5b2354ff3a800d25e0f57ece6\\accepted.json"
+    },
+    "SA-R2-V30-D400": {
+      "sha": "9ddbdf5b16a5a3c2e53b809775eb8698e69ec4c49606f6c93964f379ddc74c0c",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\bfefaaf4b9114c31a5fb11110ff38daf\\accepted.json"
+    },
+    "H-R2-V5-N": {
+      "sha": "af2bd04ff208587c14a2c20ee39166d1ef4ed46e815cb24e6c12c6a36c755735",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S01\\attempts\\db9d84dd913f40a49d73185689485184\\accepted.json"
+    },
+    "SA-R2-V30-D600": {
+      "sha": "c1fb325df9c3f8c4cb29a639da4bde426734e744b52da0740f0cff8c4eab2e8e",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S02\\attempts\\31f704b2eb4c420c956a045d3d966e9c\\accepted.json"
+    },
+    "SA-R2-V40-D400": {
+      "sha": "b08e6b7773d24ba6298eb7e4bb9155350b2cc9a4835baa5951791d1a7b2f5925",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S02\\attempts\\495d4c98e1574c7da30dbec15c471209\\accepted.json"
+    },
+    "SA-R2-V40-D600": {
+      "sha": "b34f7cb4e92f0d5092b2f2c5a44e452e85a2d070a8db26b5184f91067e8fbc8f",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S02\\attempts\\60a0fba48cc4474b8989b509d27baa11\\accepted.json"
+    },
+    "SA-R1-V30-D600": {
+      "sha": "c3296176bf7461e42c48693fdf2a68f8e0074575b779dc0d4c6e8bdf2152cc39",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S02\\attempts\\bd70409607864afdb1f71619be24f325\\accepted.json"
+    },
+    "SA-R1-V40-D600": {
+      "sha": "c1b2b2b1d4c7414e06e47b59726f7b322dd831816a8ec3917addedb09597d1f0",
+      "file": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\supplement\\manifest\\Z-CLOSEOUT-S02\\attempts\\f8bcfbaaf40442a59a1eb4593294dd96\\accepted.json"
+    }
+  },
+  "protected": {
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\scripts\\run_closeout_pvt.py": "8ada2ed7ab6a9ff8af4bb5437af6a4c3f5cee948c2c98961caa763aafda74dc7",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\scripts\\build_closeout_pvt.ps1": "a3c61ff71bb997fcf70ac5120b177cc8a6177ea9591bdb48d71410166bbbc47c",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\scripts\\closeout_pvt_replay.py": "14e3b57ad42c013f62d71a2f8ed83a20ae6036da40e00f09f513d93c0877e7f4",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\closeout_pvt\\ZRFrictionCurrent.exe": "4dbb0c7dbee185221ae3873d3a55865e4e0dd877801a48710c1ca8d24d3a175b",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\closeout_pvt\\gts.dll": "e06871528fbcb9c94495745adce75cc28e1a200cd2c20dee36f38f04ceb144ed",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\src\\turn_probe_diag.cpp": "d372f04b7a1503effbe48328b3718e3c552591da11392589f8d6f1f7edaef234",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\src\\turn_probe_variants.cpp": "c1a6d01fd8e7ab90eb5e6b79bc201b08c885c531103c01a60f389bd195cf31cd",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\obj\\x64\\Release\\closeout_pvt\\closeout_pvt.cpp": "ba49b04ef5a6b8ce314278ca36d3b10294f273437b09925984f7cc2f3be9beb4"
+  }
+}

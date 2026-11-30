@@ -1,0 +1,11 @@
+{
+  "protocol": "Z-CLOSEOUT-PVT01",
+  "session": "Z-SB-E2Q-20261130-01",
+  "scope": [
+    "SB-1",
+    "SB-2",
+    "E2-original",
+    "E2-mirror"
+  ],
+  "description": "On-site operator confirmed the four named slots"
+}

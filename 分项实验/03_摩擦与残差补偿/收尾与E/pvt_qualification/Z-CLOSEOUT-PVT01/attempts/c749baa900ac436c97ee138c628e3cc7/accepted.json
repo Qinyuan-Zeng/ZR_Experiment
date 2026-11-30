@@ -1,0 +1,22 @@
+{
+  "route": "SB-1",
+  "scope": "supplement",
+  "apex_pulse": 16990.0,
+  "frames": 49788,
+  "sha": {
+    "after_transfer.txt": "665d03058d1a12d4110e3ef37235bffd32d85298fd8cfb5a38518a8154d3908a",
+    "before_transfer.txt": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "limits.txt": "83fa185c4e375cf743480868f79c36e46ecd7b0941ea2e95dc4fb9776ab07278",
+    "native.txt": "224c981c7fcb03fd295652ef77b3e2d11affa707abb667fbcde0f8e60fd96d16",
+    "post.txt": "c8c999032fb8145895733ea0f65a0193fc2fc3cd61d692700d2c689050ff923e",
+    "pre.txt": "665d03058d1a12d4110e3ef37235bffd32d85298fd8cfb5a38518a8154d3908a",
+    "request.json": "5073ac1734959afb841c5da94bf1a2b654bac6f04553c152a88eeec919aaab36",
+    "sdk_velocity.csv": "655b618a399ddd9977652b5db571f253f4c606ef4a0f9c0f91d0949e8ed7f1c9",
+    "transfer.txt": "2a3aa88a16a7301aae7d44c291ef69b230b724c8ac0051626fbcd14cda44eb60",
+    "transfer_exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "transfer_sdk.csv": "c5e9355de971bcf9de529b3684376f4bf31dbcfeb7187bd968fbf26ab3f53eba",
+    "watch.csv": "82d432621990fa5e4088fea5d2f04b283eb538fbdcade5de50522daa53f5007e",
+    "watch_batches.csv": "a55921c88fb890724a245e5a004f5197db2b6230e52ae5b6370cf58b61c9ff79"
+  }
+}
