@@ -13,6 +13,10 @@
       <Configuration>TurnProbe</Configuration>
       <Platform>x64</Platform>
     </ProjectConfiguration>
+    <ProjectConfiguration Include="ApplicationE|x64">
+      <Configuration>ApplicationE</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
   </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>17.0</VCProjectVersion>
@@ -30,14 +34,16 @@
   <PropertyGroup Condition="'$(Configuration)'=='Debug'" Label="Configuration">
     <UseDebugLibraries>true</UseDebugLibraries>
   </PropertyGroup>
-  <PropertyGroup Condition="'$(Configuration)'=='Release' Or '$(Configuration)'=='TurnProbe'" Label="Configuration">
+  <PropertyGroup Condition="'$(Configuration)'=='Release' Or '$(Configuration)'=='TurnProbe' Or '$(Configuration)'=='ApplicationE'" Label="Configuration">
     <UseDebugLibraries>false</UseDebugLibraries>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
   <PropertyGroup>
+    <EntryPoint Condition="'$(EntryPoint)'=='' And '$(Configuration)'=='ApplicationE'">app_e_scan</EntryPoint>
     <EntryPoint Condition="'$(EntryPoint)'=='' And '$(Configuration)'=='TurnProbe'">turn_probe_menu</EntryPoint>
     <EntryPoint Condition="'$(EntryPoint)'==''">a0_scan</EntryPoint>
     <OutDir>$(ProjectDir)bin\$(Platform)\$(Configuration)\$(EntryPoint)\</OutDir>
+    <OutDir Condition="'$(Configuration)'=='ApplicationE'">$(ProjectDir)bin\$(Platform)\Release\$(EntryPoint)\</OutDir>
     <IntDir>$(ProjectDir)obj\$(Platform)\$(Configuration)\$(EntryPoint)\</IntDir>
     <TargetName>ZRFrictionCurrent</TargetName>
     <CloseoutPvtSource Condition="'$(CloseoutPvtSource)'==''">src\turn_probe_diag.cpp</CloseoutPvtSource>
@@ -66,7 +72,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="..\01_位置相关空载电流辨识\src\stage1.cpp">
-      <ExcludedFromBuild Condition="'$(EntryPoint)'=='b1_scan' Or '$(EntryPoint)'=='c_scan' Or '$(EntryPoint)'=='d_hold' Or '$(EntryPoint)'=='supplement_scan' Or '$(EntryPoint)'=='e_scan' Or '$(EntryPoint)'=='turn_probe' Or '$(EntryPoint)'=='turn_probe_menu' Or '$(EntryPoint)'=='turn_probe_diag' Or '$(EntryPoint)'=='turn_probe_variants'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(EntryPoint)'=='b1_scan' Or '$(EntryPoint)'=='c_scan' Or '$(EntryPoint)'=='d_hold' Or '$(EntryPoint)'=='supplement_scan' Or '$(EntryPoint)'=='e_scan' Or '$(EntryPoint)'=='app_e_scan' Or '$(EntryPoint)'=='turn_probe' Or '$(EntryPoint)'=='turn_probe_menu' Or '$(EntryPoint)'=='turn_probe_diag' Or '$(EntryPoint)'=='turn_probe_variants'">true</ExcludedFromBuild>
     </ClCompile>
     <ClCompile Include="src\turn_probe.cpp">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='turn_probe'">true</ExcludedFromBuild>
@@ -85,6 +91,9 @@
     </ClCompile>
     <ClCompile Include="src\supplement_scan.cpp">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='supplement_scan'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="src\app_e_scan.cpp">
+      <ExcludedFromBuild Condition="'$(EntryPoint)'!='app_e_scan'">true</ExcludedFromBuild>
     </ClCompile>
     <ClCompile Include="src\e_scan.cpp">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='e_scan'">true</ExcludedFromBuild>
@@ -109,7 +118,7 @@
   <ItemGroup>
     <None Include="README.md" />
   </ItemGroup>
-  <Target Name="ValidateEntryPoint" BeforeTargets="PrepareForBuild" Condition="'$(EntryPoint)' != 'a0_scan' And '$(EntryPoint)' != 'a_scan' And '$(EntryPoint)' != 'b1_scan' And '$(EntryPoint)' != 'c_scan' And '$(EntryPoint)' != 'd_hold' And '$(EntryPoint)' != 'supplement_scan' And '$(EntryPoint)' != 'e_scan' And '$(EntryPoint)' != 'turn_probe' And '$(EntryPoint)' != 'turn_probe_menu' And '$(EntryPoint)' != 'turn_probe_diag' And '$(EntryPoint)' != 'turn_probe_variants'">
+  <Target Name="ValidateEntryPoint" BeforeTargets="PrepareForBuild" Condition="'$(EntryPoint)' != 'a0_scan' And '$(EntryPoint)' != 'a_scan' And '$(EntryPoint)' != 'b1_scan' And '$(EntryPoint)' != 'c_scan' And '$(EntryPoint)' != 'd_hold' And '$(EntryPoint)' != 'supplement_scan' And '$(EntryPoint)' != 'e_scan' And '$(EntryPoint)' != 'app_e_scan' And '$(EntryPoint)' != 'turn_probe' And '$(EntryPoint)' != 'turn_probe_menu' And '$(EntryPoint)' != 'turn_probe_diag' And '$(EntryPoint)' != 'turn_probe_variants'">
     <Error Text="Unknown EntryPoint: $(EntryPoint)" />
   </Target>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
