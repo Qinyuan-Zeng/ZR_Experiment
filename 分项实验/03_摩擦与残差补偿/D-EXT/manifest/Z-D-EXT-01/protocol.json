@@ -1,0 +1,310 @@
+{
+  "id": "Z-D-EXT-01",
+  "limits": {
+    "lo": 0,
+    "hi": 37000,
+    "reserve": 4000,
+    "follow": 500,
+    "min_stop": 0.99,
+    "response": 50
+  },
+  "caps": {
+    "measurement": 15,
+    "transfer": 5
+  },
+  "trials": [
+    {
+      "id": "S1-12000-V5000-R1",
+      "session": 1,
+      "target": 12000,
+      "start": 8000,
+      "sign": 1,
+      "speed": 5,
+      "role": "fit",
+      "repeat": 1
+    },
+    {
+      "id": "S1-20000-V7500-R1",
+      "session": 1,
+      "target": 20000,
+      "start": 16000,
+      "sign": 1,
+      "speed": 7.5,
+      "role": "fit",
+      "repeat": 1
+    },
+    {
+      "id": "S1-16000-V7500-R1",
+      "session": 1,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 7.5,
+      "role": "fit",
+      "repeat": 1
+    },
+    {
+      "id": "S1-20000-V5000-R1",
+      "session": 1,
+      "target": 20000,
+      "start": 16000,
+      "sign": 1,
+      "speed": 5,
+      "role": "fit",
+      "repeat": 1
+    },
+    {
+      "id": "S1-20000-V10000-R1",
+      "session": 1,
+      "target": 20000,
+      "start": 16000,
+      "sign": 1,
+      "speed": 10,
+      "role": "anchor",
+      "repeat": 1
+    },
+    {
+      "id": "S1-16000-V5000-R1",
+      "session": 1,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 5,
+      "role": "fit",
+      "repeat": 1
+    },
+    {
+      "id": "S1-12000-V5000-R3",
+      "session": 1,
+      "target": 12000,
+      "start": 8000,
+      "sign": 1,
+      "speed": 5,
+      "role": "fit",
+      "repeat": 3
+    },
+    {
+      "id": "S1-12000-V7500-R1",
+      "session": 1,
+      "target": 12000,
+      "start": 8000,
+      "sign": 1,
+      "speed": 7.5,
+      "role": "fit",
+      "repeat": 1
+    },
+    {
+      "id": "S1-12000-V10000-R1",
+      "session": 1,
+      "target": 12000,
+      "start": 8000,
+      "sign": 1,
+      "speed": 10,
+      "role": "anchor",
+      "repeat": 1
+    },
+    {
+      "id": "S1-16000-V10000-R1",
+      "session": 1,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 10,
+      "role": "anchor",
+      "repeat": 1
+    },
+    {
+      "id": "S1-20000-V5000-R3",
+      "session": 1,
+      "target": 20000,
+      "start": 16000,
+      "sign": 1,
+      "speed": 5,
+      "role": "fit",
+      "repeat": 3
+    },
+    {
+      "id": "S1-16000-V7500-R3",
+      "session": 1,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 7.5,
+      "role": "fit",
+      "repeat": 3
+    },
+    {
+      "id": "S1-16000-V4000-R3",
+      "session": 1,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 4,
+      "role": "boundary",
+      "repeat": 3
+    },
+    {
+      "id": "S1-16000-V4000-R1",
+      "session": 1,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 4,
+      "role": "boundary",
+      "repeat": 1
+    },
+    {
+      "id": "S2-20000-V5000-R2",
+      "session": 2,
+      "target": 20000,
+      "start": 16000,
+      "sign": 1,
+      "speed": 5,
+      "role": "fit",
+      "repeat": 2
+    },
+    {
+      "id": "S2-12000-V7500-R2",
+      "session": 2,
+      "target": 12000,
+      "start": 8000,
+      "sign": 1,
+      "speed": 7.5,
+      "role": "fit",
+      "repeat": 2
+    },
+    {
+      "id": "S2-16000-V5000-R2",
+      "session": 2,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 5,
+      "role": "fit",
+      "repeat": 2
+    },
+    {
+      "id": "S2-12000-V7500-R3",
+      "session": 2,
+      "target": 12000,
+      "start": 8000,
+      "sign": 1,
+      "speed": 7.5,
+      "role": "fit",
+      "repeat": 3
+    },
+    {
+      "id": "S2-20000-V7500-R2",
+      "session": 2,
+      "target": 20000,
+      "start": 16000,
+      "sign": 1,
+      "speed": 7.5,
+      "role": "fit",
+      "repeat": 2
+    },
+    {
+      "id": "S2-16000-V7500-R2",
+      "session": 2,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 7.5,
+      "role": "fit",
+      "repeat": 2
+    },
+    {
+      "id": "S2-20000-V7500-R3",
+      "session": 2,
+      "target": 20000,
+      "start": 16000,
+      "sign": 1,
+      "speed": 7.5,
+      "role": "fit",
+      "repeat": 3
+    },
+    {
+      "id": "S2-16000-V10000-R2",
+      "session": 2,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 10,
+      "role": "anchor",
+      "repeat": 2
+    },
+    {
+      "id": "S2-16000-V4000-R2",
+      "session": 2,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 4,
+      "role": "boundary",
+      "repeat": 2
+    },
+    {
+      "id": "S2-12000-V10000-R2",
+      "session": 2,
+      "target": 12000,
+      "start": 8000,
+      "sign": 1,
+      "speed": 10,
+      "role": "anchor",
+      "repeat": 2
+    },
+    {
+      "id": "S2-12000-V5000-R2",
+      "session": 2,
+      "target": 12000,
+      "start": 8000,
+      "sign": 1,
+      "speed": 5,
+      "role": "fit",
+      "repeat": 2
+    },
+    {
+      "id": "S2-20000-V10000-R2",
+      "session": 2,
+      "target": 20000,
+      "start": 16000,
+      "sign": 1,
+      "speed": 10,
+      "role": "anchor",
+      "repeat": 2
+    },
+    {
+      "id": "S2-16000-V5000-R3",
+      "session": 2,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 5,
+      "role": "fit",
+      "repeat": 3
+    }
+  ],
+  "sha256": {
+    "01_位置相关空载电流辨识/models/position_B_primary_v1.json": "e854bcf3816a68e2b3a3952936c7fb1ef970fb2979cdd947c788e3a75e49e195",
+    "02_等效惯性电流辨识/include/matched_batch.hpp": "9789bdcae5609cca26128058d1727977a629d43c10ea292d5a27de9ef505d338",
+    "02_等效惯性电流辨识/include/matched_motion.hpp": "e4d5f9e41342dd369f4856c0f57dc2a98fc72fbf68f6cf1191d40fcff91875a4",
+    "02_等效惯性电流辨识/include/watch_capture.hpp": "710c264963f8402b1d4b013038a843a1da804460ceeec45975c17d2214aa690d",
+    "03_摩擦与残差补偿/bin/x64/Release/d_ext/gts.dll": "e06871528fbcb9c94495745adce75cc28e1a200cd2c20dee36f38f04ceb144ed",
+    "03_摩擦与残差补偿/bin/x64/Release/d_ext/ZRFrictionCurrent.exe": "454e30972d69dc9c14c631a16ac0ae42b1db34af641d764c2e1cce0e8eeef3e5",
+    "03_摩擦与残差补偿/D-EXT/analysis_ext.py": "40fed8d863b21eaa40999766821ec1c5518d7dbcce19198afd55b2de969604af",
+    "03_摩擦与残差补偿/D-EXT/quality.py": "64dad50033e55fc1ac149355c36094eba886011be7d3298fc99b7eadca9e2fd8",
+    "03_摩擦与残差补偿/D-EXT/run_ext.py": "77e3526d14f34e0d8cd2188dcf2f4fa388fa23bdea19c5dcbef75b7753fb4979",
+    "03_摩擦与残差补偿/D-EXT/接触速度预校核.md": "3c6de152f5176aa659cba44a3e0abcb98fdcee6c6c32c60ad130222eb94ab3d1",
+    "03_摩擦与残差补偿/scripts/a0_replay.py": "602c9b7c7d545dd06b0386d54cb8632f5cd5de9cf4c82c847d5d12e7fe6c17b2",
+    "03_摩擦与残差补偿/scripts/a_formal.py": "0ca7b5942bb2009c1db33128dc6cb27a244f61ad5bf10eb01e6129c5c4e64579",
+    "03_摩擦与残差补偿/scripts/b1_run.py": "44fb6b2007b90cd84f5a79c131833105ee2bd5b2b4768ce84097e629e600a2fb",
+    "03_摩擦与残差补偿/src/d_ext.cpp": "704fece5581025ff2e3bca17204417237bb17e9728e27fbc8d14b29d8f945be2",
+    "03_摩擦与残差补偿/ZRFrictionCurrent.vcxproj": "d06ac5d51af72cb1110d60203e7520f6e9737b0bf0c82a1911a280983388237c"
+  },
+  "plan_sha256": "f71b027828aebf164fbaa49128bbc34d831adf61371313f825e7bcbb379ff89c",
+  "use": "unloaded narrow candidate only",
+  "setup_hold_ms": 1000,
+  "hold_ms": 6000,
+  "watch_us": 50,
+  "grid_ms": 5
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "S1-12000-V5000-R1",
+    "session": 1,
+    "target": 12000,
+    "start": 8000,
+    "sign": 1,
+    "speed": 5,
+    "role": "fit",
+    "repeat": 1
+  },
+  {
+    "id": "S1-20000-V7500-R1",
+    "session": 1,
+    "target": 20000,
+    "start": 16000,
+    "sign": 1,
+    "speed": 7.5,
+    "role": "fit",
+    "repeat": 1
+  },
+  {
+    "id": "S1-16000-V7500-R1",
+    "session": 1,
+    "target": 16000,
+    "start": 12000,
+    "sign": 1,
+    "speed": 7.5,
+    "role": "fit",
+    "repeat": 1
+  },
+  {
+    "id": "S1-20000-V5000-R1",
+    "session": 1,
+    "target": 20000,
+    "start": 16000,
+    "sign": 1,
+    "speed": 5,
+    "role": "fit",
+    "repeat": 1
+  },
+  {
+    "id": "S1-20000-V10000-R1",
+    "session": 1,
+    "target": 20000,
+    "start": 16000,
+    "sign": 1,
+    "speed": 10,
+    "role": "anchor",
+    "repeat": 1
+  },
+  {
+    "id": "S1-16000-V5000-R1",
+    "session": 1,
+    "target": 16000,
+    "start": 12000,
+    "sign": 1,
+    "speed": 5,
+    "role": "fit",
+    "repeat": 1
+  },
+  {
+    "id": "S1-12000-V5000-R3",
+    "session": 1,
+    "target": 12000,
+    "start": 8000,
+    "sign": 1,
+    "speed": 5,
+    "role": "fit",
+    "repeat": 3
+  },
+  {
+    "id": "S1-12000-V7500-R1",
+    "session": 1,
+    "target": 12000,
+    "start": 8000,
+    "sign": 1,
+    "speed": 7.5,
+    "role": "fit",
+    "repeat": 1
+  },
+  {
+    "id": "S1-12000-V10000-R1",
+    "session": 1,
+    "target": 12000,
+    "start": 8000,
+    "sign": 1,
+    "speed": 10,
+    "role": "anchor",
+    "repeat": 1
+  },
+  {
+    "id": "S1-16000-V10000-R1",
+    "session": 1,
+    "target": 16000,
+    "start": 12000,
+    "sign": 1,
+    "speed": 10,
+    "role": "anchor",
+    "repeat": 1
+  },
+  {
+    "id": "S1-20000-V5000-R3",
+    "session": 1,
+    "target": 20000,
+    "start": 16000,
+    "sign": 1,
+    "speed": 5,
+    "role": "fit",
+    "repeat": 3
+  },
+  {
+    "id": "S1-16000-V7500-R3",
+    "session": 1,
+    "target": 16000,
+    "start": 12000,
+    "sign": 1,
+    "speed": 7.5,
+    "role": "fit",
+    "repeat": 3
+  },
+  {
+    "id": "S1-16000-V4000-R3",
+    "session": 1,
+    "target": 16000,
+    "start": 12000,
+    "sign": 1,
+    "speed": 4,
+    "role": "boundary",
+    "repeat": 3
+  },
+  {
+    "id": "S1-16000-V4000-R1",
+    "session": 1,
+    "target": 16000,
+    "start": 12000,
+    "sign": 1,
+    "speed": 4,
+    "role": "boundary",
+    "repeat": 1
+  },
+  {
+    "id": "S2-20000-V5000-R2",
+    "session": 2,
+    "target": 20000,
+    "start": 16000,
+    "sign": 1,
+    "speed": 5,
+    "role": "fit",
+    "repeat": 2
+  },
+  {
+    "id": "S2-12000-V7500-R2",
+    "session": 2,
+    "target": 12000,
+    "start": 8000,
+    "sign": 1,
+    "speed": 7.5,
+    "role": "fit",
+    "repeat": 2
+  },
+  {
+    "id": "S2-16000-V5000-R2",
+    "session": 2,
+    "target": 16000,
+    "start": 12000,
+    "sign": 1,
+    "speed": 5,
+    "role": "fit",
+    "repeat": 2
+  },
+  {
+    "id": "S2-12000-V7500-R3",
+    "session": 2,
+    "target": 12000,
+    "start": 8000,
+    "sign": 1,
+    "speed": 7.5,
+    "role": "fit",
+    "repeat": 3
+  },
+  {
+    "id": "S2-20000-V7500-R2",
+    "session": 2,
+    "target": 20000,
+    "start": 16000,
+    "sign": 1,
+    "speed": 7.5,
+    "role": "fit",
+    "repeat": 2
+  },
+  {
+    "id": "S2-16000-V7500-R2",
+    "session": 2,
+    "target": 16000,
+    "start": 12000,
+    "sign": 1,
+    "speed": 7.5,
+    "role": "fit",
+    "repeat": 2
+  },
+  {
+    "id": "S2-20000-V7500-R3",
+    "session": 2,
+    "target": 20000,
+    "start": 16000,
+    "sign": 1,
+    "speed": 7.5,
+    "role": "fit",
+    "repeat": 3
+  },
+  {
+    "id": "S2-16000-V10000-R2",
+    "session": 2,
+    "target": 16000,
+    "start": 12000,
+    "sign": 1,
+    "speed": 10,
+    "role": "anchor",
+    "repeat": 2
+  },
+  {
+    "id": "S2-16000-V4000-R2",
+    "session": 2,
+    "target": 16000,
+    "start": 12000,
+    "sign": 1,
+    "speed": 4,
+    "role": "boundary",
+    "repeat": 2
+  },
+  {
+    "id": "S2-12000-V10000-R2",
+    "session": 2,
+    "target": 12000,
+    "start": 8000,
+    "sign": 1,
+    "speed": 10,
+    "role": "anchor",
+    "repeat": 2
+  },
+  {
+    "id": "S2-12000-V5000-R2",
+    "session": 2,
+    "target": 12000,
+    "start": 8000,
+    "sign": 1,
+    "speed": 5,
+    "role": "fit",
+    "repeat": 2
+  },
+  {
+    "id": "S2-20000-V10000-R2",
+    "session": 2,
+    "target": 20000,
+    "start": 16000,
+    "sign": 1,
+    "speed": 10,
+    "role": "anchor",
+    "repeat": 2
+  },
+  {
+    "id": "S2-16000-V5000-R3",
+    "session": 2,
+    "target": 16000,
+    "start": 12000,
+    "sign": 1,
+    "speed": 5,
+    "role": "fit",
+    "repeat": 3
+  }
+]
