@@ -1,0 +1,9 @@
+{
+  "candidate": "T1",
+  "candidate_sha256": "528e981f4e5070c1435ce455ceb8d79a334364baf028b48c019e31abb2726014",
+  "report_sha256": "6c3db460738d8672ace1c9db21605eb4003ae1a23118f1393ad36ef167c7e06a",
+  "reviewer": "site_operator",
+  "authority": "单独修订，确认T1，进入正式的实验E",
+  "use": "Independent unloaded current prediction only; strict and extra support reported separately",
+  "motion_release": false
+}
