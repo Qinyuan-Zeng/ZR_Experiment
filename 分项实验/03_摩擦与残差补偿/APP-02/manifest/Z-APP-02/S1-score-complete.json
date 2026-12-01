@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-01T14:45:04.672120+08:00",
+  "independent_sessions": 1,
+  "provisional": true,
+  "blind_sha256": "1cabad92cbb2dd91e1a458e68bb4c373784684672eec565021e612ef5848aed8",
+  "result_hashes": {
+    "S1阶段双门控.csv": "f494f3fc24ad74ad92519ea7abdc1165424a28695cfe81ae0105ec0269db790f",
+    "T3-2同域分段误差.csv": "2596da06f6151b7fa01a9a8a06b02cbb2586c992748b7b9b3cff7360f1fd0dd8",
+    "T3-2失效归因.csv": "bd50d807120a0352964c030206549bc9f94aaeb16432675bc5f7447748815043",
+    "T3-2运动覆盖.csv": "7553c8da8ea23e29e3faf628cc2489974dd455fbda843b62d45b4781819c8951",
+    "到位前盲区.csv": "04985f8e59c814612f9f0f6177d48af85d859404d81fd4c2a9344b0c7fa30b67",
+    "逐试次分窗分相位.csv": "8aa38c79ba7c076b4866d7505e350f9b0f3d683aa72446becca2ace951ab36d5"
+  }
+}

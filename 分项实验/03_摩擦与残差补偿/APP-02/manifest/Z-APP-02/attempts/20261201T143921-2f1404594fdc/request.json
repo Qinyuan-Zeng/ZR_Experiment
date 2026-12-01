@@ -1,0 +1,23 @@
+{
+  "trial": {
+    "slot_id": "S1-R1-V4",
+    "session": "S1",
+    "round": 1,
+    "order_in_session": 2,
+    "condition": "V4",
+    "role": "core",
+    "start_pulse": 12500,
+    "target_pulse": 16500,
+    "speed_pulse_s": 9000,
+    "hold_ms": 2000,
+    "id": "S1-R1-V4",
+    "start": 12500,
+    "target": 16500,
+    "speed": 9.0,
+    "sign": 1
+  },
+  "session": "Z-APP-02-S1-20261201T143909",
+  "authorization": "现场操作者已确认 Z-APP-02 S1 14条、空载位置伺服且与弹簧隔离、R固定、急停限位抱闸可用、停车余量和人员就绪；沿用确认的D-EXT保护",
+  "started_at": "2026-12-01T14:39:21.185750+08:00",
+  "protocol_sha256": "2ce4e3992946f236b5007481bb31e17a123c7998acf1499b29afa7d5be6acacd"
+}

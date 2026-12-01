@@ -1,0 +1,52 @@
+{
+  "order": [
+    "S1-R1-W1",
+    "S1-R1-V4",
+    "S1-R1-V6",
+    "S1-R1-V1",
+    "S1-R1-V3",
+    "S1-R1-V5",
+    "S1-R1-V2",
+    "S1-R2-V3",
+    "S1-R2-V4",
+    "S1-R2-V1",
+    "S1-R2-V6",
+    "S1-R2-W2",
+    "S1-R2-V2",
+    "S1-R2-V5"
+  ],
+  "accepted": {
+    "S1-R1-W1": "20261201T143909-09256cd652dc",
+    "S1-R1-V4": "20261201T143921-2f1404594fdc",
+    "S1-R1-V6": "20261201T143930-6d4cbff6fe3b",
+    "S1-R1-V1": "20261201T143939-ef4a2f7d09f9",
+    "S1-R1-V3": "20261201T143950-7736e12edc36",
+    "S1-R1-V5": "20261201T143956-a93f69e8229d",
+    "S1-R1-V2": "20261201T144006-0d01cbe61141",
+    "S1-R2-V3": "20261201T144016-c375fe47d559",
+    "S1-R2-V4": "20261201T144022-14d4b7cf78b5",
+    "S1-R2-V1": "20261201T144030-db4949148abe",
+    "S1-R2-V6": "20261201T144039-3c19fd9f3f85",
+    "S1-R2-W2": "20261201T144048-d97b796c51af",
+    "S1-R2-V2": "20261201T144100-2b6c97b02d1b",
+    "S1-R2-V5": "20261201T144111-0729443571dc"
+  },
+  "files": {
+    "attempts\\20261201T143909-09256cd652dc\\blind.json": "d71c204d699d882b3b2b54cef9b24ab784c7df84306a5a3fcb8559b76d26fed8",
+    "attempts\\20261201T143921-2f1404594fdc\\blind.json": "4f1e7af21428d2f10985c0d625ed3ca447625b7d75a9c77df117c87b46cdbfbc",
+    "attempts\\20261201T143930-6d4cbff6fe3b\\blind.json": "44f8c1ebf15a98467d14c4f5939a8750e62429c902b346a475bc08db2e44171f",
+    "attempts\\20261201T143939-ef4a2f7d09f9\\blind.json": "13e5e1f669877f62cd3181b8b685dcb22df6dcca6f175cb87e40c9aab94778f6",
+    "attempts\\20261201T143950-7736e12edc36\\blind.json": "ecad9167c38a792d91f6980d6a1dec371c2454ab32dde8a7bfdbea20e9ef03e4",
+    "attempts\\20261201T143956-a93f69e8229d\\blind.json": "2e9fba09aede347a37c796b0577355ba9aa19834195be86205d276f99d4c7cd8",
+    "attempts\\20261201T144006-0d01cbe61141\\blind.json": "e17cda2813a8ee9496a3992d0b01bec16d40126a1f11fec8d319246a2df0706c",
+    "attempts\\20261201T144016-c375fe47d559\\blind.json": "ae0a81d9218d3ef83230c6b15d7c9afe25d0811ed41a3493b518255fd4ef7f80",
+    "attempts\\20261201T144022-14d4b7cf78b5\\blind.json": "0c75f80cec433191cf9c4a687500706078bb7b7e8c13f5912f557e633ac273e4",
+    "attempts\\20261201T144030-db4949148abe\\blind.json": "ddf809b4060dcf82b0b6ea5cde4d61aa718c6ad76ef7a49b4fee243198565ca6",
+    "attempts\\20261201T144039-3c19fd9f3f85\\blind.json": "d3468aa8b10e8345d59e36787f10864aa999b05649d4e622589cfa0260abaf13",
+    "attempts\\20261201T144048-d97b796c51af\\blind.json": "74f756c52ba33d9f9407065a814ba208f37c90adb9f7c5c547a701ea56dbb368",
+    "attempts\\20261201T144100-2b6c97b02d1b\\blind.json": "95a84419d9a8099f15b2a9323066a8890ac842bff0aed99c12bbd854b4165c5a",
+    "attempts\\20261201T144111-0729443571dc\\blind.json": "6dcff671f0d2d2ab12a8f91e5d1bbcb31d45b8fcf8a4ec41035ffab6ca11ef5e"
+  },
+  "at": "2026-12-01T14:41:20.253873+08:00",
+  "failures": {}
+}

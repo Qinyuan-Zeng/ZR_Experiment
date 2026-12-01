@@ -1,0 +1,44 @@
+{
+  "trial": {
+    "slot_id": "S1-R2-W2",
+    "session": "S1",
+    "round": 2,
+    "order_in_session": 12,
+    "condition": "W2",
+    "role": "weak",
+    "start_pulse": 16000,
+    "target_pulse": 20000,
+    "speed_pulse_s": 7500,
+    "hold_ms": 6000,
+    "id": "S1-R2-W2",
+    "start": 16000,
+    "target": 20000,
+    "speed": 7.5,
+    "sign": 1
+  },
+  "attempt": "20261201T144048-d97b796c51af",
+  "batch": {
+    "pre.txt": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103",
+    "post.txt": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39",
+    "native.txt": "8ec9640434ba911bb51bf27bddf238e792c5d8a50cba25efdb5d4c05140f1162",
+    "request.txt": "9e48b430dc39b0bb5c755212632b8b36036c35dcaaad54e29dc7cb4c7b343f79",
+    "request.json": "2491ad6e1b5cf0ae6a11237dcca4570fe4a576e45f01d167893d5c6200f5c8ae",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "console.txt": "10c650ba23d2ffd81235d1e901bffb5fe09b3f7964f4fe9535b97a493e991efe"
+  },
+  "accepted": true,
+  "quality": {
+    "measured_speed_mm_s": 7.6,
+    "arrival_pulse": 19996.0,
+    "frames": 152565,
+    "watch_period_us": 50.0,
+    "arrival_to_hold_end_ms": 6010.85,
+    "guaranteed_hold_ms": 6010.15,
+    "inputs": {
+      "APP-02/data/raw/Z-APP-02/20261201T144048-d97b796c51af/S1-R2-W2.txt": "b31fa966015b67f085981b89d990404016546356b033af6ec293fec0eca3ac5b",
+      "APP-02/data/raw/Z-APP-02/20261201T144048-d97b796c51af/S1-R2-W2.csv": "9ef45df06405d0a2aadecdbd2ab3cd5d16a03770fe1984d98e309e72bf5d08c4",
+      "APP-02/data/raw/Z-APP-02/20261201T144048-d97b796c51af/S1-R2-W2.sdk.csv": "178e16b8e3daa0a5f6d7483c74a925807b5ec67a1ccea3e720e8765c710f1874",
+      "APP-02/data/raw/Z-APP-02/20261201T144048-d97b796c51af/S1-R2-W2.batches.csv": "b127327d4a691e1c14f9c361d774026edef7b07d291f507b93d3772b9c9afe72"
+    }
+  }
+}

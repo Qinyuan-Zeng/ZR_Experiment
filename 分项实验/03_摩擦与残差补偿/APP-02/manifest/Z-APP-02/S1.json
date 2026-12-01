@@ -1,0 +1,44 @@
+{
+  "session": "Z-APP-02-S1-20261201T143909",
+  "at": "2026-12-01T14:39:09.698439+08:00",
+  "authorization": "现场操作者已确认 Z-APP-02 S1 14条、空载位置伺服且与弹簧隔离、R固定、急停限位抱闸可用、停车余量和人员就绪；沿用确认的D-EXT保护",
+  "first_readback_sha256": "edc9c028a96debe1088a6a07ce3d34b08accbf8faba1abc6ac57bf8ff75349c4",
+  "limits": {
+    "lo": 0,
+    "hi": 37000,
+    "reserve": 4000,
+    "follow": 500,
+    "min_stop": 0.99,
+    "response": 50
+  },
+  "quality": {
+    "motion_rmse": 15,
+    "motion_p95": 30,
+    "hold_rmse": 12,
+    "hold_p95": 25,
+    "hold_windows_s": [
+      [
+        0.2,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0.2,
+        2
+      ]
+    ],
+    "grid_ms": 5,
+    "watch_us": 50,
+    "pre_hold_ms": 1000,
+    "position_tolerance_pulse": 10,
+    "hold_span_pulse": 10,
+    "simple_stop_gap_ms": 50,
+    "no_output_in_denominator": true,
+    "no_output_not_zero": true
+  },
+  "field_position_pulse": 16000.0,
+  "independence": "S1 first ready session; no dual-session conclusion"
+}

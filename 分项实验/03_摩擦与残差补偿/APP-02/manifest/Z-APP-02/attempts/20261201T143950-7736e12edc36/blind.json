@@ -1,0 +1,44 @@
+{
+  "trial": {
+    "slot_id": "S1-R1-V3",
+    "session": "S1",
+    "round": 1,
+    "order_in_session": 5,
+    "condition": "V3",
+    "role": "core",
+    "start_pulse": 12500,
+    "target_pulse": 16500,
+    "speed_pulse_s": 6000,
+    "hold_ms": 2000,
+    "id": "S1-R1-V3",
+    "start": 12500,
+    "target": 16500,
+    "speed": 6.0,
+    "sign": 1
+  },
+  "attempt": "20261201T143950-7736e12edc36",
+  "batch": {
+    "pre.txt": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3",
+    "post.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "native.txt": "5133b17976dfc509a5b345dfe749b734a040f8a38667c91953e9f3520518d053",
+    "request.txt": "7b17166c9a8f45034ade08ea2f73fd913f3a2d23b1dc1c6e04dc5d1f212fdc26",
+    "request.json": "5873358aa23e92949faf10bbe2c791503e46893a1b088ce3b15d00416453ced7",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "console.txt": "5203bcd47711972b5e0e64227bd02b8c346e2eed117113638d3db68caf4c779b"
+  },
+  "accepted": true,
+  "quality": {
+    "measured_speed_mm_s": 6.0,
+    "arrival_pulse": 16496.0,
+    "frames": 74764,
+    "watch_period_us": 50.0,
+    "arrival_to_hold_end_ms": 2009.6,
+    "guaranteed_hold_ms": 2009.05,
+    "inputs": {
+      "APP-02/data/raw/Z-APP-02/20261201T143950-7736e12edc36/S1-R1-V3.txt": "42dc38998185e3656c9e903a2bd4013d2877207fb82476c6b0cf8e17cbeb9079",
+      "APP-02/data/raw/Z-APP-02/20261201T143950-7736e12edc36/S1-R1-V3.csv": "6d56b5dffabc071d88afb395400f9b120c7b76fb83196aab415f541aec809b0d",
+      "APP-02/data/raw/Z-APP-02/20261201T143950-7736e12edc36/S1-R1-V3.sdk.csv": "3f5d84d0d6118363e57edc61381f995bf6d6e5fb60bbcea3bbc48c210c66af8c",
+      "APP-02/data/raw/Z-APP-02/20261201T143950-7736e12edc36/S1-R1-V3.batches.csv": "484725a56f583e48dd04a982533a3a312c251fcdade7b0dbd230a93b1f6244b2"
+    }
+  }
+}
