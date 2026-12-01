@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="485" viewBox="0 0 1200 485">
+<rect width="1200" height="485" fill="white"/>
+<text x="55" y="43" text-anchor="start" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="23" fill="#202936">Frozen T1 strict movement coverage by exclusive gate</text>
+<line x1="200.0" y1="82" x2="200.0" y2="315" stroke="#d9e0e7"/>
+<text x="200.0" y="342" text-anchor="middle" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#202936">0%</text>
+<line x1="387.0" y1="82" x2="387.0" y2="315" stroke="#d9e0e7"/>
+<text x="387.0" y="342" text-anchor="middle" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#202936">20%</text>
+<line x1="574.0" y1="82" x2="574.0" y2="315" stroke="#d9e0e7"/>
+<text x="574.0" y="342" text-anchor="middle" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#202936">40%</text>
+<line x1="761.0" y1="82" x2="761.0" y2="315" stroke="#d9e0e7"/>
+<text x="761.0" y="342" text-anchor="middle" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#202936">60%</text>
+<line x1="948.0" y1="82" x2="948.0" y2="315" stroke="#d9e0e7"/>
+<text x="948.0" y="342" text-anchor="middle" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#202936">80%</text>
+<line x1="1135.0" y1="82" x2="1135.0" y2="315" stroke="#d9e0e7"/>
+<text x="1135.0" y="342" text-anchor="middle" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#202936">100%</text>
+<rect x="200" y="82" width="935" height="233" fill="none" stroke="#515c69"/>
+<text x="185" y="128" text-anchor="end" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="17" fill="#202936">D-EXT</text>
+<rect x="200" y="103" width="669.9793454083253" height="34" fill="#24638b" stroke="none"/>
+<rect x="869.9793454083253" y="103" width="148.2570702256117" height="34" fill="#c06b2d" stroke="none"/>
+<rect x="1018.236415633937" y="103" width="69.8204639339053" height="34" fill="#6b9477" stroke="none"/>
+<rect x="1088.0568795678423" y="103" width="26.739752144899903" height="34" fill="#7d658f" stroke="none"/>
+<rect x="1114.7966317127423" y="103" width="20.203368287257707" height="34" fill="#c99d51" stroke="none"/>
+<rect x="1135.0" y="103" width="0.0" height="34" fill="#89939c" stroke="none"/>
+<text x="208" y="127" text-anchor="start" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="white">2,255/3,147</text>
+<text x="185" y="198" text-anchor="end" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="17" fill="#202936">E02</text>
+<rect x="200" y="173" width="688.5825242718447" height="34" fill="#24638b" stroke="none"/>
+<rect x="888.5825242718447" y="173" width="0.0" height="34" fill="#c06b2d" stroke="none"/>
+<rect x="888.5825242718447" y="173" width="163.23300970873785" height="34" fill="#6b9477" stroke="none"/>
+<rect x="1051.8155339805826" y="173" width="10.398058252427184" height="34" fill="#7d658f" stroke="none"/>
+<rect x="1062.2135922330099" y="173" width="72.29126213592232" height="34" fill="#c99d51" stroke="none"/>
+<rect x="1134.5048543689322" y="173" width="0.49514563106796117" height="34" fill="#89939c" stroke="none"/>
+<text x="208" y="197" text-anchor="start" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="white">4,172/5,665</text>
+<text x="185" y="268" text-anchor="end" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="17" fill="#202936">APP-01</text>
+<rect x="200" y="243" width="464.72361809045225" height="34" fill="#24638b" stroke="none"/>
+<rect x="664.7236180904522" y="243" width="0.0" height="34" fill="#c06b2d" stroke="none"/>
+<rect x="664.7236180904522" y="243" width="431.4070351758794" height="34" fill="#6b9477" stroke="none"/>
+<rect x="1096.1306532663316" y="243" width="10.251256281407036" height="34" fill="#7d658f" stroke="none"/>
+<rect x="1106.3819095477386" y="243" width="28.618090452261306" height="34" fill="#c99d51" stroke="none"/>
+<rect x="1135.0" y="243" width="0.0" height="34" fill="#89939c" stroke="none"/>
+<text x="208" y="267" text-anchor="start" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="white">1,088/2,189</text>
+<rect x="200" y="377" width="22" height="13" fill="#24638b" stroke="none"/>
+<text x="229" y="390" text-anchor="start" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#202936">Valid</text>
+<rect x="510" y="377" width="22" height="13" fill="#c06b2d" stroke="none"/>
+<text x="539" y="390" text-anchor="start" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#202936">F1 position</text>
+<rect x="820" y="377" width="22" height="13" fill="#6b9477" stroke="none"/>
+<text x="849" y="390" text-anchor="start" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#202936">Startup / speed</text>
+<rect x="200" y="416" width="22" height="13" fill="#7d658f" stroke="none"/>
+<text x="229" y="429" text-anchor="start" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#202936">Short ramp</text>
+<rect x="510" y="416" width="22" height="13" fill="#c99d51" stroke="none"/>
+<text x="539" y="429" text-anchor="start" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#202936">Acceleration / window agreement</text>
+<rect x="820" y="416" width="22" height="13" fill="#89939c" stroke="none"/>
+<text x="849" y="429" text-anchor="start" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="15" fill="#202936">Other gates</text>
+</svg>

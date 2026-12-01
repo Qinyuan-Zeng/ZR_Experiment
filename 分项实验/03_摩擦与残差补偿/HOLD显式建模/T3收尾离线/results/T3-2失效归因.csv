@@ -1,0 +1,1009 @@
+dataset,scope,group,total,strict,native,invalid,reason,exclusive,overlapping
+D-EXT,motion,all,3147,2255,2289,892,clock_or_derivative,0,0
+D-EXT,motion,all,3147,2255,2289,892,outside_F1_position,499,499
+D-EXT,motion,all,3147,2255,2289,892,startup_or_near_zero,235,258
+D-EXT,motion,all,3147,2255,2289,892,outside_F1_speed,0,258
+D-EXT,motion,all,3147,2255,2289,892,short_ramp,90,312
+D-EXT,motion,all,3147,2255,2289,892,acceleration_baseline,34,241
+D-EXT,motion,all,3147,2255,2289,892,dual_window_inconsistent,34,875
+D-EXT,motion,all,3147,2255,2289,892,S2_missing_history,0,0
+D-EXT,motion,all,3147,2255,2289,892,S2_outside_F1_speed,0,257
+D-EXT,motion,all,3147,2255,2289,892,S2_acceleration,0,241
+D-EXT,motion,all,3147,2255,2289,892,replay_quality_gate,0,892
+D-EXT,motion,all,3147,2255,2289,892,joint_support_unclassified,0,892
+D-EXT,motion,family:DEXT,3147,2255,2289,892,clock_or_derivative,0,0
+D-EXT,motion,family:DEXT,3147,2255,2289,892,outside_F1_position,499,499
+D-EXT,motion,family:DEXT,3147,2255,2289,892,startup_or_near_zero,235,258
+D-EXT,motion,family:DEXT,3147,2255,2289,892,outside_F1_speed,0,258
+D-EXT,motion,family:DEXT,3147,2255,2289,892,short_ramp,90,312
+D-EXT,motion,family:DEXT,3147,2255,2289,892,acceleration_baseline,34,241
+D-EXT,motion,family:DEXT,3147,2255,2289,892,dual_window_inconsistent,34,875
+D-EXT,motion,family:DEXT,3147,2255,2289,892,S2_missing_history,0,0
+D-EXT,motion,family:DEXT,3147,2255,2289,892,S2_outside_F1_speed,0,257
+D-EXT,motion,family:DEXT,3147,2255,2289,892,S2_acceleration,0,241
+D-EXT,motion,family:DEXT,3147,2255,2289,892,replay_quality_gate,0,892
+D-EXT,motion,family:DEXT,3147,2255,2289,892,joint_support_unclassified,0,892
+D-EXT,motion,phase:accelerate,75,4,8,71,clock_or_derivative,0,0
+D-EXT,motion,phase:accelerate,75,4,8,71,outside_F1_position,27,27
+D-EXT,motion,phase:accelerate,75,4,8,71,startup_or_near_zero,0,0
+D-EXT,motion,phase:accelerate,75,4,8,71,outside_F1_speed,0,0
+D-EXT,motion,phase:accelerate,75,4,8,71,short_ramp,31,49
+D-EXT,motion,phase:accelerate,75,4,8,71,acceleration_baseline,9,43
+D-EXT,motion,phase:accelerate,75,4,8,71,dual_window_inconsistent,4,60
+D-EXT,motion,phase:accelerate,75,4,8,71,S2_missing_history,0,0
+D-EXT,motion,phase:accelerate,75,4,8,71,S2_outside_F1_speed,0,0
+D-EXT,motion,phase:accelerate,75,4,8,71,S2_acceleration,0,43
+D-EXT,motion,phase:accelerate,75,4,8,71,replay_quality_gate,0,71
+D-EXT,motion,phase:accelerate,75,4,8,71,joint_support_unclassified,0,71
+D-EXT,motion,phase:brake,77,0,5,77,clock_or_derivative,0,0
+D-EXT,motion,phase:brake,77,0,5,77,outside_F1_position,9,9
+D-EXT,motion,phase:brake,77,0,5,77,startup_or_near_zero,0,0
+D-EXT,motion,phase:brake,77,0,5,77,outside_F1_speed,0,0
+D-EXT,motion,phase:brake,77,0,5,77,short_ramp,43,49
+D-EXT,motion,phase:brake,77,0,5,77,acceleration_baseline,20,72
+D-EXT,motion,phase:brake,77,0,5,77,dual_window_inconsistent,5,71
+D-EXT,motion,phase:brake,77,0,5,77,S2_missing_history,0,0
+D-EXT,motion,phase:brake,77,0,5,77,S2_outside_F1_speed,0,0
+D-EXT,motion,phase:brake,77,0,5,77,S2_acceleration,0,72
+D-EXT,motion,phase:brake,77,0,5,77,replay_quality_gate,0,77
+D-EXT,motion,phase:brake,77,0,5,77,joint_support_unclassified,0,77
+D-EXT,motion,phase:cruise,2705,2251,2274,454,clock_or_derivative,0,0
+D-EXT,motion,phase:cruise,2705,2251,2274,454,outside_F1_position,431,431
+D-EXT,motion,phase:cruise,2705,2251,2274,454,startup_or_near_zero,0,0
+D-EXT,motion,phase:cruise,2705,2251,2274,454,outside_F1_speed,0,0
+D-EXT,motion,phase:cruise,2705,2251,2274,454,short_ramp,0,0
+D-EXT,motion,phase:cruise,2705,2251,2274,454,acceleration_baseline,0,0
+D-EXT,motion,phase:cruise,2705,2251,2274,454,dual_window_inconsistent,23,454
+D-EXT,motion,phase:cruise,2705,2251,2274,454,S2_missing_history,0,0
+D-EXT,motion,phase:cruise,2705,2251,2274,454,S2_outside_F1_speed,0,0
+D-EXT,motion,phase:cruise,2705,2251,2274,454,S2_acceleration,0,0
+D-EXT,motion,phase:cruise,2705,2251,2274,454,replay_quality_gate,0,454
+D-EXT,motion,phase:cruise,2705,2251,2274,454,joint_support_unclassified,0,454
+D-EXT,motion,phase:near_zero,194,0,0,194,clock_or_derivative,0,0
+D-EXT,motion,phase:near_zero,194,0,0,194,outside_F1_position,0,0
+D-EXT,motion,phase:near_zero,194,0,0,194,startup_or_near_zero,194,194
+D-EXT,motion,phase:near_zero,194,0,0,194,outside_F1_speed,0,194
+D-EXT,motion,phase:near_zero,194,0,0,194,short_ramp,0,142
+D-EXT,motion,phase:near_zero,194,0,0,194,acceleration_baseline,0,77
+D-EXT,motion,phase:near_zero,194,0,0,194,dual_window_inconsistent,0,194
+D-EXT,motion,phase:near_zero,194,0,0,194,S2_missing_history,0,0
+D-EXT,motion,phase:near_zero,194,0,0,194,S2_outside_F1_speed,0,193
+D-EXT,motion,phase:near_zero,194,0,0,194,S2_acceleration,0,77
+D-EXT,motion,phase:near_zero,194,0,0,194,replay_quality_gate,0,194
+D-EXT,motion,phase:near_zero,194,0,0,194,joint_support_unclassified,0,194
+D-EXT,motion,phase:startup,96,0,2,96,clock_or_derivative,0,0
+D-EXT,motion,phase:startup,96,0,2,96,outside_F1_position,32,32
+D-EXT,motion,phase:startup,96,0,2,96,startup_or_near_zero,41,64
+D-EXT,motion,phase:startup,96,0,2,96,outside_F1_speed,0,64
+D-EXT,motion,phase:startup,96,0,2,96,short_ramp,16,72
+D-EXT,motion,phase:startup,96,0,2,96,acceleration_baseline,5,49
+D-EXT,motion,phase:startup,96,0,2,96,dual_window_inconsistent,2,96
+D-EXT,motion,phase:startup,96,0,2,96,S2_missing_history,0,0
+D-EXT,motion,phase:startup,96,0,2,96,S2_outside_F1_speed,0,64
+D-EXT,motion,phase:startup,96,0,2,96,S2_acceleration,0,49
+D-EXT,motion,phase:startup,96,0,2,96,replay_quality_gate,0,96
+D-EXT,motion,phase:startup,96,0,2,96,joint_support_unclassified,0,96
+D-EXT,motion,start:8000,1051,468,469,583,clock_or_derivative,0,0
+D-EXT,motion,start:8000,1051,468,469,583,outside_F1_position,499,499
+D-EXT,motion,start:8000,1051,468,469,583,startup_or_near_zero,66,89
+D-EXT,motion,start:8000,1051,468,469,583,outside_F1_speed,0,89
+D-EXT,motion,start:8000,1051,468,469,583,short_ramp,10,107
+D-EXT,motion,start:8000,1051,468,469,583,acceleration_baseline,7,83
+D-EXT,motion,start:8000,1051,468,469,583,dual_window_inconsistent,1,580
+D-EXT,motion,start:8000,1051,468,469,583,S2_missing_history,0,0
+D-EXT,motion,start:8000,1051,468,469,583,S2_outside_F1_speed,0,88
+D-EXT,motion,start:8000,1051,468,469,583,S2_acceleration,0,83
+D-EXT,motion,start:8000,1051,468,469,583,replay_quality_gate,0,583
+D-EXT,motion,start:8000,1051,468,469,583,joint_support_unclassified,0,583
+D-EXT,motion,start:12000,1050,897,910,153,clock_or_derivative,0,0
+D-EXT,motion,start:12000,1050,897,910,153,outside_F1_position,0,0
+D-EXT,motion,start:12000,1050,897,910,153,startup_or_near_zero,87,87
+D-EXT,motion,start:12000,1050,897,910,153,outside_F1_speed,0,87
+D-EXT,motion,start:12000,1050,897,910,153,short_ramp,38,101
+D-EXT,motion,start:12000,1050,897,910,153,acceleration_baseline,15,80
+D-EXT,motion,start:12000,1050,897,910,153,dual_window_inconsistent,13,145
+D-EXT,motion,start:12000,1050,897,910,153,S2_missing_history,0,0
+D-EXT,motion,start:12000,1050,897,910,153,S2_outside_F1_speed,0,87
+D-EXT,motion,start:12000,1050,897,910,153,S2_acceleration,0,80
+D-EXT,motion,start:12000,1050,897,910,153,replay_quality_gate,0,153
+D-EXT,motion,start:12000,1050,897,910,153,joint_support_unclassified,0,153
+D-EXT,motion,start:16000,1046,890,910,156,clock_or_derivative,0,0
+D-EXT,motion,start:16000,1046,890,910,156,outside_F1_position,0,0
+D-EXT,motion,start:16000,1046,890,910,156,startup_or_near_zero,82,82
+D-EXT,motion,start:16000,1046,890,910,156,outside_F1_speed,0,82
+D-EXT,motion,start:16000,1046,890,910,156,short_ramp,42,104
+D-EXT,motion,start:16000,1046,890,910,156,acceleration_baseline,12,78
+D-EXT,motion,start:16000,1046,890,910,156,dual_window_inconsistent,20,150
+D-EXT,motion,start:16000,1046,890,910,156,S2_missing_history,0,0
+D-EXT,motion,start:16000,1046,890,910,156,S2_outside_F1_speed,0,82
+D-EXT,motion,start:16000,1046,890,910,156,S2_acceleration,0,78
+D-EXT,motion,start:16000,1046,890,910,156,replay_quality_gate,0,156
+D-EXT,motion,start:16000,1046,890,910,156,joint_support_unclassified,0,156
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29,clock_or_derivative,0,0
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29,outside_F1_position,27,27
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29,startup_or_near_zero,0,0
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29,outside_F1_speed,0,0
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29,short_ramp,1,19
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29,acceleration_baseline,1,17
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29,dual_window_inconsistent,0,28
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29,S2_missing_history,0,0
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29,S2_outside_F1_speed,0,0
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29,S2_acceleration,0,17
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29,replay_quality_gate,0,29
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29,joint_support_unclassified,0,29
+D-EXT,motion,start:8000:phase:brake,25,0,1,25,clock_or_derivative,0,0
+D-EXT,motion,start:8000:phase:brake,25,0,1,25,outside_F1_position,9,9
+D-EXT,motion,start:8000:phase:brake,25,0,1,25,startup_or_near_zero,0,0
+D-EXT,motion,start:8000:phase:brake,25,0,1,25,outside_F1_speed,0,0
+D-EXT,motion,start:8000:phase:brake,25,0,1,25,short_ramp,9,15
+D-EXT,motion,start:8000:phase:brake,25,0,1,25,acceleration_baseline,6,24
+D-EXT,motion,start:8000:phase:brake,25,0,1,25,dual_window_inconsistent,1,23
+D-EXT,motion,start:8000:phase:brake,25,0,1,25,S2_missing_history,0,0
+D-EXT,motion,start:8000:phase:brake,25,0,1,25,S2_outside_F1_speed,0,0
+D-EXT,motion,start:8000:phase:brake,25,0,1,25,S2_acceleration,0,24
+D-EXT,motion,start:8000:phase:brake,25,0,1,25,replay_quality_gate,0,25
+D-EXT,motion,start:8000:phase:brake,25,0,1,25,joint_support_unclassified,0,25
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431,clock_or_derivative,0,0
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431,outside_F1_position,431,431
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431,startup_or_near_zero,0,0
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431,outside_F1_speed,0,0
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431,short_ramp,0,0
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431,acceleration_baseline,0,0
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431,dual_window_inconsistent,0,431
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431,S2_missing_history,0,0
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431,S2_outside_F1_speed,0,0
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431,S2_acceleration,0,0
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431,replay_quality_gate,0,431
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431,joint_support_unclassified,0,431
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66,clock_or_derivative,0,0
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66,outside_F1_position,0,0
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66,startup_or_near_zero,66,66
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66,outside_F1_speed,0,66
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66,short_ramp,0,49
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66,acceleration_baseline,0,26
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66,dual_window_inconsistent,0,66
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66,S2_missing_history,0,0
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66,S2_outside_F1_speed,0,65
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66,S2_acceleration,0,26
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66,replay_quality_gate,0,66
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66,joint_support_unclassified,0,66
+D-EXT,motion,start:8000:phase:startup,32,0,0,32,clock_or_derivative,0,0
+D-EXT,motion,start:8000:phase:startup,32,0,0,32,outside_F1_position,32,32
+D-EXT,motion,start:8000:phase:startup,32,0,0,32,startup_or_near_zero,0,23
+D-EXT,motion,start:8000:phase:startup,32,0,0,32,outside_F1_speed,0,23
+D-EXT,motion,start:8000:phase:startup,32,0,0,32,short_ramp,0,24
+D-EXT,motion,start:8000:phase:startup,32,0,0,32,acceleration_baseline,0,16
+D-EXT,motion,start:8000:phase:startup,32,0,0,32,dual_window_inconsistent,0,32
+D-EXT,motion,start:8000:phase:startup,32,0,0,32,S2_missing_history,0,0
+D-EXT,motion,start:8000:phase:startup,32,0,0,32,S2_outside_F1_speed,0,23
+D-EXT,motion,start:8000:phase:startup,32,0,0,32,S2_acceleration,0,16
+D-EXT,motion,start:8000:phase:startup,32,0,0,32,replay_quality_gate,0,32
+D-EXT,motion,start:8000:phase:startup,32,0,0,32,joint_support_unclassified,0,32
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22,clock_or_derivative,0,0
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22,outside_F1_position,0,0
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22,startup_or_near_zero,0,0
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22,outside_F1_speed,0,0
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22,short_ramp,16,16
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22,acceleration_baseline,4,14
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22,dual_window_inconsistent,2,16
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22,S2_missing_history,0,0
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22,S2_outside_F1_speed,0,0
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22,S2_acceleration,0,14
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22,replay_quality_gate,0,22
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22,joint_support_unclassified,0,22
+D-EXT,motion,start:12000:phase:brake,25,0,2,25,clock_or_derivative,0,0
+D-EXT,motion,start:12000:phase:brake,25,0,2,25,outside_F1_position,0,0
+D-EXT,motion,start:12000:phase:brake,25,0,2,25,startup_or_near_zero,0,0
+D-EXT,motion,start:12000:phase:brake,25,0,2,25,outside_F1_speed,0,0
+D-EXT,motion,start:12000:phase:brake,25,0,2,25,short_ramp,15,15
+D-EXT,motion,start:12000:phase:brake,25,0,2,25,acceleration_baseline,8,23
+D-EXT,motion,start:12000:phase:brake,25,0,2,25,dual_window_inconsistent,2,23
+D-EXT,motion,start:12000:phase:brake,25,0,2,25,S2_missing_history,0,0
+D-EXT,motion,start:12000:phase:brake,25,0,2,25,S2_outside_F1_speed,0,0
+D-EXT,motion,start:12000:phase:brake,25,0,2,25,S2_acceleration,0,23
+D-EXT,motion,start:12000:phase:brake,25,0,2,25,replay_quality_gate,0,25
+D-EXT,motion,start:12000:phase:brake,25,0,2,25,joint_support_unclassified,0,25
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9,clock_or_derivative,0,0
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9,outside_F1_position,0,0
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9,startup_or_near_zero,0,0
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9,outside_F1_speed,0,0
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9,short_ramp,0,0
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9,acceleration_baseline,0,0
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9,dual_window_inconsistent,9,9
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9,S2_missing_history,0,0
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9,S2_outside_F1_speed,0,0
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9,S2_acceleration,0,0
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9,replay_quality_gate,0,9
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9,joint_support_unclassified,0,9
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65,clock_or_derivative,0,0
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65,outside_F1_position,0,0
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65,startup_or_near_zero,65,65
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65,outside_F1_speed,0,65
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65,short_ramp,0,46
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65,acceleration_baseline,0,26
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65,dual_window_inconsistent,0,65
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65,S2_missing_history,0,0
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65,S2_outside_F1_speed,0,65
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65,S2_acceleration,0,26
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65,replay_quality_gate,0,65
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65,joint_support_unclassified,0,65
+D-EXT,motion,start:12000:phase:startup,32,0,0,32,clock_or_derivative,0,0
+D-EXT,motion,start:12000:phase:startup,32,0,0,32,outside_F1_position,0,0
+D-EXT,motion,start:12000:phase:startup,32,0,0,32,startup_or_near_zero,22,22
+D-EXT,motion,start:12000:phase:startup,32,0,0,32,outside_F1_speed,0,22
+D-EXT,motion,start:12000:phase:startup,32,0,0,32,short_ramp,7,24
+D-EXT,motion,start:12000:phase:startup,32,0,0,32,acceleration_baseline,3,17
+D-EXT,motion,start:12000:phase:startup,32,0,0,32,dual_window_inconsistent,0,32
+D-EXT,motion,start:12000:phase:startup,32,0,0,32,S2_missing_history,0,0
+D-EXT,motion,start:12000:phase:startup,32,0,0,32,S2_outside_F1_speed,0,22
+D-EXT,motion,start:12000:phase:startup,32,0,0,32,S2_acceleration,0,17
+D-EXT,motion,start:12000:phase:startup,32,0,0,32,replay_quality_gate,0,32
+D-EXT,motion,start:12000:phase:startup,32,0,0,32,joint_support_unclassified,0,32
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20,clock_or_derivative,0,0
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20,outside_F1_position,0,0
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20,startup_or_near_zero,0,0
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20,outside_F1_speed,0,0
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20,short_ramp,14,14
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20,acceleration_baseline,4,12
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20,dual_window_inconsistent,2,16
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20,S2_missing_history,0,0
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20,S2_outside_F1_speed,0,0
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20,S2_acceleration,0,12
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20,replay_quality_gate,0,20
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20,joint_support_unclassified,0,20
+D-EXT,motion,start:16000:phase:brake,27,0,2,27,clock_or_derivative,0,0
+D-EXT,motion,start:16000:phase:brake,27,0,2,27,outside_F1_position,0,0
+D-EXT,motion,start:16000:phase:brake,27,0,2,27,startup_or_near_zero,0,0
+D-EXT,motion,start:16000:phase:brake,27,0,2,27,outside_F1_speed,0,0
+D-EXT,motion,start:16000:phase:brake,27,0,2,27,short_ramp,19,19
+D-EXT,motion,start:16000:phase:brake,27,0,2,27,acceleration_baseline,6,25
+D-EXT,motion,start:16000:phase:brake,27,0,2,27,dual_window_inconsistent,2,25
+D-EXT,motion,start:16000:phase:brake,27,0,2,27,S2_missing_history,0,0
+D-EXT,motion,start:16000:phase:brake,27,0,2,27,S2_outside_F1_speed,0,0
+D-EXT,motion,start:16000:phase:brake,27,0,2,27,S2_acceleration,0,25
+D-EXT,motion,start:16000:phase:brake,27,0,2,27,replay_quality_gate,0,27
+D-EXT,motion,start:16000:phase:brake,27,0,2,27,joint_support_unclassified,0,27
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14,clock_or_derivative,0,0
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14,outside_F1_position,0,0
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14,startup_or_near_zero,0,0
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14,outside_F1_speed,0,0
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14,short_ramp,0,0
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14,acceleration_baseline,0,0
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14,dual_window_inconsistent,14,14
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14,S2_missing_history,0,0
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14,S2_outside_F1_speed,0,0
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14,S2_acceleration,0,0
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14,replay_quality_gate,0,14
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14,joint_support_unclassified,0,14
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63,clock_or_derivative,0,0
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63,outside_F1_position,0,0
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63,startup_or_near_zero,63,63
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63,outside_F1_speed,0,63
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63,short_ramp,0,47
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63,acceleration_baseline,0,25
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63,dual_window_inconsistent,0,63
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63,S2_missing_history,0,0
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63,S2_outside_F1_speed,0,63
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63,S2_acceleration,0,25
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63,replay_quality_gate,0,63
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63,joint_support_unclassified,0,63
+D-EXT,motion,start:16000:phase:startup,32,0,2,32,clock_or_derivative,0,0
+D-EXT,motion,start:16000:phase:startup,32,0,2,32,outside_F1_position,0,0
+D-EXT,motion,start:16000:phase:startup,32,0,2,32,startup_or_near_zero,19,19
+D-EXT,motion,start:16000:phase:startup,32,0,2,32,outside_F1_speed,0,19
+D-EXT,motion,start:16000:phase:startup,32,0,2,32,short_ramp,9,24
+D-EXT,motion,start:16000:phase:startup,32,0,2,32,acceleration_baseline,2,16
+D-EXT,motion,start:16000:phase:startup,32,0,2,32,dual_window_inconsistent,2,32
+D-EXT,motion,start:16000:phase:startup,32,0,2,32,S2_missing_history,0,0
+D-EXT,motion,start:16000:phase:startup,32,0,2,32,S2_outside_F1_speed,0,19
+D-EXT,motion,start:16000:phase:startup,32,0,2,32,S2_acceleration,0,16
+D-EXT,motion,start:16000:phase:startup,32,0,2,32,replay_quality_gate,0,32
+D-EXT,motion,start:16000:phase:startup,32,0,2,32,joint_support_unclassified,0,32
+D-EXT,official_loading,all,2857,2255,2287,602,clock_or_derivative,0,0
+D-EXT,official_loading,all,2857,2255,2287,602,outside_F1_position,467,467
+D-EXT,official_loading,all,2857,2255,2287,602,startup_or_near_zero,0,0
+D-EXT,official_loading,all,2857,2255,2287,602,outside_F1_speed,0,0
+D-EXT,official_loading,all,2857,2255,2287,602,short_ramp,74,98
+D-EXT,official_loading,all,2857,2255,2287,602,acceleration_baseline,29,115
+D-EXT,official_loading,all,2857,2255,2287,602,dual_window_inconsistent,32,585
+D-EXT,official_loading,all,2857,2255,2287,602,S2_missing_history,0,0
+D-EXT,official_loading,all,2857,2255,2287,602,S2_outside_F1_speed,0,0
+D-EXT,official_loading,all,2857,2255,2287,602,S2_acceleration,0,115
+D-EXT,official_loading,all,2857,2255,2287,602,replay_quality_gate,0,602
+D-EXT,official_loading,all,2857,2255,2287,602,joint_support_unclassified,0,602
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602,clock_or_derivative,0,0
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602,outside_F1_position,467,467
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602,startup_or_near_zero,0,0
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602,outside_F1_speed,0,0
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602,short_ramp,74,98
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602,acceleration_baseline,29,115
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602,dual_window_inconsistent,32,585
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602,S2_missing_history,0,0
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602,S2_outside_F1_speed,0,0
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602,S2_acceleration,0,115
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602,replay_quality_gate,0,602
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602,joint_support_unclassified,0,602
+D-EXT,official_loading,phase:accelerate,75,4,8,71,clock_or_derivative,0,0
+D-EXT,official_loading,phase:accelerate,75,4,8,71,outside_F1_position,27,27
+D-EXT,official_loading,phase:accelerate,75,4,8,71,startup_or_near_zero,0,0
+D-EXT,official_loading,phase:accelerate,75,4,8,71,outside_F1_speed,0,0
+D-EXT,official_loading,phase:accelerate,75,4,8,71,short_ramp,31,49
+D-EXT,official_loading,phase:accelerate,75,4,8,71,acceleration_baseline,9,43
+D-EXT,official_loading,phase:accelerate,75,4,8,71,dual_window_inconsistent,4,60
+D-EXT,official_loading,phase:accelerate,75,4,8,71,S2_missing_history,0,0
+D-EXT,official_loading,phase:accelerate,75,4,8,71,S2_outside_F1_speed,0,0
+D-EXT,official_loading,phase:accelerate,75,4,8,71,S2_acceleration,0,43
+D-EXT,official_loading,phase:accelerate,75,4,8,71,replay_quality_gate,0,71
+D-EXT,official_loading,phase:accelerate,75,4,8,71,joint_support_unclassified,0,71
+D-EXT,official_loading,phase:brake,77,0,5,77,clock_or_derivative,0,0
+D-EXT,official_loading,phase:brake,77,0,5,77,outside_F1_position,9,9
+D-EXT,official_loading,phase:brake,77,0,5,77,startup_or_near_zero,0,0
+D-EXT,official_loading,phase:brake,77,0,5,77,outside_F1_speed,0,0
+D-EXT,official_loading,phase:brake,77,0,5,77,short_ramp,43,49
+D-EXT,official_loading,phase:brake,77,0,5,77,acceleration_baseline,20,72
+D-EXT,official_loading,phase:brake,77,0,5,77,dual_window_inconsistent,5,71
+D-EXT,official_loading,phase:brake,77,0,5,77,S2_missing_history,0,0
+D-EXT,official_loading,phase:brake,77,0,5,77,S2_outside_F1_speed,0,0
+D-EXT,official_loading,phase:brake,77,0,5,77,S2_acceleration,0,72
+D-EXT,official_loading,phase:brake,77,0,5,77,replay_quality_gate,0,77
+D-EXT,official_loading,phase:brake,77,0,5,77,joint_support_unclassified,0,77
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454,clock_or_derivative,0,0
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454,outside_F1_position,431,431
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454,startup_or_near_zero,0,0
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454,outside_F1_speed,0,0
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454,short_ramp,0,0
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454,acceleration_baseline,0,0
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454,dual_window_inconsistent,23,454
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454,S2_missing_history,0,0
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454,S2_outside_F1_speed,0,0
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454,S2_acceleration,0,0
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454,replay_quality_gate,0,454
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454,joint_support_unclassified,0,454
+D-EXT,official_loading,start:8000,953,468,469,485,clock_or_derivative,0,0
+D-EXT,official_loading,start:8000,953,468,469,485,outside_F1_position,467,467
+D-EXT,official_loading,start:8000,953,468,469,485,startup_or_near_zero,0,0
+D-EXT,official_loading,start:8000,953,468,469,485,outside_F1_speed,0,0
+D-EXT,official_loading,start:8000,953,468,469,485,short_ramp,10,34
+D-EXT,official_loading,start:8000,953,468,469,485,acceleration_baseline,7,41
+D-EXT,official_loading,start:8000,953,468,469,485,dual_window_inconsistent,1,482
+D-EXT,official_loading,start:8000,953,468,469,485,S2_missing_history,0,0
+D-EXT,official_loading,start:8000,953,468,469,485,S2_outside_F1_speed,0,0
+D-EXT,official_loading,start:8000,953,468,469,485,S2_acceleration,0,41
+D-EXT,official_loading,start:8000,953,468,469,485,replay_quality_gate,0,485
+D-EXT,official_loading,start:8000,953,468,469,485,joint_support_unclassified,0,485
+D-EXT,official_loading,start:12000,953,897,910,56,clock_or_derivative,0,0
+D-EXT,official_loading,start:12000,953,897,910,56,outside_F1_position,0,0
+D-EXT,official_loading,start:12000,953,897,910,56,startup_or_near_zero,0,0
+D-EXT,official_loading,start:12000,953,897,910,56,outside_F1_speed,0,0
+D-EXT,official_loading,start:12000,953,897,910,56,short_ramp,31,31
+D-EXT,official_loading,start:12000,953,897,910,56,acceleration_baseline,12,37
+D-EXT,official_loading,start:12000,953,897,910,56,dual_window_inconsistent,13,48
+D-EXT,official_loading,start:12000,953,897,910,56,S2_missing_history,0,0
+D-EXT,official_loading,start:12000,953,897,910,56,S2_outside_F1_speed,0,0
+D-EXT,official_loading,start:12000,953,897,910,56,S2_acceleration,0,37
+D-EXT,official_loading,start:12000,953,897,910,56,replay_quality_gate,0,56
+D-EXT,official_loading,start:12000,953,897,910,56,joint_support_unclassified,0,56
+D-EXT,official_loading,start:16000,951,890,908,61,clock_or_derivative,0,0
+D-EXT,official_loading,start:16000,951,890,908,61,outside_F1_position,0,0
+D-EXT,official_loading,start:16000,951,890,908,61,startup_or_near_zero,0,0
+D-EXT,official_loading,start:16000,951,890,908,61,outside_F1_speed,0,0
+D-EXT,official_loading,start:16000,951,890,908,61,short_ramp,33,33
+D-EXT,official_loading,start:16000,951,890,908,61,acceleration_baseline,10,37
+D-EXT,official_loading,start:16000,951,890,908,61,dual_window_inconsistent,18,55
+D-EXT,official_loading,start:16000,951,890,908,61,S2_missing_history,0,0
+D-EXT,official_loading,start:16000,951,890,908,61,S2_outside_F1_speed,0,0
+D-EXT,official_loading,start:16000,951,890,908,61,S2_acceleration,0,37
+D-EXT,official_loading,start:16000,951,890,908,61,replay_quality_gate,0,61
+D-EXT,official_loading,start:16000,951,890,908,61,joint_support_unclassified,0,61
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29,clock_or_derivative,0,0
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29,outside_F1_position,27,27
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29,startup_or_near_zero,0,0
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29,outside_F1_speed,0,0
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29,short_ramp,1,19
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29,acceleration_baseline,1,17
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29,dual_window_inconsistent,0,28
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29,S2_missing_history,0,0
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29,S2_outside_F1_speed,0,0
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29,S2_acceleration,0,17
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29,replay_quality_gate,0,29
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29,joint_support_unclassified,0,29
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25,clock_or_derivative,0,0
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25,outside_F1_position,9,9
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25,startup_or_near_zero,0,0
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25,outside_F1_speed,0,0
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25,short_ramp,9,15
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25,acceleration_baseline,6,24
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25,dual_window_inconsistent,1,23
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25,S2_missing_history,0,0
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25,S2_outside_F1_speed,0,0
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25,S2_acceleration,0,24
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25,replay_quality_gate,0,25
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25,joint_support_unclassified,0,25
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431,clock_or_derivative,0,0
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431,outside_F1_position,431,431
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431,startup_or_near_zero,0,0
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431,outside_F1_speed,0,0
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431,short_ramp,0,0
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431,acceleration_baseline,0,0
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431,dual_window_inconsistent,0,431
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431,S2_missing_history,0,0
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431,S2_outside_F1_speed,0,0
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431,S2_acceleration,0,0
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431,replay_quality_gate,0,431
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431,joint_support_unclassified,0,431
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22,clock_or_derivative,0,0
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22,outside_F1_position,0,0
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22,startup_or_near_zero,0,0
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22,outside_F1_speed,0,0
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22,short_ramp,16,16
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22,acceleration_baseline,4,14
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22,dual_window_inconsistent,2,16
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22,S2_missing_history,0,0
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22,S2_outside_F1_speed,0,0
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22,S2_acceleration,0,14
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22,replay_quality_gate,0,22
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22,joint_support_unclassified,0,22
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25,clock_or_derivative,0,0
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25,outside_F1_position,0,0
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25,startup_or_near_zero,0,0
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25,outside_F1_speed,0,0
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25,short_ramp,15,15
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25,acceleration_baseline,8,23
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25,dual_window_inconsistent,2,23
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25,S2_missing_history,0,0
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25,S2_outside_F1_speed,0,0
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25,S2_acceleration,0,23
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25,replay_quality_gate,0,25
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25,joint_support_unclassified,0,25
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9,clock_or_derivative,0,0
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9,outside_F1_position,0,0
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9,startup_or_near_zero,0,0
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9,outside_F1_speed,0,0
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9,short_ramp,0,0
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9,acceleration_baseline,0,0
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9,dual_window_inconsistent,9,9
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9,S2_missing_history,0,0
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9,S2_outside_F1_speed,0,0
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9,S2_acceleration,0,0
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9,replay_quality_gate,0,9
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9,joint_support_unclassified,0,9
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20,clock_or_derivative,0,0
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20,outside_F1_position,0,0
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20,startup_or_near_zero,0,0
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20,outside_F1_speed,0,0
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20,short_ramp,14,14
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20,acceleration_baseline,4,12
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20,dual_window_inconsistent,2,16
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20,S2_missing_history,0,0
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20,S2_outside_F1_speed,0,0
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20,S2_acceleration,0,12
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20,replay_quality_gate,0,20
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20,joint_support_unclassified,0,20
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27,clock_or_derivative,0,0
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27,outside_F1_position,0,0
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27,startup_or_near_zero,0,0
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27,outside_F1_speed,0,0
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27,short_ramp,19,19
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27,acceleration_baseline,6,25
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27,dual_window_inconsistent,2,25
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27,S2_missing_history,0,0
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27,S2_outside_F1_speed,0,0
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27,S2_acceleration,0,25
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27,replay_quality_gate,0,27
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27,joint_support_unclassified,0,27
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14,clock_or_derivative,0,0
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14,outside_F1_position,0,0
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14,startup_or_near_zero,0,0
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14,outside_F1_speed,0,0
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14,short_ramp,0,0
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14,acceleration_baseline,0,0
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14,dual_window_inconsistent,14,14
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14,S2_missing_history,0,0
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14,S2_outside_F1_speed,0,0
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14,S2_acceleration,0,0
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14,replay_quality_gate,0,14
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14,joint_support_unclassified,0,14
+D-EXT 4mm/s诊断,motion,all,629,579,584,50,clock_or_derivative,0,0
+D-EXT 4mm/s诊断,motion,all,629,579,584,50,outside_F1_position,0,0
+D-EXT 4mm/s诊断,motion,all,629,579,584,50,startup_or_near_zero,31,31
+D-EXT 4mm/s诊断,motion,all,629,579,584,50,outside_F1_speed,0,31
+D-EXT 4mm/s诊断,motion,all,629,579,584,50,short_ramp,14,45
+D-EXT 4mm/s诊断,motion,all,629,579,584,50,acceleration_baseline,0,28
+D-EXT 4mm/s诊断,motion,all,629,579,584,50,dual_window_inconsistent,5,49
+D-EXT 4mm/s诊断,motion,all,629,579,584,50,S2_missing_history,0,0
+D-EXT 4mm/s诊断,motion,all,629,579,584,50,S2_outside_F1_speed,0,31
+D-EXT 4mm/s诊断,motion,all,629,579,584,50,S2_acceleration,0,28
+D-EXT 4mm/s诊断,motion,all,629,579,584,50,replay_quality_gate,0,50
+D-EXT 4mm/s诊断,motion,all,629,579,584,50,joint_support_unclassified,0,50
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50,clock_or_derivative,0,0
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50,outside_F1_position,0,0
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50,startup_or_near_zero,31,31
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50,outside_F1_speed,0,31
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50,short_ramp,14,45
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50,acceleration_baseline,0,28
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50,dual_window_inconsistent,5,49
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50,S2_missing_history,0,0
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50,S2_outside_F1_speed,0,31
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50,S2_acceleration,0,28
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50,replay_quality_gate,0,50
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50,joint_support_unclassified,0,50
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7,clock_or_derivative,0,0
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7,outside_F1_position,0,0
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7,startup_or_near_zero,0,0
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7,outside_F1_speed,0,0
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7,short_ramp,7,7
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7,acceleration_baseline,0,7
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7,dual_window_inconsistent,0,6
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7,S2_missing_history,0,0
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7,S2_outside_F1_speed,0,0
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7,S2_acceleration,0,7
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7,replay_quality_gate,0,7
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7,joint_support_unclassified,0,7
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3,clock_or_derivative,0,0
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3,outside_F1_position,0,0
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3,startup_or_near_zero,0,0
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3,outside_F1_speed,0,0
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3,short_ramp,3,3
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3,acceleration_baseline,0,3
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3,dual_window_inconsistent,0,3
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3,S2_missing_history,0,0
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3,S2_outside_F1_speed,0,0
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3,S2_acceleration,0,3
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3,replay_quality_gate,0,3
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3,joint_support_unclassified,0,3
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5,clock_or_derivative,0,0
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5,outside_F1_position,0,0
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5,startup_or_near_zero,0,0
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5,outside_F1_speed,0,0
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5,short_ramp,0,0
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5,acceleration_baseline,0,0
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5,dual_window_inconsistent,5,5
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5,S2_missing_history,0,0
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5,S2_outside_F1_speed,0,0
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5,S2_acceleration,0,0
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5,replay_quality_gate,0,5
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5,joint_support_unclassified,0,5
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23,clock_or_derivative,0,0
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23,outside_F1_position,0,0
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23,startup_or_near_zero,23,23
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23,outside_F1_speed,0,23
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23,short_ramp,0,23
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23,acceleration_baseline,0,10
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23,dual_window_inconsistent,0,23
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23,S2_missing_history,0,0
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23,S2_outside_F1_speed,0,23
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23,S2_acceleration,0,10
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23,replay_quality_gate,0,23
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23,joint_support_unclassified,0,23
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12,clock_or_derivative,0,0
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12,outside_F1_position,0,0
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12,startup_or_near_zero,8,8
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12,outside_F1_speed,0,8
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12,short_ramp,4,12
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12,acceleration_baseline,0,8
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12,dual_window_inconsistent,0,12
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12,S2_missing_history,0,0
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12,S2_outside_F1_speed,0,8
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12,S2_acceleration,0,8
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12,replay_quality_gate,0,12
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12,joint_support_unclassified,0,12
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15,clock_or_derivative,0,0
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15,outside_F1_position,0,0
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15,startup_or_near_zero,0,0
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15,outside_F1_speed,0,0
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15,short_ramp,10,10
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15,acceleration_baseline,0,10
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15,dual_window_inconsistent,5,14
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15,S2_missing_history,0,0
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15,S2_outside_F1_speed,0,0
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15,S2_acceleration,0,10
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15,replay_quality_gate,0,15
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15,joint_support_unclassified,0,15
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15,clock_or_derivative,0,0
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15,outside_F1_position,0,0
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15,startup_or_near_zero,0,0
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15,outside_F1_speed,0,0
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15,short_ramp,10,10
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15,acceleration_baseline,0,10
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15,dual_window_inconsistent,5,14
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15,S2_missing_history,0,0
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15,S2_outside_F1_speed,0,0
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15,S2_acceleration,0,10
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15,replay_quality_gate,0,15
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15,joint_support_unclassified,0,15
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7,clock_or_derivative,0,0
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7,outside_F1_position,0,0
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7,startup_or_near_zero,0,0
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7,outside_F1_speed,0,0
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7,short_ramp,7,7
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7,acceleration_baseline,0,7
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7,dual_window_inconsistent,0,6
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7,S2_missing_history,0,0
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7,S2_outside_F1_speed,0,0
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7,S2_acceleration,0,7
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7,replay_quality_gate,0,7
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7,joint_support_unclassified,0,7
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3,clock_or_derivative,0,0
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3,outside_F1_position,0,0
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3,startup_or_near_zero,0,0
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3,outside_F1_speed,0,0
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3,short_ramp,3,3
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3,acceleration_baseline,0,3
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3,dual_window_inconsistent,0,3
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3,S2_missing_history,0,0
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3,S2_outside_F1_speed,0,0
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3,S2_acceleration,0,3
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3,replay_quality_gate,0,3
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3,joint_support_unclassified,0,3
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5,clock_or_derivative,0,0
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5,outside_F1_position,0,0
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5,startup_or_near_zero,0,0
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5,outside_F1_speed,0,0
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5,short_ramp,0,0
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5,acceleration_baseline,0,0
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5,dual_window_inconsistent,5,5
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5,S2_missing_history,0,0
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5,S2_outside_F1_speed,0,0
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5,S2_acceleration,0,0
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5,replay_quality_gate,0,5
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5,joint_support_unclassified,0,5
+E02,motion,all,5665,4172,4301,1493,clock_or_derivative,0,0
+E02,motion,all,5665,4172,4301,1493,outside_F1_position,0,0
+E02,motion,all,5665,4172,4301,1493,startup_or_near_zero,982,982
+E02,motion,all,5665,4172,4301,1493,outside_F1_speed,7,989
+E02,motion,all,5665,4172,4301,1493,short_ramp,63,193
+E02,motion,all,5665,4172,4301,1493,acceleration_baseline,314,526
+E02,motion,all,5665,4172,4301,1493,dual_window_inconsistent,124,1360
+E02,motion,all,5665,4172,4301,1493,S2_missing_history,0,0
+E02,motion,all,5665,4172,4301,1493,S2_outside_F1_speed,3,987
+E02,motion,all,5665,4172,4301,1493,S2_acceleration,0,524
+E02,motion,all,5665,4172,4301,1493,replay_quality_gate,0,1490
+E02,motion,all,5665,4172,4301,1493,joint_support_unclassified,0,1493
+E02,motion,family:E1,785,491,516,294,clock_or_derivative,0,0
+E02,motion,family:E1,785,491,516,294,outside_F1_position,0,0
+E02,motion,family:E1,785,491,516,294,startup_or_near_zero,227,227
+E02,motion,family:E1,785,491,516,294,outside_F1_speed,0,227
+E02,motion,family:E1,785,491,516,294,short_ramp,0,0
+E02,motion,family:E1,785,491,516,294,acceleration_baseline,42,61
+E02,motion,family:E1,785,491,516,294,dual_window_inconsistent,25,286
+E02,motion,family:E1,785,491,516,294,S2_missing_history,0,0
+E02,motion,family:E1,785,491,516,294,S2_outside_F1_speed,0,227
+E02,motion,family:E1,785,491,516,294,S2_acceleration,0,61
+E02,motion,family:E1,785,491,516,294,replay_quality_gate,0,294
+E02,motion,family:E1,785,491,516,294,joint_support_unclassified,0,294
+E02,motion,family:E2,1073,854,895,219,clock_or_derivative,0,0
+E02,motion,family:E2,1073,854,895,219,outside_F1_position,0,0
+E02,motion,family:E2,1073,854,895,219,startup_or_near_zero,42,42
+E02,motion,family:E2,1073,854,895,219,outside_F1_speed,7,49
+E02,motion,family:E2,1073,854,895,219,short_ramp,0,0
+E02,motion,family:E2,1073,854,895,219,acceleration_baseline,128,151
+E02,motion,family:E2,1073,854,895,219,dual_window_inconsistent,39,178
+E02,motion,family:E2,1073,854,895,219,S2_missing_history,0,0
+E02,motion,family:E2,1073,854,895,219,S2_outside_F1_speed,3,50
+E02,motion,family:E2,1073,854,895,219,S2_acceleration,0,151
+E02,motion,family:E2,1073,854,895,219,replay_quality_gate,0,216
+E02,motion,family:E2,1073,854,895,219,joint_support_unclassified,0,219
+E02,motion,family:E3,2239,1772,1803,467,clock_or_derivative,0,0
+E02,motion,family:E3,2239,1772,1803,467,outside_F1_position,0,0
+E02,motion,family:E3,2239,1772,1803,467,startup_or_near_zero,367,367
+E02,motion,family:E3,2239,1772,1803,467,outside_F1_speed,0,367
+E02,motion,family:E3,2239,1772,1803,467,short_ramp,27,95
+E02,motion,family:E3,2239,1772,1803,467,acceleration_baseline,45,125
+E02,motion,family:E3,2239,1772,1803,467,dual_window_inconsistent,28,453
+E02,motion,family:E3,2239,1772,1803,467,S2_missing_history,0,0
+E02,motion,family:E3,2239,1772,1803,467,S2_outside_F1_speed,0,364
+E02,motion,family:E3,2239,1772,1803,467,S2_acceleration,0,123
+E02,motion,family:E3,2239,1772,1803,467,replay_quality_gate,0,467
+E02,motion,family:E3,2239,1772,1803,467,joint_support_unclassified,0,467
+E02,motion,family:E4,1568,1055,1087,513,clock_or_derivative,0,0
+E02,motion,family:E4,1568,1055,1087,513,outside_F1_position,0,0
+E02,motion,family:E4,1568,1055,1087,513,startup_or_near_zero,346,346
+E02,motion,family:E4,1568,1055,1087,513,outside_F1_speed,0,346
+E02,motion,family:E4,1568,1055,1087,513,short_ramp,36,98
+E02,motion,family:E4,1568,1055,1087,513,acceleration_baseline,99,189
+E02,motion,family:E4,1568,1055,1087,513,dual_window_inconsistent,32,443
+E02,motion,family:E4,1568,1055,1087,513,S2_missing_history,0,0
+E02,motion,family:E4,1568,1055,1087,513,S2_outside_F1_speed,0,346
+E02,motion,family:E4,1568,1055,1087,513,S2_acceleration,0,189
+E02,motion,family:E4,1568,1055,1087,513,replay_quality_gate,0,513
+E02,motion,family:E4,1568,1055,1087,513,joint_support_unclassified,0,513
+E02,motion,phase:accelerate,343,138,161,205,clock_or_derivative,0,0
+E02,motion,phase:accelerate,343,138,161,205,outside_F1_position,0,0
+E02,motion,phase:accelerate,343,138,161,205,startup_or_near_zero,0,0
+E02,motion,phase:accelerate,343,138,161,205,outside_F1_speed,7,7
+E02,motion,phase:accelerate,343,138,161,205,short_ramp,31,31
+E02,motion,phase:accelerate,343,138,161,205,acceleration_baseline,144,176
+E02,motion,phase:accelerate,343,138,161,205,dual_window_inconsistent,23,129
+E02,motion,phase:accelerate,343,138,161,205,S2_missing_history,0,0
+E02,motion,phase:accelerate,343,138,161,205,S2_outside_F1_speed,0,7
+E02,motion,phase:accelerate,343,138,161,205,S2_acceleration,0,176
+E02,motion,phase:accelerate,343,138,161,205,replay_quality_gate,0,205
+E02,motion,phase:accelerate,343,138,161,205,joint_support_unclassified,0,205
+E02,motion,phase:brake,317,129,165,188,clock_or_derivative,0,0
+E02,motion,phase:brake,317,129,165,188,outside_F1_position,0,0
+E02,motion,phase:brake,317,129,165,188,startup_or_near_zero,0,0
+E02,motion,phase:brake,317,129,165,188,outside_F1_speed,0,0
+E02,motion,phase:brake,317,129,165,188,short_ramp,19,19
+E02,motion,phase:brake,317,129,165,188,acceleration_baseline,133,152
+E02,motion,phase:brake,317,129,165,188,dual_window_inconsistent,36,137
+E02,motion,phase:brake,317,129,165,188,S2_missing_history,0,0
+E02,motion,phase:brake,317,129,165,188,S2_outside_F1_speed,0,0
+E02,motion,phase:brake,317,129,165,188,S2_acceleration,0,152
+E02,motion,phase:brake,317,129,165,188,replay_quality_gate,0,188
+E02,motion,phase:brake,317,129,165,188,joint_support_unclassified,0,188
+E02,motion,phase:cruise,3957,3904,3957,53,clock_or_derivative,0,0
+E02,motion,phase:cruise,3957,3904,3957,53,outside_F1_position,0,0
+E02,motion,phase:cruise,3957,3904,3957,53,startup_or_near_zero,0,0
+E02,motion,phase:cruise,3957,3904,3957,53,outside_F1_speed,0,0
+E02,motion,phase:cruise,3957,3904,3957,53,short_ramp,0,0
+E02,motion,phase:cruise,3957,3904,3957,53,acceleration_baseline,0,0
+E02,motion,phase:cruise,3957,3904,3957,53,dual_window_inconsistent,53,53
+E02,motion,phase:cruise,3957,3904,3957,53,S2_missing_history,0,0
+E02,motion,phase:cruise,3957,3904,3957,53,S2_outside_F1_speed,0,0
+E02,motion,phase:cruise,3957,3904,3957,53,S2_acceleration,0,0
+E02,motion,phase:cruise,3957,3904,3957,53,replay_quality_gate,0,53
+E02,motion,phase:cruise,3957,3904,3957,53,joint_support_unclassified,0,53
+E02,motion,phase:near_zero,880,0,3,880,clock_or_derivative,0,0
+E02,motion,phase:near_zero,880,0,3,880,outside_F1_position,0,0
+E02,motion,phase:near_zero,880,0,3,880,startup_or_near_zero,880,880
+E02,motion,phase:near_zero,880,0,3,880,outside_F1_speed,0,880
+E02,motion,phase:near_zero,880,0,3,880,short_ramp,0,95
+E02,motion,phase:near_zero,880,0,3,880,acceleration_baseline,0,113
+E02,motion,phase:near_zero,880,0,3,880,dual_window_inconsistent,0,880
+E02,motion,phase:near_zero,880,0,3,880,S2_missing_history,0,0
+E02,motion,phase:near_zero,880,0,3,880,S2_outside_F1_speed,0,877
+E02,motion,phase:near_zero,880,0,3,880,S2_acceleration,0,113
+E02,motion,phase:near_zero,880,0,3,880,replay_quality_gate,0,880
+E02,motion,phase:near_zero,880,0,3,880,joint_support_unclassified,0,880
+E02,motion,phase:startup,168,1,15,167,clock_or_derivative,0,0
+E02,motion,phase:startup,168,1,15,167,outside_F1_position,0,0
+E02,motion,phase:startup,168,1,15,167,startup_or_near_zero,102,102
+E02,motion,phase:startup,168,1,15,167,outside_F1_speed,0,102
+E02,motion,phase:startup,168,1,15,167,short_ramp,13,48
+E02,motion,phase:startup,168,1,15,167,acceleration_baseline,37,85
+E02,motion,phase:startup,168,1,15,167,dual_window_inconsistent,12,161
+E02,motion,phase:startup,168,1,15,167,S2_missing_history,0,0
+E02,motion,phase:startup,168,1,15,167,S2_outside_F1_speed,3,103
+E02,motion,phase:startup,168,1,15,167,S2_acceleration,0,83
+E02,motion,phase:startup,168,1,15,167,replay_quality_gate,0,164
+E02,motion,phase:startup,168,1,15,167,joint_support_unclassified,0,167
+E02,official_loading,all,4617,4171,4283,446,clock_or_derivative,0,0
+E02,official_loading,all,4617,4171,4283,446,outside_F1_position,0,0
+E02,official_loading,all,4617,4171,4283,446,startup_or_near_zero,0,0
+E02,official_loading,all,4617,4171,4283,446,outside_F1_speed,7,7
+E02,official_loading,all,4617,4171,4283,446,short_ramp,50,50
+E02,official_loading,all,4617,4171,4283,446,acceleration_baseline,277,328
+E02,official_loading,all,4617,4171,4283,446,dual_window_inconsistent,112,319
+E02,official_loading,all,4617,4171,4283,446,S2_missing_history,0,0
+E02,official_loading,all,4617,4171,4283,446,S2_outside_F1_speed,0,7
+E02,official_loading,all,4617,4171,4283,446,S2_acceleration,0,328
+E02,official_loading,all,4617,4171,4283,446,replay_quality_gate,0,446
+E02,official_loading,all,4617,4171,4283,446,joint_support_unclassified,0,446
+E02,official_loading,family:E1,550,491,514,59,clock_or_derivative,0,0
+E02,official_loading,family:E1,550,491,514,59,outside_F1_position,0,0
+E02,official_loading,family:E1,550,491,514,59,startup_or_near_zero,0,0
+E02,official_loading,family:E1,550,491,514,59,outside_F1_speed,0,0
+E02,official_loading,family:E1,550,491,514,59,short_ramp,0,0
+E02,official_loading,family:E1,550,491,514,59,acceleration_baseline,36,36
+E02,official_loading,family:E1,550,491,514,59,dual_window_inconsistent,23,51
+E02,official_loading,family:E1,550,491,514,59,S2_missing_history,0,0
+E02,official_loading,family:E1,550,491,514,59,S2_outside_F1_speed,0,0
+E02,official_loading,family:E1,550,491,514,59,S2_acceleration,0,36
+E02,official_loading,family:E1,550,491,514,59,replay_quality_gate,0,59
+E02,official_loading,family:E1,550,491,514,59,joint_support_unclassified,0,59
+E02,official_loading,family:E2,1003,853,887,150,clock_or_derivative,0,0
+E02,official_loading,family:E2,1003,853,887,150,outside_F1_position,0,0
+E02,official_loading,family:E2,1003,853,887,150,startup_or_near_zero,0,0
+E02,official_loading,family:E2,1003,853,887,150,outside_F1_speed,7,7
+E02,official_loading,family:E2,1003,853,887,150,short_ramp,0,0
+E02,official_loading,family:E2,1003,853,887,150,acceleration_baseline,109,110
+E02,official_loading,family:E2,1003,853,887,150,dual_window_inconsistent,34,115
+E02,official_loading,family:E2,1003,853,887,150,S2_missing_history,0,0
+E02,official_loading,family:E2,1003,853,887,150,S2_outside_F1_speed,0,7
+E02,official_loading,family:E2,1003,853,887,150,S2_acceleration,0,110
+E02,official_loading,family:E2,1003,853,887,150,replay_quality_gate,0,150
+E02,official_loading,family:E2,1003,853,887,150,joint_support_unclassified,0,150
+E02,official_loading,family:E3,1862,1772,1797,90,clock_or_derivative,0,0
+E02,official_loading,family:E3,1862,1772,1797,90,outside_F1_position,0,0
+E02,official_loading,family:E3,1862,1772,1797,90,startup_or_near_zero,0,0
+E02,official_loading,family:E3,1862,1772,1797,90,outside_F1_speed,0,0
+E02,official_loading,family:E3,1862,1772,1797,90,short_ramp,26,26
+E02,official_loading,family:E3,1862,1772,1797,90,acceleration_baseline,39,65
+E02,official_loading,family:E3,1862,1772,1797,90,dual_window_inconsistent,25,76
+E02,official_loading,family:E3,1862,1772,1797,90,S2_missing_history,0,0
+E02,official_loading,family:E3,1862,1772,1797,90,S2_outside_F1_speed,0,0
+E02,official_loading,family:E3,1862,1772,1797,90,S2_acceleration,0,65
+E02,official_loading,family:E3,1862,1772,1797,90,replay_quality_gate,0,90
+E02,official_loading,family:E3,1862,1772,1797,90,joint_support_unclassified,0,90
+E02,official_loading,family:E4,1202,1055,1085,147,clock_or_derivative,0,0
+E02,official_loading,family:E4,1202,1055,1085,147,outside_F1_position,0,0
+E02,official_loading,family:E4,1202,1055,1085,147,startup_or_near_zero,0,0
+E02,official_loading,family:E4,1202,1055,1085,147,outside_F1_speed,0,0
+E02,official_loading,family:E4,1202,1055,1085,147,short_ramp,24,24
+E02,official_loading,family:E4,1202,1055,1085,147,acceleration_baseline,93,117
+E02,official_loading,family:E4,1202,1055,1085,147,dual_window_inconsistent,30,77
+E02,official_loading,family:E4,1202,1055,1085,147,S2_missing_history,0,0
+E02,official_loading,family:E4,1202,1055,1085,147,S2_outside_F1_speed,0,0
+E02,official_loading,family:E4,1202,1055,1085,147,S2_acceleration,0,117
+E02,official_loading,family:E4,1202,1055,1085,147,replay_quality_gate,0,147
+E02,official_loading,family:E4,1202,1055,1085,147,joint_support_unclassified,0,147
+E02,official_loading,phase:accelerate,343,138,161,205,clock_or_derivative,0,0
+E02,official_loading,phase:accelerate,343,138,161,205,outside_F1_position,0,0
+E02,official_loading,phase:accelerate,343,138,161,205,startup_or_near_zero,0,0
+E02,official_loading,phase:accelerate,343,138,161,205,outside_F1_speed,7,7
+E02,official_loading,phase:accelerate,343,138,161,205,short_ramp,31,31
+E02,official_loading,phase:accelerate,343,138,161,205,acceleration_baseline,144,176
+E02,official_loading,phase:accelerate,343,138,161,205,dual_window_inconsistent,23,129
+E02,official_loading,phase:accelerate,343,138,161,205,S2_missing_history,0,0
+E02,official_loading,phase:accelerate,343,138,161,205,S2_outside_F1_speed,0,7
+E02,official_loading,phase:accelerate,343,138,161,205,S2_acceleration,0,176
+E02,official_loading,phase:accelerate,343,138,161,205,replay_quality_gate,0,205
+E02,official_loading,phase:accelerate,343,138,161,205,joint_support_unclassified,0,205
+E02,official_loading,phase:brake,317,129,165,188,clock_or_derivative,0,0
+E02,official_loading,phase:brake,317,129,165,188,outside_F1_position,0,0
+E02,official_loading,phase:brake,317,129,165,188,startup_or_near_zero,0,0
+E02,official_loading,phase:brake,317,129,165,188,outside_F1_speed,0,0
+E02,official_loading,phase:brake,317,129,165,188,short_ramp,19,19
+E02,official_loading,phase:brake,317,129,165,188,acceleration_baseline,133,152
+E02,official_loading,phase:brake,317,129,165,188,dual_window_inconsistent,36,137
+E02,official_loading,phase:brake,317,129,165,188,S2_missing_history,0,0
+E02,official_loading,phase:brake,317,129,165,188,S2_outside_F1_speed,0,0
+E02,official_loading,phase:brake,317,129,165,188,S2_acceleration,0,152
+E02,official_loading,phase:brake,317,129,165,188,replay_quality_gate,0,188
+E02,official_loading,phase:brake,317,129,165,188,joint_support_unclassified,0,188
+E02,official_loading,phase:cruise,3957,3904,3957,53,clock_or_derivative,0,0
+E02,official_loading,phase:cruise,3957,3904,3957,53,outside_F1_position,0,0
+E02,official_loading,phase:cruise,3957,3904,3957,53,startup_or_near_zero,0,0
+E02,official_loading,phase:cruise,3957,3904,3957,53,outside_F1_speed,0,0
+E02,official_loading,phase:cruise,3957,3904,3957,53,short_ramp,0,0
+E02,official_loading,phase:cruise,3957,3904,3957,53,acceleration_baseline,0,0
+E02,official_loading,phase:cruise,3957,3904,3957,53,dual_window_inconsistent,53,53
+E02,official_loading,phase:cruise,3957,3904,3957,53,S2_missing_history,0,0
+E02,official_loading,phase:cruise,3957,3904,3957,53,S2_outside_F1_speed,0,0
+E02,official_loading,phase:cruise,3957,3904,3957,53,S2_acceleration,0,0
+E02,official_loading,phase:cruise,3957,3904,3957,53,replay_quality_gate,0,53
+E02,official_loading,phase:cruise,3957,3904,3957,53,joint_support_unclassified,0,53
+APP-01,motion,all,2189,1088,1117,1101,clock_or_derivative,0,0
+APP-01,motion,all,2189,1088,1117,1101,outside_F1_position,0,0
+APP-01,motion,all,2189,1088,1117,1101,startup_or_near_zero,1010,1010
+APP-01,motion,all,2189,1088,1117,1101,outside_F1_speed,0,1010
+APP-01,motion,all,2189,1088,1117,1101,short_ramp,24,63
+APP-01,motion,all,2189,1088,1117,1101,acceleration_baseline,38,92
+APP-01,motion,all,2189,1088,1117,1101,dual_window_inconsistent,29,1093
+APP-01,motion,all,2189,1088,1117,1101,S2_missing_history,0,0
+APP-01,motion,all,2189,1088,1117,1101,S2_outside_F1_speed,0,1010
+APP-01,motion,all,2189,1088,1117,1101,S2_acceleration,0,92
+APP-01,motion,all,2189,1088,1117,1101,replay_quality_gate,0,1101
+APP-01,motion,all,2189,1088,1117,1101,joint_support_unclassified,0,1101
+APP-01,motion,family:APP,2189,1088,1117,1101,clock_or_derivative,0,0
+APP-01,motion,family:APP,2189,1088,1117,1101,outside_F1_position,0,0
+APP-01,motion,family:APP,2189,1088,1117,1101,startup_or_near_zero,1010,1010
+APP-01,motion,family:APP,2189,1088,1117,1101,outside_F1_speed,0,1010
+APP-01,motion,family:APP,2189,1088,1117,1101,short_ramp,24,63
+APP-01,motion,family:APP,2189,1088,1117,1101,acceleration_baseline,38,92
+APP-01,motion,family:APP,2189,1088,1117,1101,dual_window_inconsistent,29,1093
+APP-01,motion,family:APP,2189,1088,1117,1101,S2_missing_history,0,0
+APP-01,motion,family:APP,2189,1088,1117,1101,S2_outside_F1_speed,0,1010
+APP-01,motion,family:APP,2189,1088,1117,1101,S2_acceleration,0,92
+APP-01,motion,family:APP,2189,1088,1117,1101,replay_quality_gate,0,1101
+APP-01,motion,family:APP,2189,1088,1117,1101,joint_support_unclassified,0,1101
+APP-01,motion,phase:accelerate,36,5,11,31,clock_or_derivative,0,0
+APP-01,motion,phase:accelerate,36,5,11,31,outside_F1_position,0,0
+APP-01,motion,phase:accelerate,36,5,11,31,startup_or_near_zero,0,0
+APP-01,motion,phase:accelerate,36,5,11,31,outside_F1_speed,0,0
+APP-01,motion,phase:accelerate,36,5,11,31,short_ramp,9,9
+APP-01,motion,phase:accelerate,36,5,11,31,acceleration_baseline,16,23
+APP-01,motion,phase:accelerate,36,5,11,31,dual_window_inconsistent,6,26
+APP-01,motion,phase:accelerate,36,5,11,31,S2_missing_history,0,0
+APP-01,motion,phase:accelerate,36,5,11,31,S2_outside_F1_speed,0,0
+APP-01,motion,phase:accelerate,36,5,11,31,S2_acceleration,0,23
+APP-01,motion,phase:accelerate,36,5,11,31,replay_quality_gate,0,31
+APP-01,motion,phase:accelerate,36,5,11,31,joint_support_unclassified,0,31
+APP-01,motion,phase:brake,34,0,10,34,clock_or_derivative,0,0
+APP-01,motion,phase:brake,34,0,10,34,outside_F1_position,0,0
+APP-01,motion,phase:brake,34,0,10,34,startup_or_near_zero,0,0
+APP-01,motion,phase:brake,34,0,10,34,outside_F1_speed,0,0
+APP-01,motion,phase:brake,34,0,10,34,short_ramp,9,9
+APP-01,motion,phase:brake,34,0,10,34,acceleration_baseline,15,24
+APP-01,motion,phase:brake,34,0,10,34,dual_window_inconsistent,10,31
+APP-01,motion,phase:brake,34,0,10,34,S2_missing_history,0,0
+APP-01,motion,phase:brake,34,0,10,34,S2_outside_F1_speed,0,0
+APP-01,motion,phase:brake,34,0,10,34,S2_acceleration,0,24
+APP-01,motion,phase:brake,34,0,10,34,replay_quality_gate,0,34
+APP-01,motion,phase:brake,34,0,10,34,joint_support_unclassified,0,34
+APP-01,motion,phase:cruise,1094,1083,1094,11,clock_or_derivative,0,0
+APP-01,motion,phase:cruise,1094,1083,1094,11,outside_F1_position,0,0
+APP-01,motion,phase:cruise,1094,1083,1094,11,startup_or_near_zero,0,0
+APP-01,motion,phase:cruise,1094,1083,1094,11,outside_F1_speed,0,0
+APP-01,motion,phase:cruise,1094,1083,1094,11,short_ramp,0,0
+APP-01,motion,phase:cruise,1094,1083,1094,11,acceleration_baseline,0,0
+APP-01,motion,phase:cruise,1094,1083,1094,11,dual_window_inconsistent,11,11
+APP-01,motion,phase:cruise,1094,1083,1094,11,S2_missing_history,0,0
+APP-01,motion,phase:cruise,1094,1083,1094,11,S2_outside_F1_speed,0,0
+APP-01,motion,phase:cruise,1094,1083,1094,11,S2_acceleration,0,0
+APP-01,motion,phase:cruise,1094,1083,1094,11,replay_quality_gate,0,11
+APP-01,motion,phase:cruise,1094,1083,1094,11,joint_support_unclassified,0,11
+APP-01,motion,phase:near_zero,977,0,0,977,clock_or_derivative,0,0
+APP-01,motion,phase:near_zero,977,0,0,977,outside_F1_position,0,0
+APP-01,motion,phase:near_zero,977,0,0,977,startup_or_near_zero,977,977
+APP-01,motion,phase:near_zero,977,0,0,977,outside_F1_speed,0,977
+APP-01,motion,phase:near_zero,977,0,0,977,short_ramp,0,29
+APP-01,motion,phase:near_zero,977,0,0,977,acceleration_baseline,0,25
+APP-01,motion,phase:near_zero,977,0,0,977,dual_window_inconsistent,0,977
+APP-01,motion,phase:near_zero,977,0,0,977,S2_missing_history,0,0
+APP-01,motion,phase:near_zero,977,0,0,977,S2_outside_F1_speed,0,977
+APP-01,motion,phase:near_zero,977,0,0,977,S2_acceleration,0,25
+APP-01,motion,phase:near_zero,977,0,0,977,replay_quality_gate,0,977
+APP-01,motion,phase:near_zero,977,0,0,977,joint_support_unclassified,0,977
+APP-01,motion,phase:startup,48,0,2,48,clock_or_derivative,0,0
+APP-01,motion,phase:startup,48,0,2,48,outside_F1_position,0,0
+APP-01,motion,phase:startup,48,0,2,48,startup_or_near_zero,33,33
+APP-01,motion,phase:startup,48,0,2,48,outside_F1_speed,0,33
+APP-01,motion,phase:startup,48,0,2,48,short_ramp,6,16
+APP-01,motion,phase:startup,48,0,2,48,acceleration_baseline,7,20
+APP-01,motion,phase:startup,48,0,2,48,dual_window_inconsistent,2,48
+APP-01,motion,phase:startup,48,0,2,48,S2_missing_history,0,0
+APP-01,motion,phase:startup,48,0,2,48,S2_outside_F1_speed,0,33
+APP-01,motion,phase:startup,48,0,2,48,S2_acceleration,0,20
+APP-01,motion,phase:startup,48,0,2,48,replay_quality_gate,0,48
+APP-01,motion,phase:startup,48,0,2,48,joint_support_unclassified,0,48
+APP-01,official_loading,all,1164,1088,1115,76,clock_or_derivative,0,0
+APP-01,official_loading,all,1164,1088,1115,76,outside_F1_position,0,0
+APP-01,official_loading,all,1164,1088,1115,76,startup_or_near_zero,0,0
+APP-01,official_loading,all,1164,1088,1115,76,outside_F1_speed,0,0
+APP-01,official_loading,all,1164,1088,1115,76,short_ramp,18,18
+APP-01,official_loading,all,1164,1088,1115,76,acceleration_baseline,31,47
+APP-01,official_loading,all,1164,1088,1115,76,dual_window_inconsistent,27,68
+APP-01,official_loading,all,1164,1088,1115,76,S2_missing_history,0,0
+APP-01,official_loading,all,1164,1088,1115,76,S2_outside_F1_speed,0,0
+APP-01,official_loading,all,1164,1088,1115,76,S2_acceleration,0,47
+APP-01,official_loading,all,1164,1088,1115,76,replay_quality_gate,0,76
+APP-01,official_loading,all,1164,1088,1115,76,joint_support_unclassified,0,76
+APP-01,official_loading,family:APP,1164,1088,1115,76,clock_or_derivative,0,0
+APP-01,official_loading,family:APP,1164,1088,1115,76,outside_F1_position,0,0
+APP-01,official_loading,family:APP,1164,1088,1115,76,startup_or_near_zero,0,0
+APP-01,official_loading,family:APP,1164,1088,1115,76,outside_F1_speed,0,0
+APP-01,official_loading,family:APP,1164,1088,1115,76,short_ramp,18,18
+APP-01,official_loading,family:APP,1164,1088,1115,76,acceleration_baseline,31,47
+APP-01,official_loading,family:APP,1164,1088,1115,76,dual_window_inconsistent,27,68
+APP-01,official_loading,family:APP,1164,1088,1115,76,S2_missing_history,0,0
+APP-01,official_loading,family:APP,1164,1088,1115,76,S2_outside_F1_speed,0,0
+APP-01,official_loading,family:APP,1164,1088,1115,76,S2_acceleration,0,47
+APP-01,official_loading,family:APP,1164,1088,1115,76,replay_quality_gate,0,76
+APP-01,official_loading,family:APP,1164,1088,1115,76,joint_support_unclassified,0,76
+APP-01,official_loading,phase:accelerate,36,5,11,31,clock_or_derivative,0,0
+APP-01,official_loading,phase:accelerate,36,5,11,31,outside_F1_position,0,0
+APP-01,official_loading,phase:accelerate,36,5,11,31,startup_or_near_zero,0,0
+APP-01,official_loading,phase:accelerate,36,5,11,31,outside_F1_speed,0,0
+APP-01,official_loading,phase:accelerate,36,5,11,31,short_ramp,9,9
+APP-01,official_loading,phase:accelerate,36,5,11,31,acceleration_baseline,16,23
+APP-01,official_loading,phase:accelerate,36,5,11,31,dual_window_inconsistent,6,26
+APP-01,official_loading,phase:accelerate,36,5,11,31,S2_missing_history,0,0
+APP-01,official_loading,phase:accelerate,36,5,11,31,S2_outside_F1_speed,0,0
+APP-01,official_loading,phase:accelerate,36,5,11,31,S2_acceleration,0,23
+APP-01,official_loading,phase:accelerate,36,5,11,31,replay_quality_gate,0,31
+APP-01,official_loading,phase:accelerate,36,5,11,31,joint_support_unclassified,0,31
+APP-01,official_loading,phase:brake,34,0,10,34,clock_or_derivative,0,0
+APP-01,official_loading,phase:brake,34,0,10,34,outside_F1_position,0,0
+APP-01,official_loading,phase:brake,34,0,10,34,startup_or_near_zero,0,0
+APP-01,official_loading,phase:brake,34,0,10,34,outside_F1_speed,0,0
+APP-01,official_loading,phase:brake,34,0,10,34,short_ramp,9,9
+APP-01,official_loading,phase:brake,34,0,10,34,acceleration_baseline,15,24
+APP-01,official_loading,phase:brake,34,0,10,34,dual_window_inconsistent,10,31
+APP-01,official_loading,phase:brake,34,0,10,34,S2_missing_history,0,0
+APP-01,official_loading,phase:brake,34,0,10,34,S2_outside_F1_speed,0,0
+APP-01,official_loading,phase:brake,34,0,10,34,S2_acceleration,0,24
+APP-01,official_loading,phase:brake,34,0,10,34,replay_quality_gate,0,34
+APP-01,official_loading,phase:brake,34,0,10,34,joint_support_unclassified,0,34
+APP-01,official_loading,phase:cruise,1094,1083,1094,11,clock_or_derivative,0,0
+APP-01,official_loading,phase:cruise,1094,1083,1094,11,outside_F1_position,0,0
+APP-01,official_loading,phase:cruise,1094,1083,1094,11,startup_or_near_zero,0,0
+APP-01,official_loading,phase:cruise,1094,1083,1094,11,outside_F1_speed,0,0
+APP-01,official_loading,phase:cruise,1094,1083,1094,11,short_ramp,0,0
+APP-01,official_loading,phase:cruise,1094,1083,1094,11,acceleration_baseline,0,0
+APP-01,official_loading,phase:cruise,1094,1083,1094,11,dual_window_inconsistent,11,11
+APP-01,official_loading,phase:cruise,1094,1083,1094,11,S2_missing_history,0,0
+APP-01,official_loading,phase:cruise,1094,1083,1094,11,S2_outside_F1_speed,0,0
+APP-01,official_loading,phase:cruise,1094,1083,1094,11,S2_acceleration,0,0
+APP-01,official_loading,phase:cruise,1094,1083,1094,11,replay_quality_gate,0,11
+APP-01,official_loading,phase:cruise,1094,1083,1094,11,joint_support_unclassified,0,11

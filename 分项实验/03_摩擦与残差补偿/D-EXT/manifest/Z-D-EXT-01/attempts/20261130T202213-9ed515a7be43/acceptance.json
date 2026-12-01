@@ -1,0 +1,38 @@
+{
+  "accepted": [
+    {
+      "id": "S2-16000-V5000-R3",
+      "session": 2,
+      "target": 16000,
+      "start": 12000,
+      "sign": 1,
+      "speed": 5,
+      "role": "fit",
+      "repeat": 3,
+      "measured_speed_mm_s": 5.0,
+      "arrival_pulse": 15998.0,
+      "frames": 157577,
+      "watch_period_us": 50.0,
+      "arrival_to_hold_end_ms": 6011.25,
+      "guaranteed_hold_ms": 6010.65,
+      "inputs": {
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202213-9ed515a7be43/S2-16000-V5000-R3.txt": "f0d0949f4607e223844db813383995788499fae3294c71177d43e9631e6371d1",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202213-9ed515a7be43/S2-16000-V5000-R3.csv": "a3a5b4f971c1c24352c8ff0a1b54404a44318e0bfb55e7909b9a9276179bca2a",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202213-9ed515a7be43/S2-16000-V5000-R3.sdk.csv": "eec4b50d94059e3b3019ed5a1646f7ceb62ec4260b1b85015e44713a66e432f8",
+        "D-EXT/data/raw/Z-D-EXT-01/20261130T202213-9ed515a7be43/S2-16000-V5000-R3.batches.csv": "1cdcc66472f5c60ecc10556e098f1e114c002c7e4c96992b3204489202dec79d"
+      },
+      "attempt": "20261130T202213-9ed515a7be43",
+      "field_session": "Z-D-EXT-01-S2-20261130T201935"
+    }
+  ],
+  "rejected": {},
+  "batch": {
+    "pre.txt": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39",
+    "post.txt": "edc9c028a96debe1088a6a07ce3d34b08accbf8faba1abc6ac57bf8ff75349c4",
+    "request.json": "bcbc27b6db2a4e2c95accbe5eb720dfc46ed4b051d169177c5dd4906c6377a6b",
+    "request.txt": "25c09b81e84d5ae449f28ab6019d2918a3261ea4ef8236cf178375f2a3b40c5b",
+    "exit.json": "c206f757d056a424eb5e8ac4cb61cf6279b4a6478034cab2a750801b9cc323f4",
+    "native.txt": "3cac704558f8d2b7c0e70dc38907496edfd9132007630362caf52effc0e6260d",
+    "console.txt": "baedb2eabdafa74ce086b19dfe318c94c33939d02670d3bcfc0bbc3d0d0df5fe"
+  }
+}

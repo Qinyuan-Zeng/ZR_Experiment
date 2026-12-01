@@ -1,0 +1,21 @@
+{
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\01_位置相关空载电流辨识\\models\\position_B_primary_v1.json": "e854bcf3816a68e2b3a3952936c7fb1ef970fb2979cdd947c788e3a75e49e195",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\02_等效惯性电流辨识\\results\\d\\Z-DP_20261126-095126_343_29884_summary.json": "ec6ed3bc189df8a7c5493ad750d876ed2e3a58389615b6fbab840c495e3e1907",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\manifest\\formal_a\\Z-AF-20261126-03\\models_frozen.json": "e13fab8c4f2cb1ff8d46a2fee3e731042138344fe1f1a81beeb645bdc7912030",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\联合建模_v3_状态与时序\\results\\fit\\internal__S2__MLP__426.npz": "528e981f4e5070c1435ce455ceb8d79a334364baf028b48c019e31abb2726014",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\D-EXT\\manifest\\Z-D-EXT-01\\protocol.json": "7302d238e950b2f2053b7b3d638e8dfbff74ce2644e7bc5d248e0542dd72e8d5",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\D-EXT\\manifest\\Z-D-EXT-01\\attempts\\20261130T192246-c9dfb2533414\\acceptance.json": "ae72be01be04229b1f0728985b37382cfd7ddcfd0b858039087b65ddecd778ae",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\D-EXT\\manifest\\Z-D-EXT-01\\attempts\\20261130T192328-a34dc2ffb9b5\\acceptance.json": "eeaa6581dba5a679b331b57c183f4e3f42aaf4fb94d9c595a4be9305ed53c2a3",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\D-EXT\\manifest\\Z-D-EXT-01\\attempts\\20261130T192405-1bc091fc9195\\acceptance.json": "649c41739e22b2719e537c8750228d2185e50f5972df8e6f1becd87c000cddb5",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\D-EXT\\manifest\\Z-D-EXT-01\\attempts\\20261130T192445-e7f6c706abf0\\acceptance.json": "c602e2042cf1be85296fa11a6506b09b41a71f5b04d66757e523029174741946",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\D-EXT\\manifest\\Z-D-EXT-01\\attempts\\20261130T192520-bf196d82a84a\\acceptance.json": "952bd9f0ef675730acfa55594c004ada19fecd518cdb2450c1deecdc32951688",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\D-EXT\\manifest\\Z-D-EXT-01\\attempts\\20261130T201936-8ddff1c28529\\acceptance.json": "862e6a5eba2c5170473f89b2fe6763efa15d504ccd2059c8585be9fec0c64f53",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\D-EXT\\manifest\\Z-D-EXT-01\\attempts\\20261130T202014-25fab718da3d\\acceptance.json": "0179540fb0c91ad83e9a3967b0639ccec7fe9c621d53f16364707012b3614f9e",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\D-EXT\\manifest\\Z-D-EXT-01\\attempts\\20261130T202055-427bc3c0c674\\acceptance.json": "ebaaa799cead48d4b16799ece020e9d1bd6d153d8cbdeb53fe740b6c5c339535",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\D-EXT\\manifest\\Z-D-EXT-01\\attempts\\20261130T202133-c9a2f4217634\\acceptance.json": "8472d3f5ea076b3c820dfc2dadf3728ccbdf71f9ecd027f1407ad5ab5e37db92",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\D-EXT\\manifest\\Z-D-EXT-01\\attempts\\20261130T202213-9ed515a7be43\\acceptance.json": "a9bf3ff73bd768c5c3ed97fdee4be9a3d4fc27029d0785e75a3793eceda807e8",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\收尾与E\\E\\manifest\\Z-CLOSEOUT-E02\\grade.json": "30d0169f4d2f659d4d49698707cd4482f3f37105904e048001da41dd07aedfe3",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\HOLD显式建模\\T3收尾离线\\coverage.py": "3a949d3ee93f4264588f6a67e2c96c82916525c2a04b6b48d6d5df4d431fd2ac",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\HOLD显式建模\\T3收尾离线\\relaxation.py": "d05d0833cbc1900f3a5490276867c28eb327b7de15789dcfe68c76fd89696157",
+  "C:\\Users\\HYB\\.codex\\worktrees\\hold-model-ablation\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\HOLD显式建模\\T3收尾离线\\run_t3.py": "3cf5f72b577749b83db54dc6e28d2fb04de9774fb90cad2bb984048ab30b8df6"
+}

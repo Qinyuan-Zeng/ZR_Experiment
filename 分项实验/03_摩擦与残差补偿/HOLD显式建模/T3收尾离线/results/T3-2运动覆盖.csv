@@ -1,0 +1,85 @@
+dataset,scope,group,total,strict,native,invalid
+D-EXT,motion,all,3147,2255,2289,892
+D-EXT,motion,family:DEXT,3147,2255,2289,892
+D-EXT,motion,phase:accelerate,75,4,8,71
+D-EXT,motion,phase:brake,77,0,5,77
+D-EXT,motion,phase:cruise,2705,2251,2274,454
+D-EXT,motion,phase:near_zero,194,0,0,194
+D-EXT,motion,phase:startup,96,0,2,96
+D-EXT,motion,start:8000,1051,468,469,583
+D-EXT,motion,start:12000,1050,897,910,153
+D-EXT,motion,start:16000,1046,890,910,156
+D-EXT,motion,start:8000:phase:accelerate,29,0,0,29
+D-EXT,motion,start:8000:phase:brake,25,0,1,25
+D-EXT,motion,start:8000:phase:cruise,899,468,468,431
+D-EXT,motion,start:8000:phase:near_zero,66,0,0,66
+D-EXT,motion,start:8000:phase:startup,32,0,0,32
+D-EXT,motion,start:12000:phase:accelerate,24,2,4,22
+D-EXT,motion,start:12000:phase:brake,25,0,2,25
+D-EXT,motion,start:12000:phase:cruise,904,895,904,9
+D-EXT,motion,start:12000:phase:near_zero,65,0,0,65
+D-EXT,motion,start:12000:phase:startup,32,0,0,32
+D-EXT,motion,start:16000:phase:accelerate,22,2,4,20
+D-EXT,motion,start:16000:phase:brake,27,0,2,27
+D-EXT,motion,start:16000:phase:cruise,902,888,902,14
+D-EXT,motion,start:16000:phase:near_zero,63,0,0,63
+D-EXT,motion,start:16000:phase:startup,32,0,2,32
+D-EXT,official_loading,all,2857,2255,2287,602
+D-EXT,official_loading,family:DEXT,2857,2255,2287,602
+D-EXT,official_loading,phase:accelerate,75,4,8,71
+D-EXT,official_loading,phase:brake,77,0,5,77
+D-EXT,official_loading,phase:cruise,2705,2251,2274,454
+D-EXT,official_loading,start:8000,953,468,469,485
+D-EXT,official_loading,start:12000,953,897,910,56
+D-EXT,official_loading,start:16000,951,890,908,61
+D-EXT,official_loading,start:8000:phase:accelerate,29,0,0,29
+D-EXT,official_loading,start:8000:phase:brake,25,0,1,25
+D-EXT,official_loading,start:8000:phase:cruise,899,468,468,431
+D-EXT,official_loading,start:12000:phase:accelerate,24,2,4,22
+D-EXT,official_loading,start:12000:phase:brake,25,0,2,25
+D-EXT,official_loading,start:12000:phase:cruise,904,895,904,9
+D-EXT,official_loading,start:16000:phase:accelerate,22,2,4,20
+D-EXT,official_loading,start:16000:phase:brake,27,0,2,27
+D-EXT,official_loading,start:16000:phase:cruise,902,888,902,14
+D-EXT 4mm/s诊断,motion,all,629,579,584,50
+D-EXT 4mm/s诊断,motion,family:DEXT,629,579,584,50
+D-EXT 4mm/s诊断,motion,phase:accelerate,7,0,0,7
+D-EXT 4mm/s诊断,motion,phase:brake,3,0,0,3
+D-EXT 4mm/s诊断,motion,phase:cruise,584,579,584,5
+D-EXT 4mm/s诊断,motion,phase:near_zero,23,0,0,23
+D-EXT 4mm/s诊断,motion,phase:startup,12,0,0,12
+D-EXT 4mm/s诊断,official_loading,all,594,579,584,15
+D-EXT 4mm/s诊断,official_loading,family:DEXT,594,579,584,15
+D-EXT 4mm/s诊断,official_loading,phase:accelerate,7,0,0,7
+D-EXT 4mm/s诊断,official_loading,phase:brake,3,0,0,3
+D-EXT 4mm/s诊断,official_loading,phase:cruise,584,579,584,5
+E02,motion,all,5665,4172,4301,1493
+E02,motion,family:E1,785,491,516,294
+E02,motion,family:E2,1073,854,895,219
+E02,motion,family:E3,2239,1772,1803,467
+E02,motion,family:E4,1568,1055,1087,513
+E02,motion,phase:accelerate,343,138,161,205
+E02,motion,phase:brake,317,129,165,188
+E02,motion,phase:cruise,3957,3904,3957,53
+E02,motion,phase:near_zero,880,0,3,880
+E02,motion,phase:startup,168,1,15,167
+E02,official_loading,all,4617,4171,4283,446
+E02,official_loading,family:E1,550,491,514,59
+E02,official_loading,family:E2,1003,853,887,150
+E02,official_loading,family:E3,1862,1772,1797,90
+E02,official_loading,family:E4,1202,1055,1085,147
+E02,official_loading,phase:accelerate,343,138,161,205
+E02,official_loading,phase:brake,317,129,165,188
+E02,official_loading,phase:cruise,3957,3904,3957,53
+APP-01,motion,all,2189,1088,1117,1101
+APP-01,motion,family:APP,2189,1088,1117,1101
+APP-01,motion,phase:accelerate,36,5,11,31
+APP-01,motion,phase:brake,34,0,10,34
+APP-01,motion,phase:cruise,1094,1083,1094,11
+APP-01,motion,phase:near_zero,977,0,0,977
+APP-01,motion,phase:startup,48,0,2,48
+APP-01,official_loading,all,1164,1088,1115,76
+APP-01,official_loading,family:APP,1164,1088,1115,76
+APP-01,official_loading,phase:accelerate,36,5,11,31
+APP-01,official_loading,phase:brake,34,0,10,34
+APP-01,official_loading,phase:cruise,1094,1083,1094,11
