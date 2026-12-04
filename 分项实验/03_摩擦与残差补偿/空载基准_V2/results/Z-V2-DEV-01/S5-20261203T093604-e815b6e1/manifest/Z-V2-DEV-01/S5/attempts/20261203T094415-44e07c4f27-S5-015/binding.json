@@ -1,0 +1,22 @@
+{
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "trial": {
+    "group": "D1",
+    "backend": "TRAP",
+    "start": 22000,
+    "target": 20000,
+    "speed": 5,
+    "acc": 600,
+    "hold_ms": 4000,
+    "knots": [],
+    "condition": "D1-06",
+    "id": "S5-015",
+    "session": "S5",
+    "block": 1,
+    "order": 15,
+    "role": "tune"
+  },
+  "launch_id": "e6124ffe5c3e4aa6b70b0c9af467222e",
+  "actual_session_id": "S5-20261203T093604-e815b6e1",
+  "at": "2026-12-03T09:44:15.854785+08:00"
+}

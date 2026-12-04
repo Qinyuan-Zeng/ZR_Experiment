@@ -1,0 +1,47 @@
+{
+  "trial_id": "S5-011",
+  "group": "D1",
+  "role": "tune",
+  "session": "S5",
+  "attempt": "20261203T094010-0e3ab12f2e-S5-011",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "accepted": true,
+  "actual_session_id": "S5-20261203T093604-e815b6e1",
+  "launch_id": "b55b866ed8a445b8b4f988aba68a1849",
+  "problem": null,
+  "metrics": {
+    "frames": 109683,
+    "event_frames": {
+      "setup_hold_begin": 281,
+      "setup_hold_end": 20563,
+      "approach_before": 20574,
+      "approach_after": 20580,
+      "approach_settled": 29625,
+      "hold_begin": 29626,
+      "hold_end": 109679
+    },
+    "measured_peak_mm_s": 15.6,
+    "hold_span_pulse": 10.0,
+    "pre_hold_span_pulse": 1.0,
+    "arrival_pulse": 16491.0,
+    "flags": [],
+    "preceding_transfer_direction": -1
+  },
+  "history": {
+    "direction": -1,
+    "static_age_s": 1.185752,
+    "source": "this_transfer"
+  },
+  "files": {
+    "binding.json": "72f04c11efc2dda45408624d231a7ae4895c798fb1f28ff6f24161ddd79656b1",
+    "console.txt": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae",
+    "exit.json": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae",
+    "guard.csv": "a047d209de417ffeadef13e9f641ca8f13b540ebf34a710279877ba56d44f206",
+    "native.txt": "12656ac599c734fd0dd5648ee1c0cb4c483cd115be67efccbe2f9665ac52c952",
+    "post.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "pre.txt": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103",
+    "request.txt": "48ddcec7df8d2bb8eb6cffa06d8f989bf5c1648b2469d15f41a20ddd0d944141",
+    "watch.csv": "479d27687c4b9ef3a0f66aa3dc23552b75b44e7ce23e99c9b4a42d757fd1f268",
+    "watch_batches.csv": "48afb1b8ec3bd80746732d2d42d24b971f13d98cb6c02f5645ceb7cd72e050f2"
+  }
+}

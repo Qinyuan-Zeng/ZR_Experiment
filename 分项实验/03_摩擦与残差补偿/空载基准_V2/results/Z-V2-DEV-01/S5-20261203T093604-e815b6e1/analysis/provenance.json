@@ -1,0 +1,30 @@
+{
+  "role": "D1_tuning_only",
+  "audit": {
+    "session": "S5",
+    "accepted": 40,
+    "not_accepted": 3,
+    "launch_count": 3,
+    "created_at": "2026-12-03T09:36:04.556665+08:00",
+    "groups": {
+      "D1": 40
+    },
+    "acceptance_sha256": "93002d81e9b17ada5e99a3bf24f27865262cb199b2d06cbed14763afffb0e4c1",
+    "quality_flags": {
+      "has_samples_outside_position_domain": 14,
+      "has_samples_above_nominal_speed_domain": 15,
+      "holding_position_quality": 2
+    }
+  },
+  "session_binding": {
+    "actual_session_id": "S5-20261203T093604-e815b6e1",
+    "planned_session": "S5",
+    "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+    "created_at": "2026-12-03T09:36:04.556665+08:00"
+  },
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "candidate_sha256": "d84de1ef021e5429bd7d2c9aa31930305b791ced9a38887a82913bf788430939",
+  "training_config_sha256": "9cb624842b9ed9c1773a5c55c5d9700ef73255d4c30fa50fe0615883dd3eb145",
+  "replay_script_sha256": "15894c883510c9033a68922c9191069bfd3078b8168a333b448fc885649f5df6",
+  "states": "read-only records, independent power-on unverified"
+}

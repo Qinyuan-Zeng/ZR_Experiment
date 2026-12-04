@@ -1,0 +1,2911 @@
+{
+  "session": "S5-20261203T093604-e815b6e1",
+  "accepted": 40,
+  "files": [
+    {
+      "path": "analysis/S5评价报告.md",
+      "source": "S5_D1评价/S5评价报告.md",
+      "size": 1527,
+      "sha256": "5bc4a987052d6a37e8c1750222bd7e6acb3dc2be975239f8c5aed9f4038f4e41"
+    },
+    {
+      "path": "analysis/metrics.csv",
+      "source": "S5_D1评价/results/metrics.csv",
+      "size": 5250,
+      "sha256": "ebae032ddfa966b89be3e367a010ba63dd60e552dd51ec37a2de9d5d0bf9ca69"
+    },
+    {
+      "path": "analysis/provenance.json",
+      "source": "S5_D1评价/results/provenance.json",
+      "size": 1209,
+      "sha256": "28622b8d4f8bd600f3cdc03526b9dae9e5cc5884e886224d82c608c77d1e883e"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/accepted_trials.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/accepted_trials.csv",
+      "size": 6465,
+      "sha256": "93002d81e9b17ada5e99a3bf24f27865262cb199b2d06cbed14763afffb0e4c1"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093604-67fc01b50d-S5-001/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093604-67fc01b50d-S5-001/binding.json",
+      "size": 576,
+      "sha256": "00953052d49fb2f58af4ad95a924b393910fe5258eff5c60a96dc2fe1e435ff6"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093604-67fc01b50d-S5-001/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093604-67fc01b50d-S5-001/pre.txt",
+      "size": 432,
+      "sha256": "cb8a92dc16d27c7898d441cd8486de3919cf4722d9c18fc35c72f7770a34b731"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/binding.json",
+      "size": 576,
+      "sha256": "95874d289dd976f6e61fd4d8598978ecfe77c5059b47e965333f06751ada10df"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/guard.csv",
+      "size": 34815,
+      "sha256": "38798ecd1a50cfeac8524eae4b83acb5f2ee8bf2c33aeff4ef06b29a538b7334"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/native.txt",
+      "size": 6268,
+      "sha256": "4cbb64bfa11656d7f63e68d5d6b7f18e569c0e2c764ecd21ceb2e5870ae29a55"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/post.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/pre.txt",
+      "size": 399,
+      "sha256": "ccd2c5845478065977ace6f2d305acff1d75f365d10e26425b405c9c167e3f7c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/request.txt",
+      "size": 38,
+      "sha256": "4fecc892fd439e16de38d3951044de6b962390ebcbdd6a27dff78dd4b6503ff4"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/verdict.json",
+      "size": 1848,
+      "sha256": "4d9393ccebf9182a1de2824131ab333b07342324cb53add83cb6ba0332a85676"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/watch.csv",
+      "size": 4499475,
+      "sha256": "fab25b583121e4659ffa4c6ec430c8aca434cdb1848de2cf897363b343694b00"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093815-f55cd2ba73-S5-001/watch_batches.csv",
+      "size": 284,
+      "sha256": "8cc8cd81335dcc56fbae7e33f03da05c546c9e39acfd1cfe91cb979ddc8c4a68"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/binding.json",
+      "size": 552,
+      "sha256": "64a031d50252f10aad473fc66240f3ad7c1d0d8eccd33a336177f5f72da6ed30"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/guard.csv",
+      "size": 34718,
+      "sha256": "0208e9e77df77fbcd2a8a2fbb2f49231d386b8a11a969740940280f9866e8a5c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/native.txt",
+      "size": 6271,
+      "sha256": "47b941df3ff2c1ec88de7bf8e1a06270fc73adbddbfb1a747f66fe629159dd24"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/post.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/pre.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/request.txt",
+      "size": 38,
+      "sha256": "8b40b008d071cfaa57e833201bb71db972be981dcba62e5b8dc6487a20fd4f06"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/verdict.json",
+      "size": 1901,
+      "sha256": "4f68763efe7874a4f66425dad8eef4f97e34d1cc84ff490da5b14fa4683dd310"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/watch.csv",
+      "size": 4472936,
+      "sha256": "e2b1257023e574d7db8e4a28b0dd5f5df2daa29367b9f45ced9619352beb5df2"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093828-1fa24a1721-S5-002/watch_batches.csv",
+      "size": 284,
+      "sha256": "5dfbac0d8e8f62d0115663ef6063e468e55dfa57243d40e3f3e229222358dec4"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/binding.json",
+      "size": 553,
+      "sha256": "b27ba87433f7499ec82a93855f587e9c1e0177894eb247be1ce91daf32e708a8"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/guard.csv",
+      "size": 33104,
+      "sha256": "706d821d0d9be3d5e4a2b7245ae932aa7ee45fec7d9dc1d2341f6cb9d30210a9"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/native.txt",
+      "size": 6271,
+      "sha256": "e44e433648c3075ade8fa9b8d66bdc5198e556696ef83199cc9ddad7196d9090"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/post.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/pre.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/request.txt",
+      "size": 39,
+      "sha256": "d75263dc8d40aa7a01cd63e5a73c4d2507025880d713ff87c65881d2359db22b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/verdict.json",
+      "size": 1850,
+      "sha256": "b8b62204d353daac4fdf1fb294340670ca0350cc807bfb0ca462928dd0fd0789"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/watch.csv",
+      "size": 4046005,
+      "sha256": "a231c9c651c907e9eeb099c662d2ecb8113879ef54efaa7bd2c5ea39f2023a06"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093840-52e1051b94-S5-003/watch_batches.csv",
+      "size": 284,
+      "sha256": "5a128382a3d840fc2df96f355cc325c55268cf05e7db4df3f601e8340caae3a1"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/binding.json",
+      "size": 1081,
+      "sha256": "e7574b7c935233eec501bd92d02034d2822edc9259cbc20e69cd370f909516ee"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/guard.csv",
+      "size": 29611,
+      "sha256": "57ad0cd35cc826acb257979ab3790137fc69bc99ca227a898b7227f8252d1143"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/native.txt",
+      "size": 6952,
+      "sha256": "f94e49f087d938974b1142927c2a9aaed33a550d5bda05313cd971efd9c3aedb"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/pre.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/request.txt",
+      "size": 135,
+      "sha256": "ea3a05aff801c47a8dc2e57ef80127443a69ba2a3a64a5a6c97e0ba4a560f285"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/verdict.json",
+      "size": 1905,
+      "sha256": "90579175db6c6b5525baa91f9e667d7ec1c87bdbb08bc6b2f6299063e0e0ba2c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/watch.csv",
+      "size": 4660552,
+      "sha256": "059b634054c8f56587fe66ac91542289af7a08592b7e3db9cff27f043854e634"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093851-f20100dea6-S5-004/watch_batches.csv",
+      "size": 284,
+      "sha256": "517272bb8c48b082eb7bfeabf99e450793c453910e81d6761a547e40a27c7d42"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/binding.json",
+      "size": 1081,
+      "sha256": "0a538187baad4e3b142b8c728274a1734c2acce7a27b1e9f436cee7a385fd6c5"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/guard.csv",
+      "size": 43031,
+      "sha256": "1e70181f885a8713f73d010ab3cddf2781f7008118127211b09a0e0c44d34c60"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/native.txt",
+      "size": 6952,
+      "sha256": "39f250668b1df6c42f6d012dc2e574f758228fe47349d155bd8e2f9a81433660"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/pre.txt",
+      "size": 401,
+      "sha256": "3770881a0a049aa12a94b9b9c130f175336a9d5ace9b79d7dbcc148918f6b6ea"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/request.txt",
+      "size": 135,
+      "sha256": "01ad5f617c9ffaa4d54c96c59c9ee9ffb3467a7642f134a79fb038241f6f48f0"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/verdict.json",
+      "size": 1905,
+      "sha256": "c8a7259b864f5a657ced32cb64b610210df4919a1844be9968c4864e1547df23"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/watch.csv",
+      "size": 4669469,
+      "sha256": "820a7350f87902050fb3563ecdca5e6c2cea5ff824a324ac59e0ad984b35757b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093903-cd83501b7a-S5-005/watch_batches.csv",
+      "size": 284,
+      "sha256": "e413e1827a008dfe79674d6d82198c96d94133430448847066e314a709019ca9"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/binding.json",
+      "size": 553,
+      "sha256": "2dad7665f6db39b0ea19af6a85ccb1715f74360a0e2e3cfddca406972c9e1787"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/guard.csv",
+      "size": 32613,
+      "sha256": "0c065f80f8102aaab902d794f87a2bb9edc10b6240a214edc0c39855bd474676"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/native.txt",
+      "size": 6272,
+      "sha256": "19953bf08358c48936d6c98bf228406318eb11502f3b507342173218b6e9743b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/request.txt",
+      "size": 39,
+      "sha256": "1318bca9bdef51da5969f5999c7c45f52d67bb3d6ebcf62c3faf36301ac50900"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/verdict.json",
+      "size": 1906,
+      "sha256": "aa42227be3887dddc43af851fb6aef187420097bdd940803e914ca8ae729e204"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/watch.csv",
+      "size": 3999753,
+      "sha256": "6d9079e09119d08ebc6f43f185319912c6503b8c5e089e5d67720344319b5c61"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093916-4e7e04012a-S5-006/watch_batches.csv",
+      "size": 284,
+      "sha256": "3f1905724662b71a05aa3e3a7025152b5e86ea0e8e3835d809d25f45ca8196e8"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/binding.json",
+      "size": 552,
+      "sha256": "8fb8ff617456b85c4c0e067368e71eded6af503e3fc5d93a136628174df7029f"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/guard.csv",
+      "size": 31593,
+      "sha256": "561f28549044c6d527ed9f320cbd23918692e05218511e490027216e9006eec6"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/native.txt",
+      "size": 6270,
+      "sha256": "ca1aed1706928d3e63026abd91b5e8e7b304f04d9cc70e7036c292828163edf0"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/post.txt",
+      "size": 401,
+      "sha256": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/request.txt",
+      "size": 38,
+      "sha256": "bcdcf03681192e71860262f46d92cfe071eba19401986acf921f5d23a55da48d"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/verdict.json",
+      "size": 1899,
+      "sha256": "e3d26385b743ddeefd3c545dcb77adb8278a52f0f50507b3e604bf5bb31be5c6"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/watch.csv",
+      "size": 4089081,
+      "sha256": "f8dc99651111a0fa8d6550486ab6494220b038274d16d19c55286c6d0f6a5245"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093928-43592e7cb0-S5-007/watch_batches.csv",
+      "size": 284,
+      "sha256": "b1477f320723bc81dfea617331b053ba2fa7f5cfbcf953e9c88780dba6d0f75b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/binding.json",
+      "size": 553,
+      "sha256": "d5a874e21781cf2423ed3a8dfa39be55afa0760f1ddaf8fe994dfaa69002d8b9"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/guard.csv",
+      "size": 26878,
+      "sha256": "a544dcce013688ed2d2bc72737476d85aac6eaa91e53508fd0a5a555aea762af"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/native.txt",
+      "size": 6272,
+      "sha256": "89271dd79b7b0cf735e1ef12a6161383b47f82352c996bad886d93a3ec021ad7"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/post.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/pre.txt",
+      "size": 401,
+      "sha256": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/request.txt",
+      "size": 39,
+      "sha256": "2582d742e227c0b5f854ac217df59f4555cb94ebb94cdacce4b16973638f2e84"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/verdict.json",
+      "size": 1852,
+      "sha256": "58a10ee5f1a32ce481d08839f203bca99727312122a4ab985344c6e970aa5587"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/watch.csv",
+      "size": 3962681,
+      "sha256": "167c1aa908c5b6d5f51e4bcb84a30924f05917c5282a4ac4a9ca16a4e342f4e9"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093939-81e44221ef-S5-008/watch_batches.csv",
+      "size": 284,
+      "sha256": "a75ac2fa3980304538387ac102f60f468ddbfe3f8eb35f55a4bddc7d5b5191b9"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/binding.json",
+      "size": 553,
+      "sha256": "c336b5584a43cb075ce61f039cea779a9f277e1d93792d34ec825f1fbb78f7e4"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/guard.csv",
+      "size": 33433,
+      "sha256": "27c3698f15008cee9f263653152420ec79bc55ae19eef77438a322f06cc62235"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/native.txt",
+      "size": 6270,
+      "sha256": "de4a7f9fe9994db3e9d69554e4351daeed631eab76f2867accc71a29188c6cda"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/post.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/pre.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/request.txt",
+      "size": 39,
+      "sha256": "374b58a406e126238bfecd8b901605a96eee1b2205e1f17c38d25724ccfdc83e"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/verdict.json",
+      "size": 1890,
+      "sha256": "6dc480b216031a4a8779aaed8e4d477c125889aef387c9c594e27e76e637bb9f"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/watch.csv",
+      "size": 4056439,
+      "sha256": "4ce88ec2fcfd8413893d29efc9acf1740b8f514ec727a693f5a0167c0f32170b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T093949-a9071a144a-S5-009/watch_batches.csv",
+      "size": 284,
+      "sha256": "a4bc9e76e81f1e27edebe524156b73d239fd78ef65289772deeb566e43e3d934"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/binding.json",
+      "size": 554,
+      "sha256": "aa99b57b719853086ebccbf644286646136662ed0f1c6a963627f82a3fd5a43a"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/guard.csv",
+      "size": 22238,
+      "sha256": "bb35d6b2a30d8f9b91847fd9fbc5bc5bee31b219a0d81a1d39d31d230387b9d5"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/native.txt",
+      "size": 6271,
+      "sha256": "a60e82ecc6f96d5587da169c6344e1fbee37b57feeafbe596e5c24a09f806cc5"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/pre.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/request.txt",
+      "size": 39,
+      "sha256": "373c24d24b330297610a4c079f02cd46f6307e90caf0d6daaaa51b35368f6568"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/verdict.json",
+      "size": 1904,
+      "sha256": "7c73fae2c583dd818eb3fc8545e708509ad5339e7f6f3671a3d904aeaf99ee57"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/watch.csv",
+      "size": 3901962,
+      "sha256": "d953075e1f3ae5d3424ab0ef6b282fbdb55c0aa0afd1f1ebd06f0296a25f24b5"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094000-042dc72e22-S5-010/watch_batches.csv",
+      "size": 284,
+      "sha256": "1e1d705d2f9b8a4abb076eed665f82110495e5503506ad706030092630914d9f"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/binding.json",
+      "size": 554,
+      "sha256": "72f04c11efc2dda45408624d231a7ae4895c798fb1f28ff6f24161ddd79656b1"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/guard.csv",
+      "size": 39504,
+      "sha256": "a047d209de417ffeadef13e9f641ca8f13b540ebf34a710279877ba56d44f206"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/native.txt",
+      "size": 6272,
+      "sha256": "12656ac599c734fd0dd5648ee1c0cb4c483cd115be67efccbe2f9665ac52c952"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/post.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/request.txt",
+      "size": 39,
+      "sha256": "48ddcec7df8d2bb8eb6cffa06d8f989bf5c1648b2469d15f41a20ddd0d944141"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/verdict.json",
+      "size": 1852,
+      "sha256": "e57a2b0c621cfb54123d9dc52c173ccb8972805a752ad95061cc98ab15fca668"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/watch.csv",
+      "size": 4052636,
+      "sha256": "479d27687c4b9ef3a0f66aa3dc23552b75b44e7ce23e99c9b4a42d757fd1f268"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094010-0e3ab12f2e-S5-011/watch_batches.csv",
+      "size": 284,
+      "sha256": "48afb1b8ec3bd80746732d2d42d24b971f13d98cb6c02f5645ceb7cd72e050f2"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/binding.json",
+      "size": 554,
+      "sha256": "60250c914076d46d4736f620eead0e3b0dc65c68b7476013d2b54293b84e21fd"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/guard.csv",
+      "size": 34298,
+      "sha256": "7d0416acc8e1860cb9652aec8c7949e39c3e3b232ac2c93869504d1b92effc9f"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/native.txt",
+      "size": 6272,
+      "sha256": "b47d5ba038b9cff9e9750a6009af7e70923342adc01898bc9a285b1e3156536c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/post.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/pre.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/request.txt",
+      "size": 39,
+      "sha256": "3ab13f55071a0d04e24e642ae3f435df101d64c8341ac1b5b9608ee384096e09"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/verdict.json",
+      "size": 1892,
+      "sha256": "96f4fc53643f2820d89692742c7232bac00136adec5173e9309444ac882452d3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/watch.csv",
+      "size": 4051193,
+      "sha256": "9c98dfccbf9d63aee59734e450465b1ce4d2fce8c5ee95f3abea32f794c321a7"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094022-063c40369a-S5-012/watch_batches.csv",
+      "size": 284,
+      "sha256": "899498e53a51503c210ed0d074677c641ad209ae19bba4068a2fae6c78d478c4"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/binding.json",
+      "size": 553,
+      "sha256": "cc0287ef80a4c57308dee0529d37964b3bd6f7850501fa966c46b1bae0a57f62"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/guard.csv",
+      "size": 36973,
+      "sha256": "bdf05f6fba6e2b17c8a7016070c0cfe778f00052e0b39513468766a68e7000b7"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/native.txt",
+      "size": 6270,
+      "sha256": "ec02bb440a997b5d2d4ece258a53df4847d1c9851df43f5544f7b534955535e1"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/post-read-retry-1.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/post-read-retry-1.txt",
+      "size": 438,
+      "sha256": "90aa1267c7be70b43b6fcd833dcb4c2f640684cc82dce9f3211f5e76aad30971"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/post.txt",
+      "size": 401,
+      "sha256": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/pre.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/request.txt",
+      "size": 38,
+      "sha256": "7741f102c9dc51368e1ce823be6f3a2b3b2b385c66b4bf16fddcc2651b72cc0b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/verdict.json",
+      "size": 1997,
+      "sha256": "c0adc381d537a5bad85869d754550fd675e907a5ae4206d1178815c916ec1177"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/watch.csv",
+      "size": 4086861,
+      "sha256": "bb245913fa30f5a2d3519060499df2dfa6cdb5dcae11fb0c87126b44a037221e"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094034-c5d6811856-S5-013/watch_batches.csv",
+      "size": 284,
+      "sha256": "8f4e9f508ae7b81ac23630b5e2698e8d8362d06ea7e44c649c865144a1ef37c1"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/binding.json",
+      "size": 554,
+      "sha256": "1b7392d4b723ccf31eeb80e99cc3fc5653e6b7e8a17cc6115cc78a9bd5202cf7"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/guard.csv",
+      "size": 22764,
+      "sha256": "384917770e1eeb2f150697dca7f96f207c885b93f14f52901fbb0bee2bf853ea"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/native.txt",
+      "size": 6271,
+      "sha256": "c8afe7cbca9cf9e1f8b43f22b162aa8845a36b0360bc155879dee7e628c479bd"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/post-read-retry-1.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/post-read-retry-1.txt",
+      "size": 437,
+      "sha256": "9c82e083e2f9a07023143a5b0e96e25d286ce20df7f31fadb63db254844fd7b8"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/post-read-retry-2.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/post-read-retry-2.txt",
+      "size": 437,
+      "sha256": "9c82e083e2f9a07023143a5b0e96e25d286ce20df7f31fadb63db254844fd7b8"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/post-read-retry-3.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/post-read-retry-3.txt",
+      "size": 437,
+      "sha256": "9c82e083e2f9a07023143a5b0e96e25d286ce20df7f31fadb63db254844fd7b8"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/post.txt",
+      "size": 438,
+      "sha256": "1bae9b7e1c2746ccdc21db721379548968113d4abe254aeaed1d09040790bc47"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/pre.txt",
+      "size": 401,
+      "sha256": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/request.txt",
+      "size": 39,
+      "sha256": "bcf2beed4315f36abb6420560ee961c8d8f8352766e3f1d6ee237a405c446c6a"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/watch.csv",
+      "size": 4001387,
+      "sha256": "e1768089c77da638dc59f631de25345f13bac295327a25425071b3bba44c2068"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094046-82bb994cf4-S5-014/watch_batches.csv",
+      "size": 284,
+      "sha256": "89594dc5c78402190a772cb1da8d7ca9ab825d8d7156d3ca57c9fcecf15a54e8"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/binding.json",
+      "size": 554,
+      "sha256": "fbc99aaf7ebc2ade8979e84c3e80d00220d802e65e5202a1081a5a49fa2156b5"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/guard.csv",
+      "size": 33593,
+      "sha256": "57d78a5f2726d856e3f4e18b19c63a926c6dc92ea9699b4f8c02ca43b2648e5b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/native.txt",
+      "size": 6271,
+      "sha256": "6628d8e6ea412fe18c285b550f7b51bca1b090357ca5f5fff31827bfd6eba990"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/post.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/pre.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/request.txt",
+      "size": 39,
+      "sha256": "bcf2beed4315f36abb6420560ee961c8d8f8352766e3f1d6ee237a405c446c6a"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/verdict.json",
+      "size": 1904,
+      "sha256": "507eead35be7ca46b6f0684be8c000469d1f7495d76c047d04201a9bbe117627"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/watch.csv",
+      "size": 3994690,
+      "sha256": "63495c015f9dfcdb11344a356e345254adb5d9841cfd7ef5d1b5b9fbb7e1350f"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094404-3ad8d5f5ec-S5-014/watch_batches.csv",
+      "size": 284,
+      "sha256": "7b4a93e8c2436b3ce944b136cd5676581bc9bebb2f8d3ebad820ed3d71898f57"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/binding.json",
+      "size": 553,
+      "sha256": "48fcb08194b841052aebb0f097b7a13c7fa55507241eae610edd1a3bdb020b50"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/guard.csv",
+      "size": 37623,
+      "sha256": "2bc0b21d1dff00f272d2fb7d4a773f3d00c9dd5faf376a9fd71c32bacac98544"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/native.txt",
+      "size": 6270,
+      "sha256": "7b1f26a8be527492778727ad96b118fc6d14d987a56f8a7bd790aef724678e21"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/post-read-retry-1.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/post-read-retry-1.txt",
+      "size": 437,
+      "sha256": "945d209a15b826dfa3044959850e88e397e03951045290011676937b7b6bc97d"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/post.txt",
+      "size": 401,
+      "sha256": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/pre.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/request.txt",
+      "size": 38,
+      "sha256": "53ac34d489a9fcf94d6c8c502a9a7e91bbc250638212225703ea4f9361641c33"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/verdict.json",
+      "size": 1997,
+      "sha256": "228a89a38126418cb6c8b84f1c148024ddd4f2ff0e7117a52a9d219e2ceaf079"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/watch.csv",
+      "size": 4086676,
+      "sha256": "bae527bfbc730a444b8691dc57f164d7eaa052565553fe66b98840ad9a66cadb"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094415-44e07c4f27-S5-015/watch_batches.csv",
+      "size": 284,
+      "sha256": "e7d56ec53737cf3ae5535710e660762abe5898c89fe26c69e06cbf1930a0a720"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/binding.json",
+      "size": 1130,
+      "sha256": "6b9af601ab6981b3387dad475bfceaaf2370944da8bdf641a0e8f65e1dbb5861"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/guard.csv",
+      "size": 31259,
+      "sha256": "672e775cdf894d5c8d70b2289e51d25142e7f49057f9269247d0805b31a722a2"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/native.txt",
+      "size": 7163,
+      "sha256": "39ddb815812aaf83e95939020bef500f1c9bb11fa56899a5ea280719093d80c9"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/pre-read-retry-1.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/pre-read-retry-1.txt",
+      "size": 438,
+      "sha256": "90aa1267c7be70b43b6fcd833dcb4c2f640684cc82dce9f3211f5e76aad30971"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/pre.txt",
+      "size": 401,
+      "sha256": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/request.txt",
+      "size": 183,
+      "sha256": "c5196d12a371c50bd8236c53ab6fe65afb20e12584e9e0dc18c4f1217b0f2be3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/verdict.json",
+      "size": 1996,
+      "sha256": "77cfedf7548eb4822a432dc68a9a71f17a92aec8fead82392c4cbe1f159ef173"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/watch.csv",
+      "size": 4982371,
+      "sha256": "0b9eeaaa2546d75ae4fbc146d4042087b557cb29052148b9935b658b2848f1b0"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094428-89d9705e64-S5-016/watch_batches.csv",
+      "size": 284,
+      "sha256": "e2d0cd20b5cfe068124e10b3a67ad3316d4d44e49b4046bd09bf072797e2bcf7"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/binding.json",
+      "size": 1130,
+      "sha256": "6111b772f179c6b98962378456a581b1f6282087726ab36ff5cbe4c35f75bd25"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/guard.csv",
+      "size": 34995,
+      "sha256": "86ca504fb0bf27ad247cd10d9cdbd6e32fd06b7f250250946c2095604849c057"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/native.txt",
+      "size": 7163,
+      "sha256": "ff7ed9af6b1e1bfa954e9aeb7b9155e77e855c0f6cf9da99711f1a5117f8c8e8"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/request.txt",
+      "size": 183,
+      "sha256": "7932777e786a0a72a6493cf81283d0297f0cfd169b0467e31c0e4b99b67340f4"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/verdict.json",
+      "size": 1900,
+      "sha256": "dd4c0f91c82aca2a06ee137b71c92f049bfd8d85a51c30271c4fbf7a6cd9fd27"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/watch.csv",
+      "size": 4935455,
+      "sha256": "63b40b7e00b3af279a1e331228e61758fff0aefded0bce08a71f8cd724e9e830"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094440-d52334d358-S5-017/watch_batches.csv",
+      "size": 284,
+      "sha256": "5faf6bce4c26690f85250509fa0c2a89dbd11d2f91a44e4d357d62e0fd38be69"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/binding.json",
+      "size": 1130,
+      "sha256": "a3684fe226b94e8efa0a31d60d7c28453cc13fbff6899926be8d6411ba9d23aa"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/guard.csv",
+      "size": 34997,
+      "sha256": "899a8f7779aa229309310c93c7565a0bf712a50ee62d6b70e09539171ace3e3f"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/native.txt",
+      "size": 7163,
+      "sha256": "69cc06d9427355bd2e7c2ff4e499523e9e8f8da9b25a70786644bbaf172753d2"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/request.txt",
+      "size": 183,
+      "sha256": "dd0a1f897d9baee27f0499a157763bbaad15236ee7643462f50ba493906ceb43"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/verdict.json",
+      "size": 1900,
+      "sha256": "d7dc39a9542205bcc503ffaec2e8988c7458f6a23a8ac77772938214dc9ae37d"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/watch.csv",
+      "size": 4936158,
+      "sha256": "8eca1b21631a27520f0f332cd69f0e74b984fc23e84c2d9e10fe838cd218fe0c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094452-116bf0b176-S5-018/watch_batches.csv",
+      "size": 284,
+      "sha256": "7aa82e10fdc2a624f124d2a23d1dc8b68e50c29eb7bbdc843e07ace619778c3b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/binding.json",
+      "size": 554,
+      "sha256": "a5e4f57527094d42f7ae717d8c66fafa5ee940038fa5f1a6f5104a43af683fca"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/guard.csv",
+      "size": 39428,
+      "sha256": "d8e67a0df624b3564dcb45a5fe6ddd2c3fb28a7e96600e2b911802c8b2ea1eaf"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/native.txt",
+      "size": 6271,
+      "sha256": "18f2791b4006b9e9b558146a2e55ee052bfce770cbbc4a336416ac05f6926064"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/post.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/request.txt",
+      "size": 39,
+      "sha256": "298f838f39387b72890ac6fbf1fb222729d15c579f3478b7b4e0564d20cbad76"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/verdict.json",
+      "size": 1852,
+      "sha256": "fbc3c47bc61ccdaa068d448d27264bba338484c52562c9c6ec7da9628e2bf560"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/watch.csv",
+      "size": 4056521,
+      "sha256": "24d6d135effd9817e8c1c55e3c1a1c97a89d3cbae4c8f548864fd6e8f1980a3b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094504-c1995f4bda-S5-019/watch_batches.csv",
+      "size": 284,
+      "sha256": "fcd722a4b0f81038ce6dd371abb9f734848894147651f3b972fe62eaef072414"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/binding.json",
+      "size": 575,
+      "sha256": "5297586da03edc975c9d1cec6b0d952149bffcd5d6c6f7f8fac63efb3b0a2f53"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/guard.csv",
+      "size": 41456,
+      "sha256": "ea1453b16918a74e4948dba00fea0450e94194b676c1fcc8922d9f504c262645"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/native.txt",
+      "size": 6271,
+      "sha256": "ed8602c3ff46c301649908ec91ba907aca7dee15e8990f12fef9e73a38a0d88e"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/post.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/pre.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/request.txt",
+      "size": 38,
+      "sha256": "125850a220aaf9249d13c99765180f58df321c88b8f4adc648eb5269f7c357c7"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/verdict.json",
+      "size": 1900,
+      "sha256": "0bf76b7e09ba3bfa02b0785f9fa3e76ef5671776e0761f69523659d08cacc56c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/watch.csv",
+      "size": 4468145,
+      "sha256": "0d43486b94751a0381133281fa36830b5cf4f255384bdc6cfbfb347e2eb2112b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094517-1efea3332b-S5-020/watch_batches.csv",
+      "size": 284,
+      "sha256": "44bcbb470b115c70f5584ab5bfd26705b19445f01e55394b8f72b55cc5c46574"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/binding.json",
+      "size": 577,
+      "sha256": "2e113c0486ca3bc54df4630bb8d0ab3da80eca3e7ba6e2e4da2069214d146f39"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/guard.csv",
+      "size": 35084,
+      "sha256": "2e69da814f232980683e277e5c72120a6caf213831f05d2354f0efa08ac9ebe4"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/native.txt",
+      "size": 6271,
+      "sha256": "3eeb35cc50b7569aa9fe87912c7373d0f3cdfc2a3b6c27769af10b6dbfab4e94"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/post.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/pre.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/request.txt",
+      "size": 38,
+      "sha256": "c4c5c84b4c3892e3a5d753b34c0b009d5fd0190e62dfb19b3da5106e541cb439"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/verdict.json",
+      "size": 1901,
+      "sha256": "8cb477abb9471b411fc918dbcfb0b81d83558fd0d5b49e2771c3086a386f36b4"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/watch.csv",
+      "size": 4487317,
+      "sha256": "97ccc4536aa7c226fecdf6fcd17dad47f331609057059ac099fdf667c44987c8"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094730-2cf2f9ec88-S5-021/watch_batches.csv",
+      "size": 284,
+      "sha256": "a06042c7f20b8216efb1cd245f4135cbb8a34bca0563475423a6d70ad6e9c041"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/binding.json",
+      "size": 554,
+      "sha256": "742acaa0468634ce0ba7bbd5c439176cde4f68753cfbad5b144622e3d48e2cb7"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/guard.csv",
+      "size": 26817,
+      "sha256": "de2f3988897d28f6b1f0932c9c893c2e54e0401f3a6f14504482fe247cfb9b51"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/native.txt",
+      "size": 6272,
+      "sha256": "829d2d912dbfc3ea7a766acc28a1148e92e256bb17a336e6055f21d3967d2e5a"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/post.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/pre.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/request.txt",
+      "size": 39,
+      "sha256": "d445fd00bd46f056f37ae96b35cf11753b9a64c7d54190730506c45c96e51a6a"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/verdict.json",
+      "size": 1852,
+      "sha256": "a09e24b8982617c875911e01d6db4ec734eb5863396011254b00d76f83229125"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/watch.csv",
+      "size": 4059148,
+      "sha256": "1bde4fe6fe1e242a7bc0383a9b08a32ecd0f4d3f3429801ca4b2b4b3f9b544a5"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094742-415a578909-S5-022/watch_batches.csv",
+      "size": 284,
+      "sha256": "b99b660c7b020a4b2c03928ff45b11c10106dcfbf3061d3308655a6f87fe413b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/binding.json",
+      "size": 554,
+      "sha256": "8833644ca1fa1fb723dd3aa7442a2077a9ac51dae6c26cb223208ffbea2a5894"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/guard.csv",
+      "size": 32861,
+      "sha256": "bdadac04dc63a36eec7cd1d1a39dc8c3ed02d21e42dfa70424cc081c32d51681"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/native.txt",
+      "size": 6271,
+      "sha256": "9e71837f397d775acad25c9fa60b74b75a7952dcd212007b95860dd101fe150c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/post.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/pre.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/request.txt",
+      "size": 39,
+      "sha256": "65c56a5e618794755564ff0e323f80345aa15b31b62becc6728ee40dbf43a584"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/verdict.json",
+      "size": 1904,
+      "sha256": "72d166c2c1a3388990d457d2d10b25b0aaf4395962105fa9bab29669e2bb98d4"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/watch.csv",
+      "size": 3994801,
+      "sha256": "b61229760a6b42c83e315c5c1628edddf99566ce3d956b67a62005bad068fc91"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094753-9db6efabab-S5-023/watch_batches.csv",
+      "size": 284,
+      "sha256": "b18643fa9ec7834af8b4a4f903a3fe91e408fb29436ed3d0568fc620602fecd7"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/binding.json",
+      "size": 1082,
+      "sha256": "e910e60fc9541611232c903d8bbd33ea8e6304faf722229c9a37c310e49150a1"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/guard.csv",
+      "size": 37570,
+      "sha256": "9f5726ea6b233e68c6b1175d35432f00286655ad9a779b178d8df33736b3820a"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/native.txt",
+      "size": 6952,
+      "sha256": "da83aa6c9c601242b15f1ca35a081022c8b609bb462c98a6d8f271f228c036c0"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/pre.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/request.txt",
+      "size": 135,
+      "sha256": "78a5c9649455ff90ac634052975a0a44d2e9c7f24e7f26d492ee709a7b06e933"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/verdict.json",
+      "size": 1904,
+      "sha256": "251eb01c5a1771f1e5d8e2f9cfe2720f3947f790f206368d8fb0b48eb65d6546"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/watch.csv",
+      "size": 4663142,
+      "sha256": "1ad946902c62537638112ec25e4993772e2855d1174c03e335311eadbc96c6a6"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094804-0bbe792727-S5-024/watch_batches.csv",
+      "size": 284,
+      "sha256": "77e173f991f1970941fc2fc3eeb227ea5079b6ee634bd377db550c3c576b38ed"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/binding.json",
+      "size": 554,
+      "sha256": "7647c44359fb77c6c04acf7cfbe3b21234678f30ae2e904b699052931be7341a"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/guard.csv",
+      "size": 33083,
+      "sha256": "6fc1dc3981e6d31faddad0468ea1bf6c4c2f5cfc296166233800dde227b3897e"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/native.txt",
+      "size": 6272,
+      "sha256": "92dc2752a06f1cce7c5a514e2e4cb07e28a9dc1640f6be7e9d6416d62670cbd6"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/request.txt",
+      "size": 39,
+      "sha256": "9666a0b6e851ef3a6dc6072cd7cf34dcf7a9a389bc522b2be632ba7afe472803"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/verdict.json",
+      "size": 1906,
+      "sha256": "a783b55178d27b073584936837a4f904d9058e897a9c2ece137c4421881ff68c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/watch.csv",
+      "size": 3992797,
+      "sha256": "043a4b986e6e84432e474190444da0a1061a34f56a99e51c1e5c2dd78d53c1e3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094817-756f51e59d-S5-025/watch_batches.csv",
+      "size": 284,
+      "sha256": "eff0a3e200a721d6cbb403d828b54f98e25d4da718b51f14441c466e378e112c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/binding.json",
+      "size": 554,
+      "sha256": "dce1fab6e779ee824a79d7b6ca91b2b359d798f705604a839c21d18cf736ed26"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/guard.csv",
+      "size": 22566,
+      "sha256": "c957a9409798bc78079aadf8f8473cbd5411e20658dd677daadf77e5a255df11"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/native.txt",
+      "size": 6272,
+      "sha256": "6dc644998e6c11b8d765c6b91c78c3e68657cdba02d397e06d37957715988a75"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/post-read-retry-1.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/post-read-retry-1.txt",
+      "size": 437,
+      "sha256": "1d662226e58be89aea7ff9765df2e1a7d900181ab1866c47b693888539feea3b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/post-read-retry-2.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/post-read-retry-2.txt",
+      "size": 437,
+      "sha256": "dafbcfd760d410cf0e6bdf87f945f7cb6427e7fb64d15ee8de67f24bc7b2b1b3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/post-read-retry-3.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/post-read-retry-3.txt",
+      "size": 437,
+      "sha256": "1d662226e58be89aea7ff9765df2e1a7d900181ab1866c47b693888539feea3b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/post.txt",
+      "size": 437,
+      "sha256": "a29aa97e1c58f164a5c6bb7cfa45a142fff0d33a80d2692225eed961a8233541"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/request.txt",
+      "size": 39,
+      "sha256": "3ce4aa895cafbe9f3a9bc42694afdb83dc3e7f9a7a0de17a997a7fd37e821afd"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/watch.csv",
+      "size": 3958648,
+      "sha256": "1d9aca372303870124fe1d0b89cd675cae8d1bf4cf8688c4d4b8603e0455f323"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T094828-757e437386-S5-026/watch_batches.csv",
+      "size": 284,
+      "sha256": "f6f0486910a0bd1d61d418044a1365f367347bd58c0d5b2c5fadda3bce7b24b6"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/binding.json",
+      "size": 554,
+      "sha256": "b2c661f03901a83423ef6ce4200cbd581bf99d7d9ec39ec51ec5f60121d0ed62"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/guard.csv",
+      "size": 33070,
+      "sha256": "e0344057e2dbc828c6d862270dfe5e3ff4cdb8927f1cb5803b9b5c74d2464b9b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/native.txt",
+      "size": 6271,
+      "sha256": "28ca0e586fe9abb67de40e32a6bcb384b6c29e6df8c188a259b351a85bfe847e"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/post.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/pre.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/request.txt",
+      "size": 39,
+      "sha256": "3ce4aa895cafbe9f3a9bc42694afdb83dc3e7f9a7a0de17a997a7fd37e821afd"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/verdict.json",
+      "size": 1850,
+      "sha256": "d752622a2a43048178e5d040e8567e99bb1c955608eba708797728d161cf1ec3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/watch.csv",
+      "size": 4049076,
+      "sha256": "bc2413a36bda6b80d736f4a52ba2e09f042873b49a4ee67751ac5762b223e604"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095119-9b03fa76a4-S5-026/watch_batches.csv",
+      "size": 284,
+      "sha256": "539219a072e04fd6b54708cfe9334f3dff5503047144d51029b526dda6e6afc7"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/binding.json",
+      "size": 553,
+      "sha256": "a19cfa853afc67b5c1fc90b280fd566c4890d7fdf0186951bf954d280f3043ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/guard.csv",
+      "size": 44756,
+      "sha256": "276d130ebd640a0200cfdaa194df168a69cea9863057c895936a7ebc1e392b8f"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/native.txt",
+      "size": 6270,
+      "sha256": "efe67e7382ac7d4519e5f2349f9f15ce81e70ab77ad4f80e709f701b3cc33771"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/post.txt",
+      "size": 401,
+      "sha256": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/pre.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/request.txt",
+      "size": 38,
+      "sha256": "bfc649695700bae6385b9ebd19cdbb050ee41b272de66867d4c4cc507e66b4ed"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/verdict.json",
+      "size": 1899,
+      "sha256": "2ea9dba8d19975c6d23a5c2cf2e6bf8aca4ad3cf4b680b66dd571ca646d25f77"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/watch.csv",
+      "size": 4082939,
+      "sha256": "d7e64d8c1b35bef97f68f953ee9e6a5af79b2c0601535013d8ecdb9da9b595df"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095130-b68d1dd17d-S5-027/watch_batches.csv",
+      "size": 284,
+      "sha256": "b02b60b0b06deb2499a9e2de2a312be19d88dc7f28858b23690962f23a03e2b2"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/binding.json",
+      "size": 1082,
+      "sha256": "f345e02e0f9552bde86054d9b35560562fc95d10f5aa0d364f8722de17a76e22"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/guard.csv",
+      "size": 47858,
+      "sha256": "4ab8fb5941e70d66fd2eede4cb7b5acae864e5dfd73e44c038db9e042bfd136a"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/native.txt",
+      "size": 6952,
+      "sha256": "96ca0ba8a1c635cd124ad49d08dc3b22eaacf1bf09c8f6c7abc6bdbca7d97126"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/pre-read-retry-1.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/pre-read-retry-1.txt",
+      "size": 438,
+      "sha256": "90aa1267c7be70b43b6fcd833dcb4c2f640684cc82dce9f3211f5e76aad30971"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/pre.txt",
+      "size": 401,
+      "sha256": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/request.txt",
+      "size": 135,
+      "sha256": "82e34ddf1b9f08c935e3c73b7ff4262bf2ea5604fb3f053d5dfa2a38c0d89ff0"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/verdict.json",
+      "size": 2002,
+      "sha256": "8847f2c9fac5ea61adcb69f0e05d3be1fe5a722dd23b1358a9a573683d1509a9"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/watch.csv",
+      "size": 4656223,
+      "sha256": "04e9401ceac2d97777dc523d0856ca1838e09b9b0ddc2d82b578adc7f858b2d5"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095144-b32bfbe0fe-S5-028/watch_batches.csv",
+      "size": 284,
+      "sha256": "0f120690ce7f8c3a720ab0c31db88b157071f1daa68c08423899282fca9d1b0e"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/binding.json",
+      "size": 1130,
+      "sha256": "db02893d5bdebc3bb28cc538ef7f4368466f52ad05af1626a42c4f457c79b0dd"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/guard.csv",
+      "size": 36234,
+      "sha256": "d4128664e589ae82aba0967000257ec51f33b7cafd4be075a05178b3994dc4da"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/native.txt",
+      "size": 7182,
+      "sha256": "abe0fa0ace8face9a37bb884b26d918feb6228c532c107f8ebda3584f3702ec3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/request.txt",
+      "size": 183,
+      "sha256": "2bf520e5dc12abb8a46aba5c06e9f1103d1e86dad18241fd4845bec64252c2fe"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/verdict.json",
+      "size": 1900,
+      "sha256": "fbe4f937ad706d77c5ab5a4b554cbfcac7c4f538f25d39c54cc2c13ae62adbd6"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/watch.csv",
+      "size": 4999613,
+      "sha256": "b59fa6b9d27ae4b92251bca77e46a8330c90b8e0380e7dd68aa4a0c5bfb33e8d"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095158-3e67adcd05-S5-029/watch_batches.csv",
+      "size": 284,
+      "sha256": "3a3fddd278e8e0b9de9ea3e99887952b98439c2b6e22a1f19b0a57ef1480ef2c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/binding.json",
+      "size": 1082,
+      "sha256": "a967ef23b10eb44c7d4a98f2a3810dd41564bddd826eb5ecf0123043f5ba425b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/guard.csv",
+      "size": 43650,
+      "sha256": "ad7a9e453c92b28645a2dc241f0bc96091b0e7eccd8cb61fec68ba92b3da2c63"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/native.txt",
+      "size": 6952,
+      "sha256": "94814be1b97778518b08cc39a7130fa0d5c91b3a821f21f3e1974e7b6aa865a8"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/request.txt",
+      "size": 135,
+      "sha256": "05fe2870e6a9003d7ea224100f7ae20ff48e7e4275f3f3c5994b4e48b92d4ea1"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/verdict.json",
+      "size": 1905,
+      "sha256": "e58a12b4257dd52a38778f4093ba762c614285d9d25aa5b5e0c524df997b9efe"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/watch.csv",
+      "size": 4649822,
+      "sha256": "9e7f545b7d363cadde52c449c89d8ecfc8a21d191e25b6753119f79620a1079a"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095211-f575c5540d-S5-030/watch_batches.csv",
+      "size": 284,
+      "sha256": "53fe22bf1bf117eac8899bf8cb8db3718adbeae9d984ac92a20180129478488a"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/binding.json",
+      "size": 554,
+      "sha256": "2f159104b609dcd13f184ce2b25d7dcaa984a01d11b947dfe75a484bd480330e"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/guard.csv",
+      "size": 27860,
+      "sha256": "7ddf2d4448a766d21ad5554b09bab6d3b71706e7eeac7d6a546b0111c0d35f61"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/native.txt",
+      "size": 6271,
+      "sha256": "d1ef3fdf44f9284c028cb267c8ebcd2fc8721b2187f6b6c1bf0d0b73692eb853"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/post.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/request.txt",
+      "size": 39,
+      "sha256": "f55489749f1ca3e13083702ec00e0bf5c600b186cdf80992b11d3b9491381e87"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/verdict.json",
+      "size": 1904,
+      "sha256": "3e8043ba26a484fc96ad36a7c50c1b59482deca9f49b322d8c151cdb9c3503dc"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/watch.csv",
+      "size": 3990472,
+      "sha256": "64f6e16187c73c5821003abb8aabee091b5afe90c941a7d4cdaaa3b98cc34052"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095224-120e2a7387-S5-031/watch_batches.csv",
+      "size": 284,
+      "sha256": "a234a42b43d69d7dce81b442714d78a7f28d0ce7b858bbbc58651e2ed7199986"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/binding.json",
+      "size": 554,
+      "sha256": "b201aaaa6a2e47e91924ee7d321343de4e93fafd77a066aaf3bb93231d275e5b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/guard.csv",
+      "size": 27571,
+      "sha256": "86e71f4a1cf633f866ea1feec716e9d073c6c898e4fa6364a7ac9141b0ca2c55"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/native.txt",
+      "size": 6272,
+      "sha256": "34b4b55fff7be5b9260c58648c152da7635060b62392e2ea5d3a726d58bf7adc"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/pre.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/request.txt",
+      "size": 39,
+      "sha256": "71cc7e68021ae9c6423447873f2faaf75cf66956452ced4b112dc7765aa49631"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/verdict.json",
+      "size": 1906,
+      "sha256": "774fde1c9c1d07bdaa558f8c9a8c345a24b13fc59dbab2165e665b3042b67f6d"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/watch.csv",
+      "size": 3992908,
+      "sha256": "da8946376fd39cda456793c961dd21de4004602ddcf66b5e691dcc7ba95dfd5b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095235-27dba43bc1-S5-032/watch_batches.csv",
+      "size": 284,
+      "sha256": "edbe82c5e4ef205caee3a2197bcd10997daab56f77411be68311e4b34ab4c999"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/binding.json",
+      "size": 554,
+      "sha256": "6943d9a50e88fced98067258ec9a086b5507c9fac9d0ba1f9458e70280107df4"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/guard.csv",
+      "size": 40327,
+      "sha256": "4fdb4dfe4de4fddd568c8f362857a307cc95ca16049e4e3c6e3edb700ba65f0c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/native.txt",
+      "size": 6272,
+      "sha256": "7eb85b4ea272ecad3cd840b62831a19853441b1f5375e077b26462e3b8be89f1"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/post.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/request.txt",
+      "size": 39,
+      "sha256": "b7554cbf473dcf3cdc78964abf3b5202c5fcf7e18db99159a379b43ad3d2b25c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/verdict.json",
+      "size": 1852,
+      "sha256": "f125da56ae0a74765a386821db091cd230355808001612a64073c85d12a2a278"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/watch.csv",
+      "size": 4063810,
+      "sha256": "9b41748f9ed76e66fd17654871a2b5cc63a9e7148789d1a4712a79f97d2d6d2d"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095246-4fb27029a7-S5-033/watch_batches.csv",
+      "size": 284,
+      "sha256": "80feaf6a5ac2da1c9e72ccbc13aef5c6287e4c7538959679c11d71cfab32afc9"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/binding.json",
+      "size": 554,
+      "sha256": "f75c70007ba5bf32cf65ab55294bd895c2df507d214266b418c03b9710c8a771"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/guard.csv",
+      "size": 27551,
+      "sha256": "a914bbd44c1dbe04baa487af6972d0f7ff03edb730958a2af5f3d28b4af1f9a5"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/native.txt",
+      "size": 6272,
+      "sha256": "2a8ecd4a11ce99d06e180fad97d03763bcd9eda68b71a4f4063b1b330d46ca05"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/pre.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/request.txt",
+      "size": 39,
+      "sha256": "731f19b67096a371729d96eecd72d1b788c97a4321061362c14df50c266a75ee"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/verdict.json",
+      "size": 1906,
+      "sha256": "dbae27d8782399a1288a6b6f36817030e5f1202a1778db16087b187477309dd8"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/watch.csv",
+      "size": 3997163,
+      "sha256": "a3c55f4fe11b9a401e71ca994c807cfb506ad8d5940b15f3b1362ae65851a9cb"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095258-8ee9619a62-S5-034/watch_batches.csv",
+      "size": 284,
+      "sha256": "5d560138f017a5b930d33b3f5f33119ccbb96e3d831882f74b4d5d56aa856458"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/binding.json",
+      "size": 554,
+      "sha256": "9ea6cdb8f2a748af45316a10ad214bf9edc983ad8dcee9a753328149a2e25914"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/guard.csv",
+      "size": 22649,
+      "sha256": "31ffd443e02f86c9acd873ce0b9add7eb4fb37d6b8b2476de5f79dd970ee40c6"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/native.txt",
+      "size": 6272,
+      "sha256": "eefaf8d9347313d9a291ce71181bc6d20573b57e324924d33f8f10ca18a3f152"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/post.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/request.txt",
+      "size": 39,
+      "sha256": "70cb1df2dc0696f19ef79ccc1f6db2a5c76765fd35339dce66dbbf2c701c8a6b"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/verdict.json",
+      "size": 1852,
+      "sha256": "a651ac348ff56e49d044b771bdbb0cf93a72b54d8265ce18551826b966a7a00f"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/watch.csv",
+      "size": 3977629,
+      "sha256": "06027fc2fd647d26d3b1072b7efa7b2b4157d93f324ee3750bea4ef726608708"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095309-6bdd4f1eef-S5-035/watch_batches.csv",
+      "size": 284,
+      "sha256": "0b452a6c58a9858a8dfe40e175e29e7ec55058ea3e33d8c5dc015e4f1428cea9"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/binding.json",
+      "size": 553,
+      "sha256": "8d3d7be473abac2d8f0c78dae8ef2eeebe333a0d6869c7b66416ae37af64bedf"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/guard.csv",
+      "size": 44826,
+      "sha256": "4cfa9b03075945a235e41b94b5259967c079d3fbf40f7359e796200b9c6ee34c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/native.txt",
+      "size": 6270,
+      "sha256": "74a7c4bf624c4bf12b586df40791d826febc19005f4a891d8874e12656b76efb"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/post.txt",
+      "size": 401,
+      "sha256": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/pre.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/request.txt",
+      "size": 38,
+      "sha256": "62377dcf0ebb96269d57eedf3505448147888f76185633ef2f79f65004e3c21a"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/verdict.json",
+      "size": 1899,
+      "sha256": "dbf760feb7b236c6a2f17dd9b5aff94570edb8eca0d23f77e6873ecbb7f36fdb"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/watch.csv",
+      "size": 4083013,
+      "sha256": "727a7bed9c19aaec31f6d49fbe21f1da691febbcec1c9738bead934027f2bdec"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095318-e5b7db32f4-S5-036/watch_batches.csv",
+      "size": 284,
+      "sha256": "b08ee8f42607b83d59a813491f20789f8c8223f77a5f2c9b326ec07e8a821ab5"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/binding.json",
+      "size": 1130,
+      "sha256": "dfce284bd2c9fbfe0becf55a8886af1bfca8acc29dca992cf93ce31bf9ef379f"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/guard.csv",
+      "size": 32749,
+      "sha256": "d62fd3cbbb4f0b40150d8010d08d1c19b6d7009ee65b4bac95a0ee59101b4b11"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/native.txt",
+      "size": 7163,
+      "sha256": "40262db09007cb1a7cea4985aacb42806b911e48c449699ab316479b3f423b31"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/post.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/pre.txt",
+      "size": 401,
+      "sha256": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/request.txt",
+      "size": 183,
+      "sha256": "89eb6e6e5600eb155b30f3ac88465d7be6283777cc7cb65c9b03850a4fb7e4ed"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/verdict.json",
+      "size": 1900,
+      "sha256": "19f27dbe76d0b4ef96e9fa159c1912b0e464d7d2665f99beb749e127a224e356"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/watch.csv",
+      "size": 5175400,
+      "sha256": "e90b37489e4f13817bdfad689757af66ac266da7c9e61a9389d43f95796e7657"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095332-46870cb25d-S5-037/watch_batches.csv",
+      "size": 284,
+      "sha256": "15a96a3f423ba06f6ea0ced7bbc07d2399e427aa6cfdb9b34304c4d1542c0a72"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/binding.json",
+      "size": 554,
+      "sha256": "d5d957502349755f1f68b63feebc05c494da560ce78d78e6c85ef3715b9821cc"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/guard.csv",
+      "size": 27787,
+      "sha256": "adcd6a6270238ee74fa9fa2cc68f06015e0b723fc7e649cfea6141f296fa08cd"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/native.txt",
+      "size": 6271,
+      "sha256": "31ad8083946eb65cac2e5814c0161800c0f9886c570d2b5d8dfd6c94a3b16358"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/post.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/pre.txt",
+      "size": 401,
+      "sha256": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/request.txt",
+      "size": 39,
+      "sha256": "d9900112b0a9a3cc72c6e4090a9b6186c1b7d29c43b85f51d66fb7e6e957b033"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/verdict.json",
+      "size": 1904,
+      "sha256": "32b25aec0244466dcbdb7e2c5bd763714a088fc827071c96522d1fc5ef659bc1"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/watch.csv",
+      "size": 4001128,
+      "sha256": "1000a1dcb917e6f2ab84a2c6de91dd441721d44d7fbc74e1940215f5e3ed26c4"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095344-aecea7e342-S5-038/watch_batches.csv",
+      "size": 284,
+      "sha256": "c0a60c521f65c619c8d68873ed77ac19102f2725076999a7a1f186c3cce9f96d"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/binding.json",
+      "size": 554,
+      "sha256": "e227966c38fec8c9d2816408800b55dc3313303d93317351d845e0714093e43a"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/guard.csv",
+      "size": 33471,
+      "sha256": "a4f1b9e4a05a9e88809504ce371a2664ee1da5813130fcad7e4526430d5bd2bc"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/native.txt",
+      "size": 6271,
+      "sha256": "4cecf2fca2a39e9b6913e920c7a15b195d3f1cc40e29b103623fda2cc616ff60"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/post.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/pre.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/request.txt",
+      "size": 39,
+      "sha256": "be944e9552447c9e431e2fc528bdd56e4cfce4647fbca67d26992141d166e631"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/verdict.json",
+      "size": 1904,
+      "sha256": "f0019a3f46ca447712af633ab00c5cd587b7ecd9e09dc646112afe8cc1677a25"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/watch.csv",
+      "size": 3983072,
+      "sha256": "5b5446ddd208d46445a40f27cac22fbc967aa98dc708714b8b0988cad6f029d5"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095354-430ec403bf-S5-039/watch_batches.csv",
+      "size": 284,
+      "sha256": "1add067c6137289fb09bf066fd7667d0b44996d23b9e654b08e77c845bc9f9ca"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/binding.json",
+      "size": 575,
+      "sha256": "d6124232e9368a4247a0a3a7e5f0e2c0c6d8f06a1890e796b21869038b87e3ab"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/console.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/console.txt",
+      "size": 38,
+      "sha256": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/exit.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/exit.json",
+      "size": 25,
+      "sha256": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/guard.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/guard.csv",
+      "size": 41749,
+      "sha256": "48e357ef27c20c3f391a21211c5b513a5cac1d25d40ba38c55efeffd351f8482"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/native.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/native.txt",
+      "size": 6271,
+      "sha256": "31506c76576e9775c7d82b6453938f36fba38f790b67214f34914e7d92433744"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/post.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/post.txt",
+      "size": 401,
+      "sha256": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/pre.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/pre.txt",
+      "size": 401,
+      "sha256": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/request.txt",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/request.txt",
+      "size": 38,
+      "sha256": "8195105c97f588dc57be4b3018b9fbc65e5ae751c5132d01d739fc5d7daac6db"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/verdict.json",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/verdict.json",
+      "size": 1901,
+      "sha256": "87e737a1f4133aacd218c20987296e00900e76edfd8ec1f1fe420c6718bbc1ac"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/watch.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/watch.csv",
+      "size": 4484786,
+      "sha256": "575e27398efe8dcf5fb4dfa5a46b1dd2246a4d305c069bd6eb3555815d33dc78"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/watch_batches.csv",
+      "source": "manifest/Z-V2-DEV-01/S5/attempts/20261203T095406-a6655d4138-S5-040/watch_batches.csv",
+      "size": 284,
+      "sha256": "720c1f7c3be0e1ad6b61691371333a111fe64ef520d0955c48dbf787f6b2bb99"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/block2_rest.json",
+      "source": "manifest/Z-V2-DEV-01/S5/block2_rest.json",
+      "size": 185,
+      "sha256": "36c543014e25e00f917b7519c76c501ddb920a232ae7ae2d649d1a8c07a7582c"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/launches/8784a6bc43eb473b9d09d195209cb351.json",
+      "source": "manifest/Z-V2-DEV-01/S5/launches/8784a6bc43eb473b9d09d195209cb351.json",
+      "size": 321,
+      "sha256": "cb76fe5fa1c1df3dfb101b609bbbe138547d317128106fbc7e186780386bb060"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/launches/b1e873c82cb74b8abf6659db48833cb1.json",
+      "source": "manifest/Z-V2-DEV-01/S5/launches/b1e873c82cb74b8abf6659db48833cb1.json",
+      "size": 322,
+      "sha256": "58db2f830d7b9271d78c47570da07c3758e957a382c5e891c266e554e9f94c4d"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/launches/b55b866ed8a445b8b4f988aba68a1849.json",
+      "source": "manifest/Z-V2-DEV-01/S5/launches/b55b866ed8a445b8b4f988aba68a1849.json",
+      "size": 321,
+      "sha256": "1654d61f59c1242e786205d4f29f2a2883f0bf1e783ac0fd8f677145eb797c67"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/launches/e6124ffe5c3e4aa6b70b0c9af467222e.json",
+      "source": "manifest/Z-V2-DEV-01/S5/launches/e6124ffe5c3e4aa6b70b0c9af467222e.json",
+      "size": 322,
+      "sha256": "0c1c8644828c97cead2b5ba9e5a3d2148f59f08854b0e94b45969621204a074d"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/S5/session_binding.json",
+      "source": "manifest/Z-V2-DEV-01/S5/session_binding.json",
+      "size": 231,
+      "sha256": "2eee48395e8e7f6bd3292dbbb87d9d368d1ab388559f7479a241d5fc58c0bb59"
+    },
+    {
+      "path": "manifest/Z-V2-DEV-01/protocol.json",
+      "source": "manifest/Z-V2-DEV-01/protocol.json",
+      "size": 145507,
+      "sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1"
+    },
+    {
+      "path": "program/development_point_table.csv",
+      "source": "development_point_table.csv",
+      "size": 17127,
+      "sha256": "5dc878a5c818b5506d3db914b342f1a5c4e90941782a955a45993af94e673c59"
+    }
+  ],
+  "bytes": 181393821
+}

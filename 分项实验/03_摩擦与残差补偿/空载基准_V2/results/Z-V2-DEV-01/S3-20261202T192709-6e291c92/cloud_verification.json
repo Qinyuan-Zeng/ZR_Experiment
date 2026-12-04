@@ -1,0 +1,47 @@
+{
+  "session": "S3-20261202T192709-6e291c92",
+  "path": "H:/我的云端硬盘/ZR_实验工作区/01_实验结果备份/03_摩擦与残差补偿/Z-V2-DEV-01/S3-20261202T192709-6e291c92/Z-V2-DEV-01_S3-20261202T192709-6e291c92",
+  "verified_files": 650,
+  "trials": 57,
+  "pilot_path": "H:/我的云端硬盘/ZR_实验工作区/03_内部分析与决策/03_摩擦与残差补偿/空载基准_V2/试训_S1_S2",
+  "pilot_files": [
+    {
+      "path": "试训报告.md",
+      "sha256": "39B09677E84AEFDA0A572183B78F2A9C8A8F626D6E0D66636F486FADAE18FEBB"
+    },
+    {
+      "path": "run_pilot.py",
+      "sha256": "A707708D7B6F0A7146B71926EC6502F46465D5B1B1AB5E3B7B25D62194AF2033"
+    },
+    {
+      "path": "results\\config.json",
+      "sha256": "110FC1755F9C3DD559DF84A2629FF6014CC534DC272A320DF89B6426B95EEE13"
+    },
+    {
+      "path": "results\\R1_coefficients.csv",
+      "sha256": "F1E38C5B2375D6ACE5B042B9B5BF8241944645E4A46EE7441EC33708E71BE628"
+    },
+    {
+      "path": "results\\S1_in_sample.csv",
+      "sha256": "DB6A7A19C986647ABB7103E6736108DCA24C2E0BF4148A1AAFBDF9DFBF6A2B22"
+    },
+    {
+      "path": "results\\S2_by_group.csv",
+      "sha256": "F707F980959FABD4C4521191A45BC161B1C23E736AC2FD84E5CBE2F8477AF8C2"
+    },
+    {
+      "path": "results\\S2_by_trial.csv",
+      "sha256": "54D859686D892BFC5B2B4CE3172554E05C4B7549F1FA1965BBBBF4CB4B95F7BA"
+    },
+    {
+      "path": "results\\S2_predictions_5ms.csv.gz",
+      "sha256": "1800C896122E590D7052E751EA1447753BCEBB83153DA765AB61CD50AADF8FC4"
+    },
+    {
+      "path": "results\\S2_summary.csv",
+      "sha256": "F3574ACA5486D2B0D034AE30F49B3BC9B95B76FC20717AF6B46855EA38C54023"
+    }
+  ],
+  "checked_at": "2026-12-02T19:52:41.5360143+08:00",
+  "status": "H_drive_verified_remote_pending"
+}
