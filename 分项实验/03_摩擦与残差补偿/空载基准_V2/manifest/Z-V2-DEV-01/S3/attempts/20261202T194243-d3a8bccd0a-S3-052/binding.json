@@ -1,0 +1,57 @@
+{
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "trial": {
+    "group": "C1",
+    "backend": "PVT",
+    "start": 12000,
+    "target": 18500,
+    "speed": 18,
+    "acc": 400,
+    "hold_ms": 4000,
+    "shape": "dual_speed",
+    "knots": [
+      [
+        0,
+        12000,
+        0
+      ],
+      [
+        45.0,
+        12405.0,
+        18
+      ],
+      [
+        228.05555555555554,
+        15700.0,
+        18
+      ],
+      [
+        268.05555555555554,
+        16100,
+        2
+      ],
+      [
+        1465.5555555555557,
+        18495.0,
+        2
+      ],
+      [
+        1470.5555555555557,
+        18500,
+        0
+      ]
+    ],
+    "low_speed": 2,
+    "soft_distance_pulse": 2400,
+    "ramp_start_pulse": 15700.0,
+    "switch_pulse": 16100,
+    "id": "S3-052",
+    "session": "S3",
+    "block": 2,
+    "order": 52,
+    "role": "fit"
+  },
+  "launch_id": "fe01187ece844048a06141d6cd6d2bdf",
+  "actual_session_id": "S3-20261202T192709-6e291c92",
+  "at": "2026-12-02T19:42:43.693572+08:00"
+}
