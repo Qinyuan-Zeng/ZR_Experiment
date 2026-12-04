@@ -1,0 +1,21 @@
+{
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "trial": {
+    "group": "B",
+    "backend": "TRAP",
+    "start": 11000,
+    "target": 15000,
+    "speed": 5,
+    "acc": 600,
+    "hold_ms": 4000,
+    "knots": [],
+    "id": "S3-046",
+    "session": "S3",
+    "block": 2,
+    "order": 46,
+    "role": "fit"
+  },
+  "launch_id": "fe01187ece844048a06141d6cd6d2bdf",
+  "actual_session_id": "S3-20261202T192709-6e291c92",
+  "at": "2026-12-02T19:41:21.097719+08:00"
+}
