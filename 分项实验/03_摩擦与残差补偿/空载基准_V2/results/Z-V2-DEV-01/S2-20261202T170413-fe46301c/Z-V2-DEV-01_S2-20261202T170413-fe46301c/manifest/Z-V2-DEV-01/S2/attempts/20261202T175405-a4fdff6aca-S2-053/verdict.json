@@ -1,0 +1,54 @@
+{
+  "trial_id": "S2-053",
+  "group": "C2",
+  "role": "fit",
+  "session": "S2",
+  "attempt": "20261202T175405-a4fdff6aca-S2-053",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "accepted": true,
+  "actual_session_id": "S2-20261202T170413-fe46301c",
+  "launch_id": "ca00eec586dd42f0adf8428c468fff3b",
+  "problem": null,
+  "metrics": {
+    "frames": 58580,
+    "event_frames": {
+      "setup_hold_begin": 286,
+      "setup_hold_end": 20439,
+      "approach_before": 20448,
+      "approach_after": 20455,
+      "approach_settled": 38304,
+      "hold_begin": 38306,
+      "hold_end": 58572
+    },
+    "measured_peak_mm_s": 20.4,
+    "hold_span_pulse": 10.0,
+    "pre_hold_span_pulse": 1.0,
+    "arrival_pulse": 21991.0,
+    "flags": [
+      "has_samples_outside_position_domain",
+      "has_samples_above_nominal_speed_domain"
+    ],
+    "preceding_transfer_direction": -1
+  },
+  "history": {
+    "direction": -1,
+    "static_age_s": 1.178945,
+    "source": "this_transfer"
+  },
+  "files": {
+    "binding.json": "4533eea5bab022560a71ce59ba1cdbbdab4340e4aebd6059fee4975a3c507f6e",
+    "console.txt": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae",
+    "exit.json": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae",
+    "guard.csv": "9dbbc500fd33bef86d5690c5f67edb1a30c0f7ccc0b58dedc3f4828c9b32a64f",
+    "native.txt": "24859c6dd91cc210a4fe3d73c5b70f2a971c5ae7965ca486a66b1107b73ee905",
+    "post-read-retry-1.txt": "25f4dd5c062247c12b32e41945c5fb81d171221c8ffdeacc79bcd52b5ef367e7",
+    "post-read-retry-2.txt": "9b5fb3107ce1e579d1423c8c37e1379ee65697486f12542c85c21fbf2f259aa6",
+    "post.txt": "efd31244df1bbd4d1cda3daad0b1e0b5aa77108a2500743fa889676b27a281be",
+    "pre-read-retry-1.txt": "65b9a42a6dd570948887c47040a2bec8488de4bb8d576793fd365f27128ef40e",
+    "pre-read-retry-2.txt": "25f4dd5c062247c12b32e41945c5fb81d171221c8ffdeacc79bcd52b5ef367e7",
+    "pre.txt": "efd31244df1bbd4d1cda3daad0b1e0b5aa77108a2500743fa889676b27a281be",
+    "request.txt": "4e3884a007023f443bc418d8ef3f2b81601334d332d52f3c8ea13e660f162840",
+    "watch.csv": "e57d866548013b81e5f0ff254a4dbddcb27a5d0ad2749b6ee8857ebb081e3c47",
+    "watch_batches.csv": "ba8ebf745b416ad5f41d34084443509c32493f913527ff18c1b4cbb67960aaed"
+  }
+}

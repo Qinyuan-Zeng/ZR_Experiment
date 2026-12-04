@@ -1,0 +1,51 @@
+{
+  "trial_id": "S2-052",
+  "group": "A",
+  "role": "fit",
+  "session": "S2",
+  "attempt": "20261202T175354-20054776c3-S2-052",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "accepted": true,
+  "actual_session_id": "S2-20261202T170413-fe46301c",
+  "launch_id": "ca00eec586dd42f0adf8428c468fff3b",
+  "problem": null,
+  "metrics": {
+    "frames": 60395,
+    "event_frames": {
+      "setup_hold_begin": 280,
+      "setup_hold_end": 20497,
+      "approach_before": 20508,
+      "approach_after": 20515,
+      "approach_settled": 40149,
+      "hold_begin": 40151,
+      "hold_end": 60390
+    },
+    "measured_peak_mm_s": 15.6,
+    "hold_span_pulse": 9.0,
+    "pre_hold_span_pulse": 1.0,
+    "arrival_pulse": 21991.0,
+    "flags": [
+      "has_samples_outside_position_domain"
+    ],
+    "preceding_transfer_direction": -1
+  },
+  "history": {
+    "direction": -1,
+    "static_age_s": 1.184105,
+    "source": "this_transfer"
+  },
+  "files": {
+    "binding.json": "f7709ac76ca0489c965173580b71c8665d656cafef90fc4f9991331dd50b1464",
+    "console.txt": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae",
+    "exit.json": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae",
+    "guard.csv": "3731a038a727a3f04f1c40a2d6b17bd607d64ba76a4b3420f9910bf7adcd3bee",
+    "native.txt": "883600ba754c979fedfbc940979a4eaaca0b430aa62f6df7482293a8f0436a59",
+    "post-read-retry-1.txt": "65b9a42a6dd570948887c47040a2bec8488de4bb8d576793fd365f27128ef40e",
+    "post-read-retry-2.txt": "9b5fb3107ce1e579d1423c8c37e1379ee65697486f12542c85c21fbf2f259aa6",
+    "post.txt": "efd31244df1bbd4d1cda3daad0b1e0b5aa77108a2500743fa889676b27a281be",
+    "pre.txt": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103",
+    "request.txt": "011e85149fd49f0b363528940009243341196b35a43136468a47acee5159dc17",
+    "watch.csv": "06012f50d546d873ea22fe4810703f579718077b4dc41100d18e765f49d2788b",
+    "watch_batches.csv": "da17af587761e462f3dabe03f49de614f085a10c2a6f3926f1017351ba59e9c7"
+  }
+}
