@@ -1,0 +1,58 @@
+{
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "trial": {
+    "group": "D1",
+    "backend": "PVT",
+    "start": 22000,
+    "target": 18500,
+    "speed": 18,
+    "acc": 400,
+    "hold_ms": 4000,
+    "shape": "dual_speed",
+    "knots": [
+      [
+        0,
+        22000,
+        0
+      ],
+      [
+        45.0,
+        21595.0,
+        -18
+      ],
+      [
+        62.22222222222222,
+        21285.0,
+        -18
+      ],
+      [
+        97.22222222222223,
+        20900,
+        -4
+      ],
+      [
+        692.2222222222222,
+        18520.0,
+        -4
+      ],
+      [
+        702.2222222222222,
+        18500,
+        0
+      ]
+    ],
+    "low_speed": 4,
+    "soft_distance_pulse": 2400,
+    "ramp_start_pulse": 21285.0,
+    "switch_pulse": 20900,
+    "condition": "D1-08",
+    "id": "S5-037",
+    "session": "S5",
+    "block": 2,
+    "order": 37,
+    "role": "tune"
+  },
+  "launch_id": "b1e873c82cb74b8abf6659db48833cb1",
+  "actual_session_id": "S5-20261203T093604-e815b6e1",
+  "at": "2026-12-03T09:53:32.405496+08:00"
+}

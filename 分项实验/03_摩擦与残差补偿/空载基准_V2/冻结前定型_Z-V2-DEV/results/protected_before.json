@@ -1,0 +1,98 @@
+[
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\dev_capture.py",
+    "sha256": "6BB6D1F23A304D184AF545651C4ED40E664A5D735C5A2F3516B39AA2D5D91187"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\dev_plan.py",
+    "sha256": "C188D8230322FE35E08842A6F4F019051241C837F3AE2F211E78FE7631BB0EEF"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\a0.py",
+    "sha256": "63F106B7909FDA4844EBDCB54EE04A46193D86CF93F7022AB28C68D62E1BB3FD"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\a0_menu.py",
+    "sha256": "A89E6F1DEA52CCCCFFD711B86E783444C1976A908A9EDDD56C07FEA516C09D60"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\v2_inference.py",
+    "sha256": "FC3E91931035983E72EDDF9AE264D679F8A4B2E5EC6C5828F48173DC25EA19E7"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\试训_S1_S2\\run_pilot.py",
+    "sha256": "A707708D7B6F0A7146B71926EC6502F46465D5B1B1AB5E3B7B25D62194AF2033"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\改进对照_S1_S3\\run_ablation.py",
+    "sha256": "352B99852F5C097971DCC3980ECB06D7717ED9BAD3CB5763CE62A006B319EBC7"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\开发集建模_S1_S4\\build_development.py",
+    "sha256": "188800A1D6E5748A60F97F9DE039604E88679166620BD67D00FE18BF652C48F0"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\开发集建模_S1_S4\\results\\development_config.json",
+    "sha256": "9CB624842B9ED9C1773A5C55C5D9700EF73255D4C30FA50FE0615883DD3EB145"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\S5_D1评价\\evaluate_s5.py",
+    "sha256": "15894C883510C9033A68922C9191069BFD3078B8168A333B448FC885649F5DF6"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\ZRFrictionCurrent.vcxproj",
+    "sha256": "1A4A9B3E1DB40622CEBFC81F1ABC9927862D7F2F94DCB28385C07D08C16A7286"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\src\\e_scan.cpp",
+    "sha256": "9E3E73EF62329A6283F6B673BAECACDB692A8A9C26F6F50486B8AA82B4E58CBC"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\src\\v2_blind_menu.cpp",
+    "sha256": "CDC3692507C3F52E8D3F80F0111B5DCD815F135F87F5B31F086720EB1DA0A8D0"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\manifest\\Z-V2-DEV-01\\protocol.json",
+    "sha256": "33ECE214F4B1F4684FCCE9A8A64387C9B3D7D0129079A70697B1F6CF72C456C1"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\manifest\\Z-V2-DEV-02\\protocol.json",
+    "sha256": "E8F3772CEED32EBE61C7AC315BF081CA7C4A46BF15A02AE16621CB56903E73B1"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\src\\v2_dev_capture.cpp",
+    "sha256": "F15D809800FB3EAA93A2520D12E73AED3AD12B5A6E6D105443416472433ECBDC"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\src\\v2_dev_menu.cpp",
+    "sha256": "B4B6C3089928DDCDBA85726558E30414BA30209B8868BF6B79A97A61D166D452"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\src\\v2_dev_repeat.cpp",
+    "sha256": "84468E7FDA6E6444098C91D567E072D30376453A26D057F6E31DBE12F064E50D"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\v2_a0\\ZRFrictionCurrent.exe",
+    "sha256": "88129192238E9B2FF2B5CCA44B36639BD1C8611C27CAF021A300A13AED88F0C6"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\v2_a0_menu\\ZRFrictionCurrent.exe",
+    "sha256": "F4895E956F67F8F15D6740A3882EB63F0CB0DDFEE3367FB84F565DBC0A883536"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\v2_blind_menu\\ZRFrictionCurrent.exe",
+    "sha256": "C9800BE58B0E830D2367D3BE471EEFFDB92889F9479BF32AA0D10D687D124A8C"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\v2_dev_capture\\ZRFrictionCurrent.exe",
+    "sha256": "73A4BF888AB82605F7D06BB3DBE6139FAB2C4706D027A8117AFC5FAC3CCA8903"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\v2_dev_menu\\ZRFrictionCurrent.exe",
+    "sha256": "4CAF7B1A8F966ACA0DD48156FDB2209CAABB1D9DFFC81A8C2D5806F104F4A5F7"
+  },
+  {
+    "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\bin\\x64\\Release\\v2_dev_repeat\\ZRFrictionCurrent.exe",
+    "sha256": "69ACC2DC67ABCB45406B39F0DADEAB7650E0BFCD1264BAE7FE917C33F1BF0DDE"
+  }
+]

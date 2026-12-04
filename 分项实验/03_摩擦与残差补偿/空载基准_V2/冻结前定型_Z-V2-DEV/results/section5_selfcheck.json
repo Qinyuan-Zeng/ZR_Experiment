@@ -1,0 +1,40 @@
+{
+  "task_0": "90 native --plan, Python preview and original menu preview exit 0",
+  "task_1": "57 and 58 accepted, F drive per-file readback",
+  "training": "DEV-01 S1–S4 only, S5 and DEV-02/S1 validation and tuning",
+  "task_3": "four draft payloads, replay helper; formal seal not created",
+  "section_5": {
+    "1": "PASS: 90 rows, 24 PVT, joint balance, both previews",
+    "2": "PASS: check_dev_capture, DEV-01/02 definitions, protected hashes",
+    "3": "PASS: actual S5 all-frame equivalence, causal mutations, S5-only dry run and exclusive output",
+    "4": "PASS: F drive SHA-256 readback, remote pending",
+    "5": "PASS: no real seal, no protected file modification, tracked git status clean for protected files"
+  },
+  "artefacts": {
+    "model": {
+      "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\冻结前定型_Z-V2-DEV\\release\\Z-V2-MODEL-01_frozen_model.json",
+      "sha256": "38724712ab5fbf289bf3082c33d92ba7436bbfeaa2deacc9e829fe4c7af8c954"
+    },
+    "inference": {
+      "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\冻结前定型_Z-V2-DEV\\release\\v2_frozen_inference.py",
+      "sha256": "7ad64dbda0f6e8af10f648da98fa28d854f3c238f2ae9071249a24a9dd5d5f70"
+    },
+    "evaluation": {
+      "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\冻结前定型_Z-V2-DEV\\release\\evaluate_blind_once.py",
+      "sha256": "803323c96ae00db5af83991c24565581329efc19885292c9d9a4ab68213761f6"
+    },
+    "criteria": {
+      "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\冻结前定型_Z-V2-DEV\\release\\Z-V2-BLIND-01_冻结评分标准_20261203.json",
+      "sha256": "e6a8f294e49b4aafbb94928d9e95c7a899b02d94ecebfab07241c0415568cf7a"
+    },
+    "extra": {
+      "path": "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\冻结前定型_Z-V2-DEV\\prefreeze_replay.py",
+      "sha256": "7f77dbe38e54a3a03c66450e4fa651f1f682e7cc66504857dffa53ba84d8531f"
+    }
+  },
+  "source_protocols": {
+    "Z-V2-DEV-01": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+    "Z-V2-DEV-02": "e8f3772ceed32ebe61c7ac315bf081ca7c4a46bf15a02ae16621cb56903e73b1"
+  },
+  "model_freeze_status": "blocked_by_predeclared_gates"
+}

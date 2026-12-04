@@ -1,0 +1,12 @@
+{
+  "row_order": "S1,S2,S3,S4; actual attempt chronology; frame ascending",
+  "raw_tick_column": "card_tick_raw wraps 32 bits at 50 us",
+  "feature_matrix_join": "row_id",
+  "label": "residual_raw = current_raw - R0_fused",
+  "fit_mask": "fit_valid",
+  "outputs": "development only; not D1, blind or release",
+  "trials": 230,
+  "sample_rows": 181491,
+  "fit_rows": 168019,
+  "total_raw_frames": 23136938
+}

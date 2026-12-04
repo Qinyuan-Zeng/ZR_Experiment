@@ -1,0 +1,109 @@
+{
+  "id": "Z-V2-BLIND-01",
+  "issued": "2026-12-03",
+  "status": "approved_for_seal_by_user",
+  "eligible_for_seal_review": true,
+  "user_approval": {
+    "approved_at": "2026-12-03T14:31:50+08:00",
+    "choice": "Plan A (C0_base_clamped)",
+    "note": "用户确认按方案 A 冻结 C0_base_clamped（口径 A 为主口径、口径 B 为敏感性对照；全项满足极值门槛，S5 Hold 8.0366 raw 距目标 8.0 差 0.0366 raw，按工程放行封存）"
+  },
+  "selected_candidate": "C0_base_clamped",
+  "primary_mode": "A",
+  "decision_basis": {
+    "data": "DEV-01/S5 and DEV-02/S1 only",
+    "primary_reason": "A measures full 5 ms output, B only sensitivity to strict mask",
+    "blockers": [
+      "D1 A core HOLD RMSE 8.0366 > 8.0 raw",
+      "C0 anchor does not improve mean Loading/Hold on DEV-02/S1",
+      "no alternative clears all predeclared replacement guards"
+    ],
+    "grid_sha256": "ba292c216774011d8ca359291b8b072a94f5dc068bfad79f71c42c38e45c969f",
+    "validation_ledger_sha256": {
+      "S5": "93002d81e9b17ada5e99a3bf24f27865262cb199b2d06cbed14763afffb0e4c1",
+      "DEV02_S1": "363aafc119fc1fe1892702bd3eafbdaf877e688bbba3d89e7ded1a5b02c0f851"
+    }
+  },
+  "units": {
+    "position_pulse_per_mm": 1000,
+    "velocity": "pulse/s",
+    "current": "raw",
+    "raw_mA": 1.2,
+    "native_tick_us": 50,
+    "grid_ms": 5
+  },
+  "windows": {
+    "Loading": "from approach_after tick to but excluding approach_settled",
+    "Arrival": "from approach_settled inclusive to age < 0.2 s",
+    "Hold": "0.2 <= age < 2 s, target 12000..20000 pulse, nominal hold >=4 s",
+    "Hold_0_4": "0 <= age < 4 s, target 12000..20000 pulse, nominal hold >=4 s",
+    "Startup": "Loading and time since approach_after < 0.05 s"
+  },
+  "scoring": {
+    "error": "I_fb - I0_hat",
+    "weight": "1/n_i for a point in trial i in that window; normalize over trials",
+    "rmse": "sqrt(sum(w*error^2)/sum(w))",
+    "mae": "sum(w*abs(error))/sum(w)",
+    "p95": "smallest absolute error whose normalized cumulative weight reaches 0.95",
+    "bias": "sum(w*error)/sum(w)",
+    "coverage": "scored points / all window grid points",
+    "A": "Score all finite 5 ms grid points in each requested window. Validate 100% finite output. Clamp x to 10000..22000 pulse and v to +/-20000 pulse/s in the predictor; report strict flags and preserve quality labels.",
+    "B": "Preserve original common_valid; require x in [10000,22000], |v_enc25| and |v_fused_lag0| <= 20000 and known prior/current direction. If holding_position_quality is set, exclude Arrival and Hold. Report coverage."
+  },
+  "targets": {
+    "Loading": {
+      "rmse": 12,
+      "p95": 22,
+      "abs_bias": 5
+    },
+    "Arrival": {
+      "rmse": 10,
+      "p95": 20
+    },
+    "Hold": {
+      "rmse": 8,
+      "p95": 20
+    }
+  },
+  "extreme": {
+    "Loading": {
+      "rmse": 15,
+      "p95": 22,
+      "abs_bias": 5
+    },
+    "Arrival": {
+      "rmse": 13,
+      "p95": 20
+    },
+    "Hold": {
+      "rmse": 12,
+      "p95": 25
+    }
+  },
+  "qualitative": {
+    "output": "0 ms blind gap, all expected 5 ms window points",
+    "arrival": "no model splice steps",
+    "hold": "compare anchor enabled/disabled and report systematically",
+    "no_automatic_rule_for_startup_and_full_hold": "Report these windows with all metrics"
+  },
+  "verdict": {
+    "D2": "Score/decide 40 trials separately with own A/B results",
+    "E": "Score/decide 50 trials separately; report 36 single-speed and 14 dual-speed also",
+    "anchors": "Report same frozen weights with anchor disabled as necessary ablation",
+    "thresholds": "For primary mode report target and extreme pass separately; coverage check on all-point output is mandatory. B cannot cure A threshold failure."
+  },
+  "independent_device_start": {
+    "default": "not_verified",
+    "separate_sessions": "B1 and B2 must have distinct timestamped device boot evidence; planned session, reconnect, operator declaration and cooling time are insufficient",
+    "verification_file": "independent_device_start.json in each blind session folder before formal unsealing",
+    "fields": [
+      "status=verified",
+      "actual_session_id",
+      "device_boot_record_id",
+      "device_timestamp (ISO with timezone)",
+      "device_evidence (relative file -> sha256)"
+    ],
+    "note": "Evidence must contain the actual device record and be reviewed before marking verified. Capture-time launch records remain original."
+  },
+  "integrity": "Sealed model/inference/evaluation/scoring and replay helper hashes, protocol definition, B1/B2 accepted ledgers and file hashes, one-shot exclusive output."
+}

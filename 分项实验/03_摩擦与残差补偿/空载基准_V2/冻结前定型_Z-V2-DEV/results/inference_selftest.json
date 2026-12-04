@@ -1,0 +1,8 @@
+{
+  "native_session": "DEV-01/S5",
+  "max_abs_batch_step_raw": 1.1368683772161603e-13,
+  "frames": 36379,
+  "changed_future_prefix_exact": true,
+  "same_frame_current_causal": true,
+  "boundary_clamping_finite": true
+}

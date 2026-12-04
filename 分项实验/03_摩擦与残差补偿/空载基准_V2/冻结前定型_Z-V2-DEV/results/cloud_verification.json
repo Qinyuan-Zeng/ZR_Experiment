@@ -1,0 +1,20 @@
+[
+  {
+    "protocol": "Z-V2-DEV-01",
+    "session": "S4-20261202T202426-f0a86db8",
+    "files": 691,
+    "trials": 57,
+    "target": "F:\\GoogleDrive\\ZR_实验工作区\\01_实验结果备份\\03_摩擦与残差补偿\\Z-V2-DEV-01\\S4-20261202T202426-f0a86db8",
+    "checked_at": "2026-12-03T11:43:21.0809055+08:00",
+    "status": "F_drive_hash_verified_remote_pending"
+  },
+  {
+    "protocol": "Z-V2-DEV-02",
+    "session": "S1-20261203T101258-f1328749",
+    "files": 664,
+    "trials": 58,
+    "target": "F:\\GoogleDrive\\ZR_实验工作区\\01_实验结果备份\\03_摩擦与残差补偿\\Z-V2-DEV-02\\S1-20261203T101258-f1328749",
+    "checked_at": "2026-12-03T11:43:27.1526025+08:00",
+    "status": "F_drive_hash_verified_remote_pending"
+  }
+]

@@ -1,0 +1,104 @@
+{
+  "status": "development_only",
+  "source_protocol": "Z-V2-DEV-01",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "source_rule_no_S5_D2_E": true,
+  "predeclared_candidates": [
+    {
+      "name": "R1_original_025",
+      "estimator": "original",
+      "history": "original",
+      "tau": 0.25,
+      "pooled": false,
+      "intercept": false
+    },
+    {
+      "name": "R1_fused_025",
+      "estimator": "fused",
+      "history": "original",
+      "tau": 0.25,
+      "pooled": false,
+      "intercept": false
+    },
+    {
+      "name": "R1_fused_decay_off",
+      "estimator": "fused",
+      "history": "peak_decay",
+      "tau": 0,
+      "pooled": false,
+      "intercept": false
+    },
+    {
+      "name": "R1_fused_decay_025",
+      "estimator": "fused",
+      "history": "peak_decay",
+      "tau": 0.25,
+      "pooled": false,
+      "intercept": false
+    },
+    {
+      "name": "R1_fused_decay_mixed_025",
+      "estimator": "fused",
+      "history": "peak_decay",
+      "tau": 0.25,
+      "pooled": false,
+      "intercept": true
+    }
+  ],
+  "s3_previous_selection_sha256": "271b9eb8cbc357a1dc852832f6bb6427995be2b7e97cdf462ca3e0e48bc5278d",
+  "script_sha256": "188800a1d6e5748a60f97f9de039604e88679166620bd67d00fe18bf652c48f0",
+  "code_inputs": {
+    "改进对照_S1_S3\\run_ablation.py": "352b99852f5c097971dcc3980ecb06d7717ed9bad3cb5763ce62a006b319ebc7",
+    "试训_S1_S2\\run_pilot.py": "a707708d7b6f0a7146b71926ec6502f46465d5b1b1ab5e3b7b25d62194af2033",
+    "v2_inference.py": "fc3e91931035983e72eddf9ae264d679f8a4b2e5ec6c5828f48173dc25ea19e7"
+  },
+  "mechanism_sha256": {
+    "position_B_primary_v1.json": "e854bcf3816a68e2b3a3952936c7fb1ef970fb2979cdd947c788e3a75e49e195",
+    "Z-DP_20261126-095126_343_29884_summary.json": "ec6ed3bc189df8a7c5493ad750d876ed2e3a58389615b6fbab840c495e3e1907",
+    "models_frozen.json": "e13fab8c4f2cb1ff8d46a2fee3e731042138344fe1f1a81beeb645bdc7912030"
+  },
+  "training_trial_counts": {
+    "S1": 58,
+    "S2": 58,
+    "S3": 57,
+    "S4": 57
+  },
+  "fit_phase_weight": {
+    "Loading": 0.5,
+    "Arrival": 0.2,
+    "Hold": 0.3
+  },
+  "spatial_nodes_pulse": [
+    10000,
+    11000,
+    12000,
+    13000,
+    14000,
+    15000,
+    16000,
+    17000,
+    18000,
+    19000,
+    20000,
+    21000,
+    22000
+  ],
+  "state_tau_s": {
+    "arr_move": 0.03,
+    "arr_stop": 0.25,
+    "slow_move": 0.05,
+    "slow_stop": 3.0,
+    "peak_stop": 2.0,
+    "anchor": 0.25
+  },
+  "ridge": 0.002,
+  "spatial_curvature": 0.01,
+  "estimator": {
+    "kind": "planner_plus_encoder_innovation",
+    "gain": 0.5,
+    "velocity_window_ms": 25,
+    "accel_window_ms": 30,
+    "planning_velocity_delta_ms": 5
+  },
+  "common_mask": "original valid and finite fused mechanism; original quality/domain applied to every candidate"
+}

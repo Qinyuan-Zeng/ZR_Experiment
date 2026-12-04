@@ -1,0 +1,103 @@
+{
+  "status": "predeclared_before_fit",
+  "fit": {
+    "protocol": "Z-V2-DEV-01",
+    "sessions": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "trials": 230,
+    "mask": "B and age less than nominal HOLD end; repeat original development fit weighting"
+  },
+  "tuning": [
+    {
+      "protocol": "Z-V2-DEV-01",
+      "session": "S5",
+      "trials": 40
+    },
+    {
+      "protocol": "Z-V2-DEV-02",
+      "session": "S1",
+      "trials": 58,
+      "fit": false
+    }
+  ],
+  "base": {
+    "lag_ms": 0,
+    "structure": "original_57",
+    "ridge": 0.002,
+    "curvature": 0.01,
+    "tau_anchor": 0.25
+  },
+  "lag_ms": [
+    0,
+    2,
+    3
+  ],
+  "structures": [
+    "original_57",
+    "decoupled_dir_60"
+  ],
+  "refine": {
+    "ridge": [
+      0.002,
+      0.005
+    ],
+    "curvature": [
+      0.01,
+      0.05
+    ],
+    "tau_anchor": [
+      0.25,
+      0.5
+    ],
+    "pairs": "C0 and best eligible lag/structure pair; if none eligible, C0 and exploratory best ranked pair"
+  },
+  "anchor_control": 0,
+  "rank": "eligible first, then mean of Loading and core HOLD RMSE averaged over the two tuning sets; deterministic ID tie-break",
+  "replacement": {
+    "each_set_mean_gain": 0.3,
+    "each_set_startup_gain": 3,
+    "any_window_max_rmse_regression": 0.3,
+    "any_window_max_p95_regression": 1
+  },
+  "primary": "A for selection; B sensitivity only; if A fails hard gates retain C0 as draft and do not recommend sealing",
+  "stability": "Against C0 with anchor disabled, each tuning set improves mean Loading and core HOLD RMSE; use strict positive improvement; report same-structure anchor-off separately",
+  "d1_target": {
+    "Loading": {
+      "rmse": 12,
+      "p95": 22,
+      "abs_bias": 5
+    },
+    "Arrival": {
+      "rmse": 10,
+      "p95": 20
+    },
+    "Hold": {
+      "rmse": 8,
+      "p95": 20
+    }
+  },
+  "extreme": {
+    "Loading": {
+      "rmse": 15,
+      "p95": 22,
+      "abs_bias": 5
+    },
+    "Arrival": {
+      "rmse": 13,
+      "p95": 20
+    },
+    "Hold": {
+      "rmse": 12,
+      "p95": 25
+    }
+  },
+  "fallback": "Check S5 commanded 15–20 mm/s and dual-speed subgroups against the operative target gates and report extreme exceptions separately",
+  "cold": {
+    "first": 6,
+    "scope": "actual first six accepted trials of each logged session, later trials as comparator; preserve condition-mix caveat; use leave-session-out on fitting cohorts"
+  }
+}
