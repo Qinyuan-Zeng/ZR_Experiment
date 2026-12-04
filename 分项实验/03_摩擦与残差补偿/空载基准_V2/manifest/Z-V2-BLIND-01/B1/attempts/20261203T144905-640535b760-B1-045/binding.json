@@ -1,0 +1,23 @@
+{
+  "protocol_sha256": "2190291e92b2d5563caf6f45b51f9c812b26ec97ebd3db8fc420f0ce8023622d",
+  "trial": {
+    "group": "D2",
+    "backend": "TRAP",
+    "start": 18000,
+    "target": 14000,
+    "speed": 15,
+    "acc": 600,
+    "hold_ms": 4000,
+    "knots": [],
+    "condition": "D2-02",
+    "anchor": "end",
+    "id": "B1-045",
+    "session": "B1",
+    "block": 2,
+    "order": 45,
+    "role": "blind"
+  },
+  "launch_id": "95bc71be7faf48f4a010789ca9b2694b",
+  "actual_session_id": "B1-20261203T143731-c588dc93",
+  "at": "2026-12-03T14:49:05.713456+08:00"
+}
