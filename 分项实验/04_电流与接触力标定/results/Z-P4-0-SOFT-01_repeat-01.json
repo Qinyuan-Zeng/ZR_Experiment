@@ -1,0 +1,107 @@
+{
+  "protocol": "Z-P4-0-SOFT-01",
+  "watch_period_us": 50,
+  "plateau_statistic_window_ms": 500,
+  "attempts": [
+    {
+      "session": "Z-P4-0-SOFT_20261201-171721_061_51296",
+      "watch_frames": 119506,
+      "phases": {
+        "unloaded": {
+          "duration_ms": 1009.25,
+          "tail_position_pulse": [
+            15579.0,
+            15580.0
+          ],
+          "tail_ai_median": -4.0,
+          "tail_ai_sd": 2.483228664956219,
+          "tail_current_median_raw": 432.0
+        },
+        "loaded": {
+          "duration_ms": 2009.35,
+          "tail_position_pulse": [
+            15970.0,
+            15971.0
+          ],
+          "tail_ai_median": 241.0,
+          "tail_ai_sd": 3.1310664313776178,
+          "tail_current_median_raw": 521.0
+        },
+        "returned": {
+          "duration_ms": 1001.2,
+          "tail_position_pulse": [
+            15579.0,
+            15579.0
+          ],
+          "tail_ai_median": 27.0,
+          "tail_ai_sd": 11.092552975449399,
+          "tail_current_median_raw": 445.0
+        }
+      },
+      "display_loaded_g": null,
+      "display_returned_g": null,
+      "watch_loaded_minus_unloaded": 245.0,
+      "watch_returned_minus_unloaded": 31.0,
+      "maximum_following_error_pulse": 17.029922485351562,
+      "half_response_from_position_crossing_ms": 263.65000000000003,
+      "timing_basis": "relative to encoder threshold; includes force ramp and threshold persistence",
+      "input_sha256": {
+        "Z-P4-0-SOFT_20261201-171721_061_51296.watch.csv": "11baae2fc6c608ba65d8446542ccfe5f705ebac2b637b412637fd74f3091ccf0",
+        "Z-P4-0-SOFT_20261201-171721_061_51296.phases.csv": "5fd97992f8830b0446f7c15fde652e0333b3d5152c984116872e89f50dfe8f5c",
+        "Z-P4-0-SOFT_20261201-171721_061_51296.monitor.csv": "f3bdcb6283b463a56e835ed7937d25fd6cf6add92e066881734c4ce4392aab9e",
+        "Z-P4-0-SOFT_20261201-171721_061_51296.batches.csv": "283ed344b65031793a3f911d2deb7e533be497b1155728e7268e38dd51f41d2d",
+        "Z-P4-0-SOFT_20261201-171721_061_51296.txt": "876f4a5cc05a243b70d6ef6ce98961dda77a108b3d8f24c312b132a8173ec0ab"
+      }
+    },
+    {
+      "session": "Z-P4-0-SOFT_20261201-172043_177_38916",
+      "watch_frames": 114312,
+      "phases": {
+        "unloaded": {
+          "duration_ms": 1003.6,
+          "tail_position_pulse": [
+            15580.0,
+            15580.0
+          ],
+          "tail_ai_median": 0.0,
+          "tail_ai_sd": 3.4865247145916727,
+          "tail_current_median_raw": 462.0
+        },
+        "loaded": {
+          "duration_ms": 2006.95,
+          "tail_position_pulse": [
+            15970.0,
+            15971.0
+          ],
+          "tail_ai_median": 262.0,
+          "tail_ai_sd": 3.391127535878953,
+          "tail_current_median_raw": 523.0
+        },
+        "returned": {
+          "duration_ms": 1005.2,
+          "tail_position_pulse": [
+            15579.0,
+            15579.0
+          ],
+          "tail_ai_median": -2.0,
+          "tail_ai_sd": 3.633133231207957,
+          "tail_current_median_raw": 446.0
+        }
+      },
+      "display_loaded_g": 7.8,
+      "display_returned_g": null,
+      "watch_loaded_minus_unloaded": 262.0,
+      "watch_returned_minus_unloaded": -2.0,
+      "maximum_following_error_pulse": 14.555038452148438,
+      "half_response_from_position_crossing_ms": 255.15,
+      "timing_basis": "relative to encoder threshold; includes force ramp and threshold persistence",
+      "input_sha256": {
+        "Z-P4-0-SOFT_20261201-172043_177_38916.watch.csv": "3e92589b7e8a6b558574accbb76b69f4ca967478948b06ff297e7a58a1808d2d",
+        "Z-P4-0-SOFT_20261201-172043_177_38916.phases.csv": "19b83e912b493d1dc72b32d1f9d8aba569fb52aab87427e16183ede40e43dbf4",
+        "Z-P4-0-SOFT_20261201-172043_177_38916.monitor.csv": "89bfda60fba2ec513c23d3180f9b36522463fa0eeaa5dd561aec3cf21c5d9d1d",
+        "Z-P4-0-SOFT_20261201-172043_177_38916.batches.csv": "d07578582e4e41abd4bcec354dfeb5ac9c6b727769a78d22a0c9f2a813d7ba69",
+        "Z-P4-0-SOFT_20261201-172043_177_38916.txt": "d791b2a30f0a88f3f4c4aec5e4bdb4e563d9d53202073a726b923fb7dd4d6171"
+      }
+    }
+  ]
+}

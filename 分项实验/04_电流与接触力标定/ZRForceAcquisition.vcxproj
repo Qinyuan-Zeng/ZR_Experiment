@@ -41,6 +41,8 @@
     <TargetName Condition="'$(EntryPoint)'=='a0_open_loop_observer'">ZRForceOpenLoopObserver</TargetName>
     <OutDir Condition="'$(EntryPoint)'=='a0_open_loop_handover'">$(OutDir)$(EntryPoint)\</OutDir>
     <TargetName Condition="'$(EntryPoint)'=='a0_open_loop_handover'">ZRForceOpenLoopHandover</TargetName>
+    <OutDir Condition="'$(EntryPoint)'=='p4_0_soft_contact'">$(OutDir)$(EntryPoint)\</OutDir>
+    <TargetName Condition="'$(EntryPoint)'=='p4_0_soft_contact'">ZRP4SoftContact</TargetName>
     <LocalDebuggerWorkingDirectory>$(OutDir)</LocalDebuggerWorkingDirectory>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
   </PropertyGroup>
@@ -70,6 +72,9 @@
     <ClCompile Include="src\a0_open_loop_observer.cpp">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='a0_open_loop_observer'">true</ExcludedFromBuild>
     </ClCompile>
+    <ClCompile Include="src\p4_0_soft_contact.cpp">
+      <ExcludedFromBuild Condition="'$(EntryPoint)'!='p4_0_soft_contact'">true</ExcludedFromBuild>
+    </ClCompile>
     <ClCompile Include="src\a0_force_capture.cpp">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='a0_force_capture'">true</ExcludedFromBuild>
     </ClCompile>
@@ -81,7 +86,7 @@
     <None Include="README.md" />
   </ItemGroup>
   <Target Name="ValidateEntryPoint" BeforeTargets="PrepareForBuild"
-          Condition="'$(EntryPoint)'!='a0_force_capture' And '$(EntryPoint)'!='a0_force_guard' And '$(EntryPoint)'!='a0_open_loop_observer' And '$(EntryPoint)'!='a0_open_loop_handover'">
+          Condition="'$(EntryPoint)'!='a0_force_capture' And '$(EntryPoint)'!='a0_force_guard' And '$(EntryPoint)'!='a0_open_loop_observer' And '$(EntryPoint)'!='a0_open_loop_handover' And '$(EntryPoint)'!='p4_0_soft_contact'">
     <Error Text="Unknown EntryPoint: $(EntryPoint)" />
   </Target>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

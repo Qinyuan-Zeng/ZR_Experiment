@@ -1,0 +1,16 @@
+protocol=Z-P4-0-SOFT-01
+contact_pulse=15670
+positive_position_limit_pulse=25000
+speed_mm_s=0.5
+trap_acceleration_mm_s2=20
+following_error_limit_pulse=500
+unloaded=15580 pulse, 1 s
+press=15580 -> 15970 pulse
+loaded=15970 pulse, 2 s
+return=15970 -> 15580 pulse
+returned=15580 pulse, 1 s
+核对现场、保护和执行范围后输入协议 ID 开始。Q 退出 > 会话 Z-P4-0-SOFT_20261201-172043_177_38916
+unloaded 15580 pulse, 1 s
+loaded 15970 pulse, 2 s
+returned 15580 pulse, 1 s
+captured_pending_independent_review

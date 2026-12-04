@@ -1,0 +1,18 @@
+{
+  "session": "Z-P4-0_20261201-164838_466_13248",
+  "kind": "noise",
+  "watch_frames": 200534,
+  "span_us": 10026650,
+  "watch_ai_median_sdk": -2.0,
+  "watch_ai_sd_sdk": 3.40797156218404,
+  "adc_median_count": -2,
+  "adc_median_v": -0.0006103515625,
+  "current_sd_raw": 0.0,
+  "position_span_pulse": 0.0,
+  "input_sha256": {
+    "Z-P4-0_20261201-164838_466_13248.txt": "e34da5d6849761ceea3d34dc223818b89e44b4b8b8cb299acdfeeb90e148c02a",
+    "Z-P4-0_20261201-164838_466_13248.adc.csv": "538914d9a866bbd516d7bbb9258e71f3c4f1f20c8b8b4956c441529626e9fd5c",
+    "Z-P4-0_20261201-164838_466_13248.watch.csv": "a3fafa0bfbf1e557f460e1c4510e47a9c08e732dc791b5842a8530849a723239"
+  },
+  "current_residual_status": "outside_P1_position_domain"
+}

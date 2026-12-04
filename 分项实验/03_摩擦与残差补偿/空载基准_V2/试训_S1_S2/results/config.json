@@ -1,0 +1,52 @@
+{
+  "status": "development_pilot",
+  "train": "S1",
+  "test": "S2",
+  "fit_rows": 43370,
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "sources": {
+    "position_B_primary_v1.json": "e854bcf3816a68e2b3a3952936c7fb1ef970fb2979cdd947c788e3a75e49e195",
+    "Z-DP_20261126-095126_343_29884_summary.json": "ec6ed3bc189df8a7c5493ad750d876ed2e3a58389615b6fbab840c495e3e1907",
+    "models_frozen.json": "e13fab8c4f2cb1ff8d46a2fee3e731042138344fe1f1a81beeb645bdc7912030"
+  },
+  "accepted_ledgers": {
+    "S1": "bb212a323cef15ff35716e0544a2dc6715581a0cf32f6bb1ddb597412b21f038",
+    "S2": "98eec91053b982650a31914ef4861f29249fc7ea90552ffaa4b7ca7594141773"
+  },
+  "tau_s": {
+    "arr_move": 0.03,
+    "arr_stop": 0.25,
+    "slow_move": 0.05,
+    "slow_stop": 3.0,
+    "peak_stop": 2.0,
+    "anchor": 0.25
+  },
+  "phase_weights": {
+    "Loading": 0.5,
+    "Arrival": 0.2,
+    "Hold": 0.3
+  },
+  "ridge": 0.002,
+  "curvature": 0.01,
+  "nodes_pulse": [
+    10000,
+    11000,
+    12000,
+    13000,
+    14000,
+    15000,
+    16000,
+    17000,
+    18000,
+    19000,
+    20000,
+    21000,
+    22000
+  ],
+  "fit_trials": 58,
+  "test_trials": 58,
+  "anchors_per_launch": {
+    "c3ce4218fc7d451b9bd8dc0d34a99599": 39,
+    "ca00eec586dd42f0adf8428c468fff3b": 15
+  }
+}

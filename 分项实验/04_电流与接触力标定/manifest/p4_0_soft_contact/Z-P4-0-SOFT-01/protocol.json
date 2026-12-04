@@ -1,0 +1,20 @@
+{
+  "protocol": "Z-P4-0-SOFT-01",
+  "confirmation": "确认执行该协议",
+  "operator_site_conditions": "现场确认当前接触位置 15670 pulse，安全设置可用",
+  "following_error_pulse": 500,
+  "limit_positive_pulse": 25000,
+  "speed_mm_s": 0.5,
+  "acceleration_mm_s2": 20.0,
+  "hold_s": 2,
+  "one_sequence_pulse": [
+    15670,
+    15580,
+    15970,
+    15580
+  ],
+  "executable_sha256": "AD8B5FF9AA1EBE242C9AE6050714631D6E1EFC007BFEA22852D5520F7D8D1DCB",
+  "dll_sha256": "E06871528FBCB9C94495745ADCE75CC28E1A200CD2C20DEE36F38F04CEB144ED",
+  "source_sha256": "2172D247D937FD813BE4A858A2BE5A018D9B11EA8FEBDEB9ABCA965BEA654D79",
+  "frozen_local": "2026-12-01T17:17:21.034+08:00"
+}

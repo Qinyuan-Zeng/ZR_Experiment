@@ -125,15 +125,67 @@ void saveWatch(std::ostream& raw, const Columns& columns) {
     raw.flush();
 }
 
-int collect(bool useWatch, int seconds) {
+
+struct CalibrationCapture {
+    std::string kind;
+    std::string direction;
+    int repeat = 0;
+    double nominalN = 0;
+    double referenceN = 0;
+};
+
+constexpr std::array<double, 7> calibrationPoints{{0.0, 0.2, 0.5, 1.0, 1.5, 2.0, 3.0}};
+
+bool readInput(const char* prompt, std::string& input) {
+    std::cout << prompt << std::flush;
+    return std::getline(std::cin, input) && input != "Q" && input != "q";
+}
+
+bool readCalibrationCapture(CalibrationCapture& capture, int& seconds) {
+    std::string input;
+    if (!readInput("P4-0：1 静态砝码，2 无接触本底，3 外部参考事件旁录，Q 退出 > ", input)) {
+        return false;
+    }
+    if (input == "1") {
+        capture.kind = "static";
+        seconds = 2;
+        if (!readInput("重复组 1～3 > ", input)) return false;
+        require(input == "1" || input == "2" || input == "3", "Invalid repeat");
+        capture.repeat = input[0] - '0';
+        if (!readInput("方向：1 递增，2 递减 > ", input)) return false;
+        require(input == "1" || input == "2", "Invalid load direction");
+        capture.direction = input == "1" ? "ascending" : "descending";
+        if (!readInput("标称载荷编号：1=0，2=0.2，3=0.5，4=1.0，5=1.5，6=2.0，7=3.0 N > ", input)) return false;
+        require(input.size() == 1 && input[0] >= '1' && input[0] <= '7', "Invalid load point");
+        capture.nominalN = calibrationPoints[input[0] - '1'];
+        if (capture.nominalN > 0) {
+            if (!readInput("输入标准载荷实际值，单位 N > ", input)) return false;
+            capture.referenceN = parseNumber(input);
+            require(capture.referenceN > 0, "Reference force must be positive");
+        }
+        std::cout << "请在参考载荷稳定后开始，采集期间保持载荷不变。\n";
+    } else if (input == "2") {
+        capture.kind = "noise";
+        seconds = 10;
+        std::cout << "请确认 Z 静止保持且力传感器处于无接触状态。\n";
+    } else {
+        require(input == "3", "Invalid P4-0 capture mode");
+        capture.kind = "timing";
+        seconds = 5;
+        std::cout << "请准备独立、可追溯的物理参考事件及共同时基。此入口只采集。\n";
+    }
+    return true;
+}
+
+int collect(bool useWatch, int seconds, const CalibrationCapture* p4) {
     const auto root = projectRoot(L"ZRForceAcquisition.vcxproj");
-    const auto id = sessionId("Z-FA0_");
+    const auto id = sessionId(p4 ? "Z-P4-0_" : "Z-FA0_");
     const auto data = root / L"data/raw";
     auto log = createFile(root / L"manifest" / (id + ".txt"));
     auto adc = createFile(data / (id + ".adc.csv"));
     adc << "sample,host_voltage_begin_us,host_voltage_end_us,host_raw_begin_us,host_raw_end_us,"
            "voltage_v,adc_raw,force_legacy_n,voltage_clock_raw,adc_clock_raw,voltage_rc,adc_rc\n";
-    log << "session=" << id << "\nprotocol=stage4_A0\nbuild=" << __DATE__ << ' ' << __TIME__
+    log << "session=" << id << "\nprotocol=" << (p4 ? "stage4_P4_0" : "stage4_A0") << "\nbuild=" << __DATE__ << ' ' << __TIME__
         << "\nmode=" << (useWatch ? "watch_ai_candidate_with_adc_poll" : "adc_poll")
         << "\nconnection=PCIe_5\ncore=" << core << "\naxis=" << axis
         << "\nadc_api=GTN_GetAdc/GTN_GetAdcValue\nadc_channel=" << adcChannel
@@ -141,6 +193,16 @@ int collect(bool useWatch, int seconds) {
         << "\nhistorical_zero_v=" << historicalZeroV << "\nhistorical_n_per_v=" << historicalNPerV
         << "\nforce_column_status=historical_conversion_pending_hardware_check"
         << "\noperator_confirmation=START\n" << std::flush;
+    if (p4) {
+        log << "p4_capture_kind=" << p4->kind << '\n';
+        if (p4->kind == "static") {
+            log << "p4_repeat=" << p4->repeat << '\n'
+                << "p4_direction=" << p4->direction << '\n'
+                << "p4_nominal_n=" << p4->nominalN << '\n'
+                << "p4_reference_n=" << std::setprecision(17) << p4->referenceN << '\n';
+        }
+        log << std::flush;
+    }
     std::cout << "会话 " << id << '\n';
     const std::array<TWatchVar, channelCount> watchChannels{{
         {WATCH_VAR_PRF_LOOP, 1, 1}, {WATCH_VAR_ENC_POS, axis, 1},
@@ -241,6 +303,14 @@ int collect(bool useWatch, int seconds) {
     std::cout << outcome << '\n';
     return recorder.cleanupOk && !cancelled.load() ? exitCode : 1;
 }
+int watchState() {
+    Recorder recorder(std::cout);
+    recorder.connect();
+    recorder.info("timer");
+    recorder.info("background", WATCH_GROUP_BACKGROUND);
+    recorder.cleanup();
+    return recorder.cleanupOk ? 0 : 1;
+}
 }  // namespace
 
 int main(int argc, char** argv) {
@@ -249,30 +319,38 @@ int main(int argc, char** argv) {
             selfTest();
             return 0;
         }
+        if (argc == 2 && std::string(argv[1]) == "--watch-state") return watchState();
         if (argc != 1) {
-            std::cerr << "Usage: ZRForceAcquisition.exe [--self-test]\n";
+            std::cerr << "Usage: ZRForceAcquisition.exe [--self-test | --watch-state]\n";
             return 2;
         }
 
-        std::cout << "第四阶段 A0，核 2 / ADC AI1 / Z 轴 a33。\n"
-                     "1 普通 ADC，2 同组 Watch 候选 + 普通 ADC，回车选 1，Q 退出 > ";
+        std::cout << "第四阶段，核 2 / ADC AI1 / Z 轴 a33。\n"
+                     "1 普通 ADC，2 同组 Watch + 普通 ADC，3 P4-0 标定，回车选 1，Q 退出 > ";
         std::string input;
         if (!std::getline(std::cin, input) || input == "Q" || input == "q") return 0;
-        require(input.empty() || input == "1" || input == "2", "Invalid capture mode");
-        const bool useWatch = input == "2";
-        const int defaultSeconds = useWatch ? 5 : 15;
-        std::cout << "时长，整数 1～" << (useWatch ? 10 : 60) << " 秒，回车采用 "
-                  << defaultSeconds << " 秒 > ";
-        if (!std::getline(std::cin, input) || input == "Q" || input == "q") return 0;
-        const double seconds = input.empty() ? defaultSeconds : parseNumber(input);
-        require(seconds == std::trunc(seconds) && seconds >= 1 && seconds <= (useWatch ? 10 : 60),
-                "Invalid duration");
+        require(input.empty() || input == "1" || input == "2" || input == "3", "Invalid capture mode");
+        const bool useP4 = input == "3";
+        const bool useWatch = input == "2" || useP4;
+        CalibrationCapture p4;
+        int seconds = useWatch ? 5 : 15;
+        if (useP4) {
+            if (!readCalibrationCapture(p4, seconds)) return 0;
+        } else {
+            std::cout << "时长，整数 1～" << (useWatch ? 10 : 60) << " 秒，回车采用 "
+                      << seconds << " 秒 > ";
+            if (!std::getline(std::cin, input) || input == "Q" || input == "q") return 0;
+            const double requested = input.empty() ? seconds : parseNumber(input);
+            require(requested == std::trunc(requested) && requested >= 1 &&
+                    requested <= (useWatch ? 10 : 60), "Invalid duration");
+            seconds = static_cast<int>(requested);
+        }
         std::cout << "AI1，普通 ADC 请求间隔 10 ms，采集 " << seconds << " 秒。\n";
         if (useWatch) std::cout << "Watch 会清除并替换空闲 Timer 组的现有配置和数据，请先保存需保留的记录。\n";
         std::cout << "确认当前接线与会话条件后输入 START，其他输入退出 > ";
         if (!std::getline(std::cin, input) || input != "START") return 0;
         require(SetConsoleCtrlHandler(onCtrl, TRUE), "Cannot install console cancellation handler");
-        return collect(useWatch, static_cast<int>(seconds));
+        return collect(useWatch, seconds, useP4 ? &p4 : nullptr);
     } catch (const std::exception& error) {
         std::cerr << error.what() << '\n';
         return 1;
