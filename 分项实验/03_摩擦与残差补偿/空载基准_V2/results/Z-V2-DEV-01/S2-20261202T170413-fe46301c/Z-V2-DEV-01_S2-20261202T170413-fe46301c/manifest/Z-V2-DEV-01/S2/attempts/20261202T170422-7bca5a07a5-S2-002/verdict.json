@@ -1,0 +1,52 @@
+{
+  "trial_id": "S2-002",
+  "group": "A",
+  "role": "fit",
+  "session": "S2",
+  "attempt": "20261202T170422-7bca5a07a5-S2-002",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "accepted": true,
+  "actual_session_id": "S2-20261202T170413-fe46301c",
+  "launch_id": "c3ce4218fc7d451b9bd8dc0d34a99599",
+  "problem": null,
+  "metrics": {
+    "frames": 59956,
+    "event_frames": {
+      "setup_hold_begin": 264,
+      "setup_hold_end": 20302,
+      "approach_before": 20313,
+      "approach_after": 20320,
+      "approach_settled": 39912,
+      "hold_begin": 39914,
+      "hold_end": 59948
+    },
+    "measured_peak_mm_s": 15.6,
+    "hold_span_pulse": 10.0,
+    "pre_hold_span_pulse": 1.0,
+    "arrival_pulse": 21991.0,
+    "flags": [
+      "has_samples_outside_position_domain"
+    ],
+    "preceding_transfer_direction": -1
+  },
+  "history": {
+    "direction": -1,
+    "static_age_s": 1.167945,
+    "source": "this_transfer"
+  },
+  "files": {
+    "binding.json": "d19491dfaf2fdc0b5f2ecc260f443b04d5c9c4e1e8453443a4da38f471a6c146",
+    "console.txt": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae",
+    "exit.json": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae",
+    "guard.csv": "bedff1df1a7054efb11b37d3ed0039826399bf8c0a1ec8fc07094b03fbdc7197",
+    "native.txt": "8abdd0e966939c41e7ce5dadf730b0575f6e22080c22d9f890f7e74d3433b123",
+    "post-read-retry-1.txt": "65b9a42a6dd570948887c47040a2bec8488de4bb8d576793fd365f27128ef40e",
+    "post-read-retry-2.txt": "25f4dd5c062247c12b32e41945c5fb81d171221c8ffdeacc79bcd52b5ef367e7",
+    "post.txt": "efd31244df1bbd4d1cda3daad0b1e0b5aa77108a2500743fa889676b27a281be",
+    "pre-read-retry-1.txt": "25f4dd5c062247c12b32e41945c5fb81d171221c8ffdeacc79bcd52b5ef367e7",
+    "pre.txt": "efd31244df1bbd4d1cda3daad0b1e0b5aa77108a2500743fa889676b27a281be",
+    "request.txt": "243dbb0b46c79e7a04627718b19d0b58a24f28012ecca91307712a242c0c7252",
+    "watch.csv": "50006b3538ea2578605d3685ab75926f0709ea180fedbaa12d152f43e6683a1c",
+    "watch_batches.csv": "d21a84b3e2c8ee0694e9148cf70ed9126239f5515b145df9841cea49b9592f0c"
+  }
+}
