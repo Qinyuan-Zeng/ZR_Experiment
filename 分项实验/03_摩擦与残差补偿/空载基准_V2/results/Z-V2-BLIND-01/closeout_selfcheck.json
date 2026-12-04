@@ -1,0 +1,54 @@
+{
+  "seal_sha256": "0b222aabb847e384e6cb6eb0253cda73889dce1b1e12ec553c3185b6998c8587",
+  "verified_original_sha256_count": 1051,
+  "accepted": 90,
+  "prediction_5ms_points": 81784,
+  "core_windows_coverage_A": 1,
+  "repeat_guard": "rejected before reading/scoring; formal output hashes unchanged",
+  "formal_outputs_sha256": {
+    "metrics.csv": "56edc231e09b1d63b53718271ec52beadfbbc5637ba2efa491ad0bb94b77620f",
+    "subgroups.csv": "10034bab89f8cbf2e000fe361f7afac3df284153a2286b6589544400a6cfa62f",
+    "by_trial.csv": "cc3c33a904a8c9d4cb55ee2914d2532c552db0e5b575d2a2db5de186734bcc93",
+    "predictions_5ms.csv.gz": "0d520c5b380851084b87bb9373f0c7df9b14e481ff1fe3c20d37e6018b70a653",
+    "evaluation.json": "3ca764fe2e2c6f165b7260ac5dd0fa00644f0a56920db8df179c4ad88916dcd9"
+  },
+  "figures": {
+    "model-comparison": {
+      "width_px": 3078,
+      "height_px": 2195,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "svg_sha256": "84b9ccfe0ec3a149f5a6e7804cb146d889eec65d91889dca380a0f128a25be4e",
+      "png_sha256": "e6fbce2ea4bdce5941f7b1352ed02e262af43d93936bdb75c1e8067f5d14e438"
+    },
+    "condition-bias-rmse": {
+      "width_px": 3030,
+      "height_px": 2603,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "svg_sha256": "8c6359d8b8f052f4cee50b495651bd34ba71b21be9a5e27eb988173bce781dc5",
+      "png_sha256": "a99b6432cc822db86ce92d1b99e97065a3c68b10324538e7c81a00d3a045eed9"
+    },
+    "continuous-waveforms": {
+      "width_px": 3430,
+      "height_px": 2135,
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "svg_sha256": "94f92e5ac4a9880d3b5a92c1bf2a6841b7b3c343f40bed51ef2ec4d9c7b2f97f",
+      "png_sha256": "c2c8da93b1d6c4001960fac4b7608672cf47e69b182879bcfe01d9da6c8158b9"
+    }
+  },
+  "navigation": [
+    "E:\\A_ZQY\\ZR_Experiment\\README.md",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\README.md",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\README.md",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\README.md",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\方案\\README.md"
+  ]
+}

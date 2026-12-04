@@ -1,0 +1,6584 @@
+{
+  "id": "Z-V2-DEV-02",
+  "role": "development_only",
+  "protection": {
+    "lo": 0,
+    "hi": 37000,
+    "reserve": 4000,
+    "follow": 500,
+    "stop": 0.99,
+    "response": 50,
+    "transfer_guard": 5,
+    "measurement_guard": 25,
+    "pvt_table": 1
+  },
+  "sessions": {
+    "S1": [
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 10,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "start",
+        "id": "S1-001",
+        "session": "S1",
+        "block": 1,
+        "order": 1,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 11000,
+        "target": 15000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-002",
+        "session": "S1",
+        "block": 1,
+        "order": 2,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S1-003",
+        "session": "S1",
+        "block": 1,
+        "order": 3,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-004",
+        "session": "S1",
+        "block": 1,
+        "order": 4,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 16500,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            37.5,
+            21718.75,
+            -15
+          ],
+          [
+            292.0,
+            17901.25,
+            -15
+          ],
+          [
+            309.5,
+            17700,
+            -8
+          ],
+          [
+            449.5,
+            16580.0,
+            -8
+          ],
+          [
+            469.5,
+            16500,
+            0
+          ]
+        ],
+        "low_speed": 8,
+        "soft_distance_pulse": 1200,
+        "ramp_start_pulse": 17901.25,
+        "switch_pulse": 17700,
+        "id": "S1-005",
+        "session": "S1",
+        "block": 1,
+        "order": 5,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 2,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S1-006",
+        "session": "S1",
+        "block": 1,
+        "order": 6,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-007",
+        "session": "S1",
+        "block": 1,
+        "order": 7,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 13000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-008",
+        "session": "S1",
+        "block": 1,
+        "order": 8,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 4,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S1-009",
+        "session": "S1",
+        "block": 1,
+        "order": 9,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 4,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S1-010",
+        "session": "S1",
+        "block": 1,
+        "order": 10,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 14000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            37.5,
+            10281.25,
+            15
+          ],
+          [
+            148.0,
+            11938.75,
+            15
+          ],
+          [
+            175.5,
+            12200,
+            4
+          ],
+          [
+            620.5,
+            13980.0,
+            4
+          ],
+          [
+            630.5,
+            14000,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 11938.75,
+        "switch_pulse": 12200,
+        "id": "S1-011",
+        "session": "S1",
+        "block": 1,
+        "order": 11,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 11000,
+        "target": 15000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-012",
+        "session": "S1",
+        "block": 1,
+        "order": 12,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 12,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S1-013",
+        "session": "S1",
+        "block": 1,
+        "order": 13,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 13000,
+        "target": 17000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-014",
+        "session": "S1",
+        "block": 1,
+        "order": 14,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 16500,
+        "target": 20500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-015",
+        "session": "S1",
+        "block": 1,
+        "order": 15,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 10,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S1-016",
+        "session": "S1",
+        "block": 1,
+        "order": 16,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 15000,
+        "target": 11000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-017",
+        "session": "S1",
+        "block": 1,
+        "order": 17,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 18500,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-018",
+        "session": "S1",
+        "block": 1,
+        "order": 18,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 13000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-019",
+        "session": "S1",
+        "block": 1,
+        "order": 19,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 15,
+        "acc": 50,
+        "hold_ms": 1000,
+        "knots": [],
+        "shape": "long_ramp",
+        "id": "S1-020",
+        "session": "S1",
+        "block": 1,
+        "order": 20,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 13000,
+        "target": 17000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-021",
+        "session": "S1",
+        "block": 1,
+        "order": 21,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 18500,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-022",
+        "session": "S1",
+        "block": 1,
+        "order": 22,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 11000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-023",
+        "session": "S1",
+        "block": 1,
+        "order": 23,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "PVT",
+        "start": 21000,
+        "target": 19703,
+        "speed": 10,
+        "acc": 120,
+        "hold_ms": 1000,
+        "shape": "sine",
+        "knots": [
+          [
+            0,
+            21000,
+            0
+          ],
+          [
+            20.0,
+            20980.0,
+            -2.0
+          ],
+          [
+            26.546875,
+            20966.738305664338,
+            -2.0768588783870783
+          ],
+          [
+            33.09375,
+            20952.47669439643,
+            -2.304481869954853
+          ],
+          [
+            39.640625,
+            20936.25367551098,
+            -2.674121550789819
+          ],
+          [
+            46.1875,
+            20917.18313411746,
+            -3.1715728752538097
+          ],
+          [
+            52.734375,
+            20894.488384018412,
+            -3.777719067921591
+          ],
+          [
+            59.28125,
+            20867.532015324465,
+            -4.469266270539641
+          ],
+          [
+            65.828125,
+            20835.840389758898,
+            -5.219638711935486
+          ],
+          [
+            72.375,
+            20799.121842311008,
+            -6.0
+          ],
+          [
+            78.921875,
+            20757.277889758898,
+            -6.780361288064513
+          ],
+          [
+            85.46875,
+            20710.407015324465,
+            -7.5307337294603585
+          ],
+          [
+            92.015625,
+            20658.800884018412,
+            -8.222280932078409
+          ],
+          [
+            98.5625,
+            20602.93313411746,
+            -8.82842712474619
+          ],
+          [
+            105.109375,
+            20543.44117551098,
+            -9.325878449210181
+          ],
+          [
+            111.65625,
+            20481.10169439643,
+            -9.695518130045148
+          ],
+          [
+            118.203125,
+            20416.800805664338,
+            -9.923141121612922
+          ],
+          [
+            124.75,
+            20351.5,
+            -10.0
+          ],
+          [
+            131.296875,
+            20286.199194335662,
+            -9.923141121612922
+          ],
+          [
+            137.84375,
+            20221.89830560357,
+            -9.695518130045148
+          ],
+          [
+            144.390625,
+            20159.55882448902,
+            -9.325878449210181
+          ],
+          [
+            150.9375,
+            20100.06686588254,
+            -8.828427124746192
+          ],
+          [
+            157.484375,
+            20044.199115981588,
+            -8.222280932078409
+          ],
+          [
+            164.03125,
+            19992.592984675535,
+            -7.530733729460361
+          ],
+          [
+            170.578125,
+            19945.722110241102,
+            -6.7803612880645145
+          ],
+          [
+            177.125,
+            19903.878157688992,
+            -6.000000000000001
+          ],
+          [
+            183.671875,
+            19867.159610241102,
+            -5.219638711935486
+          ],
+          [
+            190.21875,
+            19835.467984675535,
+            -4.46926627053964
+          ],
+          [
+            196.765625,
+            19808.511615981588,
+            -3.7777190679215926
+          ],
+          [
+            203.3125,
+            19785.81686588254,
+            -3.1715728752538106
+          ],
+          [
+            209.859375,
+            19766.74632448902,
+            -2.674121550789819
+          ],
+          [
+            216.40625,
+            19750.52330560357,
+            -2.304481869954854
+          ],
+          [
+            222.953125,
+            19736.261694335662,
+            -2.0768588783870787
+          ],
+          [
+            229.5,
+            19723.0,
+            -2.0
+          ],
+          [
+            249.5,
+            19703,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "id": "S1-024",
+        "session": "S1",
+        "block": 1,
+        "order": 24,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 17000,
+        "target": 13000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-025",
+        "session": "S1",
+        "block": 1,
+        "order": 25,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 17000,
+        "target": 13000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-026",
+        "session": "S1",
+        "block": 1,
+        "order": 26,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20500,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-027",
+        "session": "S1",
+        "block": 1,
+        "order": 27,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 13000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-028",
+        "session": "S1",
+        "block": 1,
+        "order": 28,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 10,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "end",
+        "id": "S1-029",
+        "session": "S1",
+        "block": 1,
+        "order": 29,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 6,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "anchor": "start",
+        "id": "S1-030",
+        "session": "S1",
+        "block": 2,
+        "order": 30,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S1-031",
+        "session": "S1",
+        "block": 2,
+        "order": 31,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 11000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-032",
+        "session": "S1",
+        "block": 2,
+        "order": 32,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 2,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S1-033",
+        "session": "S1",
+        "block": 2,
+        "order": 33,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 20,
+        "acc": 50,
+        "hold_ms": 1000,
+        "knots": [],
+        "shape": "long_ramp",
+        "id": "S1-034",
+        "session": "S1",
+        "block": 2,
+        "order": 34,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 12,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S1-035",
+        "session": "S1",
+        "block": 2,
+        "order": 35,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 19000,
+        "target": 15000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-036",
+        "session": "S1",
+        "block": 2,
+        "order": 36,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S1-037",
+        "session": "S1",
+        "block": 2,
+        "order": 37,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 15000,
+        "target": 11000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-038",
+        "session": "S1",
+        "block": 2,
+        "order": 38,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 2,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S1-039",
+        "session": "S1",
+        "block": 2,
+        "order": 39,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 11000,
+        "target": 15000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-040",
+        "session": "S1",
+        "block": 2,
+        "order": 40,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-041",
+        "session": "S1",
+        "block": 2,
+        "order": 41,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 16500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            45.0,
+            10405.0,
+            18
+          ],
+          [
+            230.27777777777777,
+            13740.0,
+            18
+          ],
+          [
+            260.27777777777777,
+            14100,
+            6
+          ],
+          [
+            652.7777777777778,
+            16455.0,
+            6
+          ],
+          [
+            667.7777777777778,
+            16500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 13740.0,
+        "switch_pulse": 14100,
+        "id": "S1-042",
+        "session": "S1",
+        "block": 2,
+        "order": 42,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 16500,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            37.5,
+            10281.25,
+            15
+          ],
+          [
+            356.3333333333333,
+            15063.75,
+            15
+          ],
+          [
+            378.8333333333333,
+            15300,
+            6
+          ],
+          [
+            571.3333333333333,
+            16455.0,
+            6
+          ],
+          [
+            586.3333333333333,
+            16500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1200,
+        "ramp_start_pulse": 15063.75,
+        "switch_pulse": 15300,
+        "id": "S1-043",
+        "session": "S1",
+        "block": 2,
+        "order": 43,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 21000,
+        "target": 17000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-044",
+        "session": "S1",
+        "block": 2,
+        "order": 44,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 4,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S1-045",
+        "session": "S1",
+        "block": 2,
+        "order": 45,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 13000,
+        "target": 17000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-046",
+        "session": "S1",
+        "block": 2,
+        "order": 46,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 16500,
+        "target": 20500,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-047",
+        "session": "S1",
+        "block": 2,
+        "order": 47,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 16500,
+        "target": 20500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-048",
+        "session": "S1",
+        "block": 2,
+        "order": 48,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 13000,
+        "target": 17000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-049",
+        "session": "S1",
+        "block": 2,
+        "order": 49,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 14000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            50.0,
+            10500.0,
+            20
+          ],
+          [
+            81.0,
+            11120.0,
+            20
+          ],
+          [
+            121.0,
+            11600,
+            4
+          ],
+          [
+            716.0,
+            13980.0,
+            4
+          ],
+          [
+            726.0,
+            14000,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 11120.0,
+        "switch_pulse": 11600,
+        "id": "S1-050",
+        "session": "S1",
+        "block": 2,
+        "order": 50,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 16500,
+        "target": 20500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-051",
+        "session": "S1",
+        "block": 2,
+        "order": 51,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 13500,
+        "target": 20000,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            13500,
+            0
+          ],
+          [
+            45.0,
+            13905.0,
+            18
+          ],
+          [
+            296.94444444444446,
+            18440.0,
+            18
+          ],
+          [
+            326.94444444444446,
+            18800,
+            6
+          ],
+          [
+            519.4444444444445,
+            19955.0,
+            6
+          ],
+          [
+            534.4444444444445,
+            20000,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1200,
+        "ramp_start_pulse": 18440.0,
+        "switch_pulse": 18800,
+        "id": "S1-052",
+        "session": "S1",
+        "block": 2,
+        "order": 52,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 6,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S1-053",
+        "session": "S1",
+        "block": 2,
+        "order": 53,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 11000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-054",
+        "session": "S1",
+        "block": 2,
+        "order": 54,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S1-055",
+        "session": "S1",
+        "block": 2,
+        "order": 55,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 10,
+        "acc": 150,
+        "hold_ms": 1000,
+        "knots": [],
+        "shape": "long_ramp",
+        "id": "S1-056",
+        "session": "S1",
+        "block": 2,
+        "order": 56,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 4,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S1-057",
+        "session": "S1",
+        "block": 2,
+        "order": 57,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 6,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "end",
+        "id": "S1-058",
+        "session": "S1",
+        "block": 2,
+        "order": 58,
+        "role": "fit"
+      }
+    ],
+    "S2": [
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 10,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "start",
+        "id": "S2-001",
+        "session": "S2",
+        "block": 1,
+        "order": 1,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S2-002",
+        "session": "S2",
+        "block": 1,
+        "order": 2,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 15000,
+        "target": 11000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-003",
+        "session": "S2",
+        "block": 1,
+        "order": 3,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S2-004",
+        "session": "S2",
+        "block": 1,
+        "order": 4,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 16500,
+        "target": 20500,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-005",
+        "session": "S2",
+        "block": 1,
+        "order": 5,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 19000,
+        "target": 15000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-006",
+        "session": "S2",
+        "block": 1,
+        "order": 6,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 15000,
+        "target": 11000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-007",
+        "session": "S2",
+        "block": 1,
+        "order": 7,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 11000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-008",
+        "session": "S2",
+        "block": 1,
+        "order": 8,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 19000,
+        "target": 15000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-009",
+        "session": "S2",
+        "block": 1,
+        "order": 9,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 4,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S2-010",
+        "session": "S2",
+        "block": 1,
+        "order": 10,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 13000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-011",
+        "session": "S2",
+        "block": 1,
+        "order": 11,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 15000,
+        "target": 11000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-012",
+        "session": "S2",
+        "block": 1,
+        "order": 12,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 20500,
+        "target": 14000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            20500,
+            0
+          ],
+          [
+            37.5,
+            20218.75,
+            -15
+          ],
+          [
+            314.6666666666667,
+            16061.25,
+            -15
+          ],
+          [
+            342.1666666666667,
+            15800,
+            -4
+          ],
+          [
+            787.1666666666667,
+            14020.0,
+            -4
+          ],
+          [
+            797.1666666666667,
+            14000,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16061.25,
+        "switch_pulse": 15800,
+        "id": "S2-013",
+        "session": "S2",
+        "block": 1,
+        "order": 13,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "PVT",
+        "start": 21000,
+        "target": 15776,
+        "speed": 20,
+        "acc": 120,
+        "hold_ms": 1000,
+        "shape": "sine",
+        "knots": [
+          [
+            0,
+            21000,
+            0
+          ],
+          [
+            20.0,
+            20980.0,
+            -2.0
+          ],
+          [
+            34.72727272727273,
+            20949.695420815297,
+            -2.172932476370926
+          ],
+          [
+            49.45454545454545,
+            20914.329860464302,
+            -2.68508420739842
+          ],
+          [
+            64.18181818181819,
+            20869.03682844872,
+            -3.516773489277093
+          ],
+          [
+            78.9090909090909,
+            20809.33134143893,
+            -4.6360389693210715
+          ],
+          [
+            93.63636363636363,
+            20731.282278668143,
+            -5.9998679028235795
+          ],
+          [
+            108.36363636363636,
+            20631.663452698867,
+            -7.555849108714192
+          ],
+          [
+            123.0909090909091,
+            20508.07758999687,
+            -9.244187101854845
+          ],
+          [
+            137.8181818181818,
+            20359.04845680868,
+            -11.0
+          ],
+          [
+            152.54545454545453,
+            20184.07758999687,
+            -12.755812898145154
+          ],
+          [
+            167.27272727272725,
+            19983.663452698867,
+            -14.444150891285808
+          ],
+          [
+            182.0,
+            19759.282278668143,
+            -16.00013209717642
+          ],
+          [
+            196.72727272727272,
+            19513.33134143893,
+            -17.36396103067893
+          ],
+          [
+            211.45454545454544,
+            19249.03682844872,
+            -18.483226510722908
+          ],
+          [
+            226.1818181818182,
+            18970.329860464302,
+            -19.31491579260158
+          ],
+          [
+            240.9090909090909,
+            18681.695420815297,
+            -19.827067523629076
+          ],
+          [
+            255.63636363636363,
+            18388.0,
+            -20.0
+          ],
+          [
+            270.3636363636364,
+            18094.304579184703,
+            -19.827067523629076
+          ],
+          [
+            285.09090909090907,
+            17805.670139535698,
+            -19.31491579260158
+          ],
+          [
+            299.8181818181818,
+            17526.96317155128,
+            -18.483226510722908
+          ],
+          [
+            314.5454545454545,
+            17262.66865856107,
+            -17.36396103067893
+          ],
+          [
+            329.27272727272725,
+            17016.717721331857,
+            -16.00013209717642
+          ],
+          [
+            344.0,
+            16792.336547301133,
+            -14.444150891285814
+          ],
+          [
+            358.7272727272727,
+            16591.92241000313,
+            -12.755812898145159
+          ],
+          [
+            373.45454545454544,
+            16416.95154319132,
+            -11.000000000000002
+          ],
+          [
+            388.1818181818182,
+            16267.922410003132,
+            -9.244187101854845
+          ],
+          [
+            402.9090909090909,
+            16144.336547301133,
+            -7.55584910871419
+          ],
+          [
+            417.6363636363636,
+            16044.717721331857,
+            -5.999867902823583
+          ],
+          [
+            432.3636363636364,
+            15966.66865856107,
+            -4.636038969321074
+          ],
+          [
+            447.09090909090907,
+            15906.96317155128,
+            -3.516773489277093
+          ],
+          [
+            461.8181818181818,
+            15861.670139535698,
+            -2.685084207398422
+          ],
+          [
+            476.5454545454545,
+            15826.304579184703,
+            -2.172932476370928
+          ],
+          [
+            491.27272727272725,
+            15796.0,
+            -2.0
+          ],
+          [
+            511.27272727272725,
+            15776,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "id": "S2-014",
+        "session": "S2",
+        "block": 1,
+        "order": 14,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 21000,
+        "target": 17000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-015",
+        "session": "S2",
+        "block": 1,
+        "order": 15,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 13000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-016",
+        "session": "S2",
+        "block": 1,
+        "order": 16,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            37.5,
+            12281.25,
+            15
+          ],
+          [
+            356.3333333333333,
+            17063.75,
+            15
+          ],
+          [
+            378.8333333333333,
+            17300,
+            6
+          ],
+          [
+            571.3333333333333,
+            18455.0,
+            6
+          ],
+          [
+            586.3333333333333,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1200,
+        "ramp_start_pulse": 17063.75,
+        "switch_pulse": 17300,
+        "id": "S2-017",
+        "session": "S2",
+        "block": 1,
+        "order": 17,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 11000,
+        "target": 15000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-018",
+        "session": "S2",
+        "block": 1,
+        "order": 18,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20500,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-019",
+        "session": "S2",
+        "block": 1,
+        "order": 19,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 11000,
+        "target": 15000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-020",
+        "session": "S2",
+        "block": 1,
+        "order": 20,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 16500,
+        "target": 20500,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-021",
+        "session": "S2",
+        "block": 1,
+        "order": 21,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 4,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S2-022",
+        "session": "S2",
+        "block": 1,
+        "order": 22,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-023",
+        "session": "S2",
+        "block": 1,
+        "order": 23,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 21000,
+        "target": 17000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-024",
+        "session": "S2",
+        "block": 1,
+        "order": 24,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-025",
+        "session": "S2",
+        "block": 1,
+        "order": 25,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 11000,
+        "target": 15000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-026",
+        "session": "S2",
+        "block": 1,
+        "order": 26,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 20,
+        "acc": 100,
+        "hold_ms": 1000,
+        "knots": [],
+        "shape": "long_ramp",
+        "id": "S2-027",
+        "session": "S2",
+        "block": 1,
+        "order": 27,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S2-028",
+        "session": "S2",
+        "block": 1,
+        "order": 28,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 10,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "end",
+        "id": "S2-029",
+        "session": "S2",
+        "block": 1,
+        "order": 29,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 6,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "start",
+        "id": "S2-030",
+        "session": "S2",
+        "block": 2,
+        "order": 30,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20500,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-031",
+        "session": "S2",
+        "block": 2,
+        "order": 31,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 19000,
+        "target": 15000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-032",
+        "session": "S2",
+        "block": 2,
+        "order": 32,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 15000,
+        "target": 11000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-033",
+        "session": "S2",
+        "block": 2,
+        "order": 33,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 13000,
+        "target": 17000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-034",
+        "session": "S2",
+        "block": 2,
+        "order": 34,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 16500,
+        "target": 20500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-035",
+        "session": "S2",
+        "block": 2,
+        "order": 35,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 16500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            50.0,
+            21500.0,
+            -20
+          ],
+          [
+            186.0,
+            18780.0,
+            -20
+          ],
+          [
+            226.0,
+            18300,
+            -4
+          ],
+          [
+            671.0,
+            16520.0,
+            -4
+          ],
+          [
+            681.0,
+            16500,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 18780.0,
+        "switch_pulse": 18300,
+        "id": "S2-036",
+        "session": "S2",
+        "block": 2,
+        "order": 36,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S2-037",
+        "session": "S2",
+        "block": 2,
+        "order": 37,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 11000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-038",
+        "session": "S2",
+        "block": 2,
+        "order": 38,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 11000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-039",
+        "session": "S2",
+        "block": 2,
+        "order": 39,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "PVT",
+        "start": 11000,
+        "target": 19334,
+        "speed": 20,
+        "acc": 75,
+        "hold_ms": 1000,
+        "shape": "sine",
+        "knots": [
+          [
+            0,
+            11000,
+            0
+          ],
+          [
+            20.0,
+            11020.0,
+            2.0
+          ],
+          [
+            43.5625,
+            11068.484988379232,
+            2.172932476370926
+          ],
+          [
+            67.125,
+            11125.06715611672,
+            2.68508420739842
+          ],
+          [
+            90.6875,
+            11197.532512508933,
+            3.516773489277093
+          ],
+          [
+            114.25,
+            11293.056684819734,
+            4.6360389693210715
+          ],
+          [
+            137.8125,
+            11417.929162948769,
+            5.9998679028235795
+          ],
+          [
+            161.375,
+            11577.311597861804,
+            7.555849108714192
+          ],
+          [
+            184.9375,
+            11775.039442238807,
+            9.244187101854845
+          ],
+          [
+            208.5,
+            12013.474556178398,
+            11.0
+          ],
+          [
+            232.0625,
+            12293.414442238807,
+            12.755812898145154
+          ],
+          [
+            255.625,
+            12614.061597861804,
+            14.444150891285808
+          ],
+          [
+            279.1875,
+            12973.054162948769,
+            16.00013209717642
+          ],
+          [
+            302.75,
+            13366.556684819734,
+            17.36396103067893
+          ],
+          [
+            326.3125,
+            13789.407512508933,
+            18.483226510722908
+          ],
+          [
+            349.875,
+            14235.31715611672,
+            19.31491579260158
+          ],
+          [
+            373.4375,
+            14697.10998837923,
+            19.827067523629076
+          ],
+          [
+            397.0,
+            15167.0,
+            20.0
+          ],
+          [
+            420.5625,
+            15636.890011620768,
+            19.827067523629076
+          ],
+          [
+            444.125,
+            16098.68284388328,
+            19.31491579260158
+          ],
+          [
+            467.6875,
+            16544.592487491067,
+            18.483226510722908
+          ],
+          [
+            491.25,
+            16967.443315180266,
+            17.36396103067893
+          ],
+          [
+            514.8125,
+            17360.94583705123,
+            16.00013209717642
+          ],
+          [
+            538.375,
+            17719.938402138196,
+            14.444150891285814
+          ],
+          [
+            561.9375,
+            18040.585557761195,
+            12.755812898145159
+          ],
+          [
+            585.5,
+            18320.5254438216,
+            11.000000000000002
+          ],
+          [
+            609.0625,
+            18558.960557761195,
+            9.244187101854845
+          ],
+          [
+            632.625,
+            18756.688402138196,
+            7.55584910871419
+          ],
+          [
+            656.1875,
+            18916.070837051233,
+            5.999867902823583
+          ],
+          [
+            679.75,
+            19040.943315180266,
+            4.636038969321074
+          ],
+          [
+            703.3125,
+            19136.467487491067,
+            3.516773489277093
+          ],
+          [
+            726.875,
+            19208.93284388328,
+            2.685084207398422
+          ],
+          [
+            750.4375,
+            19265.515011620766,
+            2.172932476370928
+          ],
+          [
+            774.0,
+            19314.0,
+            2.0
+          ],
+          [
+            794.0,
+            19334,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "id": "S2-040",
+        "session": "S2",
+        "block": 2,
+        "order": 40,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 4,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S2-041",
+        "session": "S2",
+        "block": 2,
+        "order": 41,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 20500,
+        "target": 14000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            20500,
+            0
+          ],
+          [
+            37.5,
+            20218.75,
+            -15
+          ],
+          [
+            318.6666666666667,
+            16001.25,
+            -15
+          ],
+          [
+            336.1666666666667,
+            15800,
+            -8
+          ],
+          [
+            551.1666666666667,
+            14080.0,
+            -8
+          ],
+          [
+            571.1666666666667,
+            14000,
+            0
+          ]
+        ],
+        "low_speed": 8,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16001.25,
+        "switch_pulse": 15800,
+        "id": "S2-042",
+        "session": "S2",
+        "block": 2,
+        "order": 42,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S2-043",
+        "session": "S2",
+        "block": 2,
+        "order": 43,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S2-044",
+        "session": "S2",
+        "block": 2,
+        "order": 44,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 16500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            50.0,
+            10500.0,
+            20
+          ],
+          [
+            235.25,
+            14205.0,
+            20
+          ],
+          [
+            280.25,
+            14700,
+            2
+          ],
+          [
+            1177.75,
+            16495.0,
+            2
+          ],
+          [
+            1182.75,
+            16500,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 14205.0,
+        "switch_pulse": 14700,
+        "id": "S2-045",
+        "session": "S2",
+        "block": 2,
+        "order": 45,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 4,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S2-046",
+        "session": "S2",
+        "block": 2,
+        "order": 46,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-047",
+        "session": "S2",
+        "block": 2,
+        "order": 47,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-048",
+        "session": "S2",
+        "block": 2,
+        "order": 48,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 12,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S2-049",
+        "session": "S2",
+        "block": 2,
+        "order": 49,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 4,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S2-050",
+        "session": "S2",
+        "block": 2,
+        "order": 50,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-051",
+        "session": "S2",
+        "block": 2,
+        "order": 51,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S2-052",
+        "session": "S2",
+        "block": 2,
+        "order": 52,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 20,
+        "acc": 150,
+        "hold_ms": 1000,
+        "knots": [],
+        "shape": "long_ramp",
+        "id": "S2-053",
+        "session": "S2",
+        "block": 2,
+        "order": 53,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            37.5,
+            12281.25,
+            15
+          ],
+          [
+            353.6666666666667,
+            17023.75,
+            15
+          ],
+          [
+            386.1666666666667,
+            17300,
+            2
+          ],
+          [
+            983.6666666666667,
+            18495.0,
+            2
+          ],
+          [
+            988.6666666666667,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "soft_distance_pulse": 1200,
+        "ramp_start_pulse": 17023.75,
+        "switch_pulse": 17300,
+        "id": "S2-054",
+        "session": "S2",
+        "block": 2,
+        "order": 54,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 12,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S2-055",
+        "session": "S2",
+        "block": 2,
+        "order": 55,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 11000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-056",
+        "session": "S2",
+        "block": 2,
+        "order": 56,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 13000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S2-057",
+        "session": "S2",
+        "block": 2,
+        "order": 57,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 6,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "end",
+        "id": "S2-058",
+        "session": "S2",
+        "block": 2,
+        "order": 58,
+        "role": "fit"
+      }
+    ],
+    "S3": [
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 10,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "start",
+        "id": "S3-001",
+        "session": "S3",
+        "block": 1,
+        "order": 1,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 18500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-002",
+        "session": "S3",
+        "block": 1,
+        "order": 2,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 19000,
+        "target": 15000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-003",
+        "session": "S3",
+        "block": 1,
+        "order": 3,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S3-004",
+        "session": "S3",
+        "block": 1,
+        "order": 4,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 17000,
+        "target": 13000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-005",
+        "session": "S3",
+        "block": 1,
+        "order": 5,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 12,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S3-006",
+        "session": "S3",
+        "block": 1,
+        "order": 6,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 16500,
+        "target": 20500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-007",
+        "session": "S3",
+        "block": 1,
+        "order": 7,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 11000,
+        "target": 15000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-008",
+        "session": "S3",
+        "block": 1,
+        "order": 8,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 15,
+        "acc": 150,
+        "hold_ms": 1000,
+        "knots": [],
+        "shape": "long_ramp",
+        "id": "S3-009",
+        "session": "S3",
+        "block": 1,
+        "order": 9,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-010",
+        "session": "S3",
+        "block": 1,
+        "order": 10,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S3-011",
+        "session": "S3",
+        "block": 1,
+        "order": 11,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S3-012",
+        "session": "S3",
+        "block": 1,
+        "order": 12,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 14000,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            45.0,
+            10405.0,
+            18
+          ],
+          [
+            160.0,
+            12475.0,
+            18
+          ],
+          [
+            185.0,
+            12800,
+            8
+          ],
+          [
+            325.0,
+            13920.0,
+            8
+          ],
+          [
+            345.0,
+            14000,
+            0
+          ]
+        ],
+        "low_speed": 8,
+        "soft_distance_pulse": 1200,
+        "ramp_start_pulse": 12475.0,
+        "switch_pulse": 12800,
+        "id": "S3-013",
+        "session": "S3",
+        "block": 1,
+        "order": 13,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 18500,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-014",
+        "session": "S3",
+        "block": 1,
+        "order": 14,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 13500,
+        "target": 20000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            13500,
+            0
+          ],
+          [
+            37.5,
+            13781.25,
+            15
+          ],
+          [
+            313.6666666666667,
+            17923.75,
+            15
+          ],
+          [
+            346.1666666666667,
+            18200,
+            2
+          ],
+          [
+            1243.6666666666667,
+            19995.0,
+            2
+          ],
+          [
+            1248.6666666666667,
+            20000,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 17923.75,
+        "switch_pulse": 18200,
+        "id": "S3-015",
+        "session": "S3",
+        "block": 1,
+        "order": 15,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 20500,
+        "target": 14000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            20500,
+            0
+          ],
+          [
+            50.0,
+            20000.0,
+            -20
+          ],
+          [
+            209.0,
+            16820.0,
+            -20
+          ],
+          [
+            239.0,
+            16400,
+            -8
+          ],
+          [
+            529.0,
+            14080.0,
+            -8
+          ],
+          [
+            549.0,
+            14000,
+            0
+          ]
+        ],
+        "low_speed": 8,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 16820.0,
+        "switch_pulse": 16400,
+        "id": "S3-016",
+        "session": "S3",
+        "block": 1,
+        "order": 16,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 11000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-017",
+        "session": "S3",
+        "block": 1,
+        "order": 17,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 19000,
+        "target": 15000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-018",
+        "session": "S3",
+        "block": 1,
+        "order": 18,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 13000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-019",
+        "session": "S3",
+        "block": 1,
+        "order": 19,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 13000,
+        "target": 17000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-020",
+        "session": "S3",
+        "block": 1,
+        "order": 20,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 17000,
+        "target": 13000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-021",
+        "session": "S3",
+        "block": 1,
+        "order": 21,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 21000,
+        "target": 17000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-022",
+        "session": "S3",
+        "block": 1,
+        "order": 22,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 13000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-023",
+        "session": "S3",
+        "block": 1,
+        "order": 23,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 13000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-024",
+        "session": "S3",
+        "block": 1,
+        "order": 24,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 10,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S3-025",
+        "session": "S3",
+        "block": 1,
+        "order": 25,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 2,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S3-026",
+        "session": "S3",
+        "block": 1,
+        "order": 26,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 2,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S3-027",
+        "session": "S3",
+        "block": 1,
+        "order": 27,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 10,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "end",
+        "id": "S3-028",
+        "session": "S3",
+        "block": 1,
+        "order": 28,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 6,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "start",
+        "id": "S3-029",
+        "session": "S3",
+        "block": 2,
+        "order": 29,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 21000,
+        "target": 17000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-030",
+        "session": "S3",
+        "block": 2,
+        "order": 30,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 13000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-031",
+        "session": "S3",
+        "block": 2,
+        "order": 31,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "PVT",
+        "start": 11000,
+        "target": 13933,
+        "speed": 15,
+        "acc": 120,
+        "hold_ms": 1000,
+        "shape": "sine",
+        "knots": [
+          [
+            0,
+            11000,
+            0
+          ],
+          [
+            20.0,
+            11020.0,
+            2.0
+          ],
+          [
+            30.636029411764707,
+            11041.71542668257,
+            2.124895677379002
+          ],
+          [
+            41.27205882352941,
+            11066.070603182969,
+            2.494783038676636
+          ],
+          [
+            51.908088235294116,
+            11095.603835213922,
+            3.0954475200334564
+          ],
+          [
+            62.544117647058826,
+            11132.654438717995,
+            3.9038059222874404
+          ],
+          [
+            73.18014705882354,
+            11179.272841267837,
+            4.8887934853725845
+          ],
+          [
+            83.81617647058823,
+            11237.141785284448,
+            6.012557689626917
+          ],
+          [
+            94.45220588235294,
+            11307.511661189641,
+            7.2319129068951655
+          ],
+          [
+            105.08823529411765,
+            11391.152455603347,
+            8.5
+          ],
+          [
+            115.72426470588236,
+            11488.324161189641,
+            9.768087093104834
+          ],
+          [
+            126.36029411764707,
+            11598.766785284448,
+            10.987442310373083
+          ],
+          [
+            136.99632352941177,
+            11721.710341267837,
+            12.111206514627412
+          ],
+          [
+            147.63235294117646,
+            11855.904438717997,
+            13.096194077712559
+          ],
+          [
+            158.2683823529412,
+            11999.666335213922,
+            13.904552479966544
+          ],
+          [
+            168.90441176470588,
+            12150.945603182969,
+            14.505216961323363
+          ],
+          [
+            179.5404411764706,
+            12307.40292668257,
+            14.875104322620999
+          ],
+          [
+            190.1764705882353,
+            12466.5,
+            15.0
+          ],
+          [
+            200.8125,
+            12625.59707331743,
+            14.875104322620999
+          ],
+          [
+            211.44852941176472,
+            12782.054396817031,
+            14.505216961323365
+          ],
+          [
+            222.08455882352942,
+            12933.333664786078,
+            13.904552479966545
+          ],
+          [
+            232.72058823529414,
+            13077.095561282003,
+            13.09619407771256
+          ],
+          [
+            243.35661764705884,
+            13211.289658732163,
+            12.111206514627414
+          ],
+          [
+            253.99264705882354,
+            13334.233214715552,
+            10.987442310373087
+          ],
+          [
+            264.6286764705883,
+            13444.675838810359,
+            9.768087093104835
+          ],
+          [
+            275.2647058823529,
+            13541.847544396653,
+            8.500000000000002
+          ],
+          [
+            285.9007352941177,
+            13625.488338810359,
+            7.231912906895166
+          ],
+          [
+            296.5367647058824,
+            13695.858214715552,
+            6.012557689626915
+          ],
+          [
+            307.1727941176471,
+            13753.727158732163,
+            4.888793485372588
+          ],
+          [
+            317.80882352941177,
+            13800.345561282005,
+            3.903805922287442
+          ],
+          [
+            328.44485294117646,
+            13837.396164786078,
+            3.0954475200334564
+          ],
+          [
+            339.0808823529412,
+            13866.929396817031,
+            2.494783038676638
+          ],
+          [
+            349.7169117647059,
+            13891.28457331743,
+            2.124895677379003
+          ],
+          [
+            360.3529411764706,
+            13913.0,
+            2.0
+          ],
+          [
+            380.3529411764706,
+            13933,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "id": "S3-032",
+        "session": "S3",
+        "block": 2,
+        "order": 32,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 16500,
+        "target": 20500,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-033",
+        "session": "S3",
+        "block": 2,
+        "order": 33,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 12,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S3-034",
+        "session": "S3",
+        "block": 2,
+        "order": 34,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 12,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S3-035",
+        "session": "S3",
+        "block": 2,
+        "order": 35,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 4,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S3-036",
+        "session": "S3",
+        "block": 2,
+        "order": 36,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 10,
+        "acc": 50,
+        "hold_ms": 1000,
+        "knots": [],
+        "shape": "long_ramp",
+        "id": "S3-037",
+        "session": "S3",
+        "block": 2,
+        "order": 37,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S3-038",
+        "session": "S3",
+        "block": 2,
+        "order": 38,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 13000,
+        "target": 17000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-039",
+        "session": "S3",
+        "block": 2,
+        "order": 39,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 16500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            45.0,
+            10405.0,
+            18
+          ],
+          [
+            228.05555555555554,
+            13700.0,
+            18
+          ],
+          [
+            268.05555555555554,
+            14100,
+            2
+          ],
+          [
+            1465.5555555555557,
+            16495.0,
+            2
+          ],
+          [
+            1470.5555555555557,
+            16500,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 13700.0,
+        "switch_pulse": 14100,
+        "id": "S3-040",
+        "session": "S3",
+        "block": 2,
+        "order": 40,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 11000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-041",
+        "session": "S3",
+        "block": 2,
+        "order": 41,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 19000,
+        "target": 15000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-042",
+        "session": "S3",
+        "block": 2,
+        "order": 42,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            50.0,
+            12500.0,
+            20
+          ],
+          [
+            237.25,
+            16245.0,
+            20
+          ],
+          [
+            272.25,
+            16700,
+            6
+          ],
+          [
+            564.75,
+            18455.0,
+            6
+          ],
+          [
+            579.75,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16245.0,
+        "switch_pulse": 16700,
+        "id": "S3-043",
+        "session": "S3",
+        "block": 2,
+        "order": 43,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-044",
+        "session": "S3",
+        "block": 2,
+        "order": 44,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 13500,
+        "target": 20000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            13500,
+            0
+          ],
+          [
+            37.5,
+            13781.25,
+            15
+          ],
+          [
+            316.3333333333333,
+            17963.75,
+            15
+          ],
+          [
+            338.8333333333333,
+            18200,
+            6
+          ],
+          [
+            631.3333333333333,
+            19955.0,
+            6
+          ],
+          [
+            646.3333333333333,
+            20000,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 17963.75,
+        "switch_pulse": 18200,
+        "id": "S3-045",
+        "session": "S3",
+        "block": 2,
+        "order": 45,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 11000,
+        "target": 15000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-046",
+        "session": "S3",
+        "block": 2,
+        "order": 46,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 13000,
+        "target": 17000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-047",
+        "session": "S3",
+        "block": 2,
+        "order": 47,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 13000,
+        "target": 17000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-048",
+        "session": "S3",
+        "block": 2,
+        "order": 48,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 2,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S3-049",
+        "session": "S3",
+        "block": 2,
+        "order": 49,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 11000,
+        "target": 15000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-050",
+        "session": "S3",
+        "block": 2,
+        "order": 50,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 18500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-051",
+        "session": "S3",
+        "block": 2,
+        "order": 51,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            45.0,
+            12405.0,
+            18
+          ],
+          [
+            228.05555555555554,
+            15700.0,
+            18
+          ],
+          [
+            268.05555555555554,
+            16100,
+            2
+          ],
+          [
+            1465.5555555555557,
+            18495.0,
+            2
+          ],
+          [
+            1470.5555555555557,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 15700.0,
+        "switch_pulse": 16100,
+        "id": "S3-052",
+        "session": "S3",
+        "block": 2,
+        "order": 52,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 4,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S3-053",
+        "session": "S3",
+        "block": 2,
+        "order": 53,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 13000,
+        "target": 17000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-054",
+        "session": "S3",
+        "block": 2,
+        "order": 54,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-055",
+        "session": "S3",
+        "block": 2,
+        "order": 55,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 16500,
+        "target": 20500,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S3-056",
+        "session": "S3",
+        "block": 2,
+        "order": 56,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 6,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "end",
+        "id": "S3-057",
+        "session": "S3",
+        "block": 2,
+        "order": 57,
+        "role": "fit"
+      }
+    ],
+    "S4": [
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 10,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "start",
+        "id": "S4-001",
+        "session": "S4",
+        "block": 1,
+        "order": 1,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 2,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S4-002",
+        "session": "S4",
+        "block": 1,
+        "order": 2,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 11000,
+        "target": 15000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-003",
+        "session": "S4",
+        "block": 1,
+        "order": 3,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 12,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S4-004",
+        "session": "S4",
+        "block": 1,
+        "order": 4,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 21000,
+        "target": 17000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-005",
+        "session": "S4",
+        "block": 1,
+        "order": 5,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 15000,
+        "target": 11000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-006",
+        "session": "S4",
+        "block": 1,
+        "order": 6,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 16500,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            37.5,
+            10281.25,
+            15
+          ],
+          [
+            353.6666666666667,
+            15023.75,
+            15
+          ],
+          [
+            386.1666666666667,
+            15300,
+            2
+          ],
+          [
+            983.6666666666667,
+            16495.0,
+            2
+          ],
+          [
+            988.6666666666667,
+            16500,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "soft_distance_pulse": 1200,
+        "ramp_start_pulse": 15023.75,
+        "switch_pulse": 15300,
+        "id": "S4-007",
+        "session": "S4",
+        "block": 1,
+        "order": 7,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 11000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-008",
+        "session": "S4",
+        "block": 1,
+        "order": 8,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "PVT",
+        "start": 11000,
+        "target": 13051,
+        "speed": 10,
+        "acc": 75,
+        "hold_ms": 1000,
+        "shape": "sine",
+        "knots": [
+          [
+            0,
+            11000,
+            0
+          ],
+          [
+            20.0,
+            11020.0,
+            2.0
+          ],
+          [
+            30.473958333333336,
+            11041.216600882271,
+            2.0768588783870783
+          ],
+          [
+            40.94791666666667,
+            11064.032909760363,
+            2.304481869954853
+          ],
+          [
+            51.421875,
+            11089.98715874894,
+            2.674121550789819
+          ],
+          [
+            61.895833333333336,
+            11120.496990684005,
+            3.1715728752538097
+          ],
+          [
+            72.36979166666667,
+            11156.80497990372,
+            3.777719067921591
+          ],
+          [
+            82.84375,
+            11199.930880813448,
+            4.469266270539641
+          ],
+          [
+            93.31770833333334,
+            11250.632439295829,
+            5.219638711935486
+          ],
+          [
+            103.79166666666667,
+            11309.376272961466,
+            6.0
+          ],
+          [
+            114.265625,
+            11376.319939295829,
+            6.780361288064513
+          ],
+          [
+            124.73958333333334,
+            11451.305880813448,
+            7.5307337294603585
+          ],
+          [
+            135.21354166666669,
+            11533.867479903722,
+            8.222280932078409
+          ],
+          [
+            145.6875,
+            11623.246990684005,
+            8.82842712474619
+          ],
+          [
+            156.16145833333334,
+            11718.42465874894,
+            9.325878449210181
+          ],
+          [
+            166.63541666666669,
+            11818.157909760363,
+            9.695518130045148
+          ],
+          [
+            177.109375,
+            11921.029100882271,
+            9.923141121612922
+          ],
+          [
+            187.58333333333334,
+            12025.5,
+            10.0
+          ],
+          [
+            198.05729166666669,
+            12129.970899117729,
+            9.923141121612922
+          ],
+          [
+            208.53125,
+            12232.842090239637,
+            9.695518130045148
+          ],
+          [
+            219.00520833333334,
+            12332.57534125106,
+            9.325878449210181
+          ],
+          [
+            229.47916666666669,
+            12427.753009315995,
+            8.828427124746192
+          ],
+          [
+            239.953125,
+            12517.132520096278,
+            8.222280932078409
+          ],
+          [
+            250.42708333333334,
+            12599.694119186552,
+            7.530733729460361
+          ],
+          [
+            260.9010416666667,
+            12674.680060704171,
+            6.7803612880645145
+          ],
+          [
+            271.375,
+            12741.623727038534,
+            6.000000000000001
+          ],
+          [
+            281.84895833333337,
+            12800.367560704171,
+            5.219638711935486
+          ],
+          [
+            292.3229166666667,
+            12851.069119186552,
+            4.46926627053964
+          ],
+          [
+            302.796875,
+            12894.195020096278,
+            3.7777190679215926
+          ],
+          [
+            313.27083333333337,
+            12930.503009315995,
+            3.1715728752538106
+          ],
+          [
+            323.7447916666667,
+            12961.01284125106,
+            2.674121550789819
+          ],
+          [
+            334.21875,
+            12986.967090239637,
+            2.304481869954854
+          ],
+          [
+            344.69270833333337,
+            13009.783399117729,
+            2.0768588783870787
+          ],
+          [
+            355.1666666666667,
+            13031.0,
+            2.0
+          ],
+          [
+            375.1666666666667,
+            13051,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "id": "S4-009",
+        "session": "S4",
+        "block": 1,
+        "order": 9,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 11000,
+        "target": 15000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-010",
+        "session": "S4",
+        "block": 1,
+        "order": 10,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 21000,
+        "target": 17000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-011",
+        "session": "S4",
+        "block": 1,
+        "order": 11,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 2,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S4-012",
+        "session": "S4",
+        "block": 1,
+        "order": 12,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-013",
+        "session": "S4",
+        "block": 1,
+        "order": 13,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 17000,
+        "target": 13000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-014",
+        "session": "S4",
+        "block": 1,
+        "order": 14,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 12,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S4-015",
+        "session": "S4",
+        "block": 1,
+        "order": 15,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 16500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            45.0,
+            21595.0,
+            -18
+          ],
+          [
+            176.66666666666666,
+            19225.0,
+            -18
+          ],
+          [
+            201.66666666666666,
+            18900,
+            -8
+          ],
+          [
+            491.66666666666663,
+            16580.0,
+            -8
+          ],
+          [
+            511.66666666666663,
+            16500,
+            0
+          ]
+        ],
+        "low_speed": 8,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 19225.0,
+        "switch_pulse": 18900,
+        "id": "S4-016",
+        "session": "S4",
+        "block": 1,
+        "order": 16,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-017",
+        "session": "S4",
+        "block": 1,
+        "order": 17,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 17000,
+        "target": 13000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-018",
+        "session": "S4",
+        "block": 1,
+        "order": 18,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S4-019",
+        "session": "S4",
+        "block": 1,
+        "order": 19,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S4-020",
+        "session": "S4",
+        "block": 1,
+        "order": 20,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 16500,
+        "target": 20500,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-021",
+        "session": "S4",
+        "block": 1,
+        "order": 21,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 13000,
+        "target": 17000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-022",
+        "session": "S4",
+        "block": 1,
+        "order": 22,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 13000,
+        "target": 17000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-023",
+        "session": "S4",
+        "block": 1,
+        "order": 23,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-024",
+        "session": "S4",
+        "block": 1,
+        "order": 24,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 18500,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-025",
+        "session": "S4",
+        "block": 1,
+        "order": 25,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "PVT",
+        "start": 21000,
+        "target": 16331,
+        "speed": 15,
+        "acc": 75,
+        "hold_ms": 1000,
+        "shape": "sine",
+        "knots": [
+          [
+            0,
+            21000,
+            0
+          ],
+          [
+            20.0,
+            20980.0,
+            -2.0
+          ],
+          [
+            37.018382352941174,
+            20945.253816068576,
+            -2.124895677379002
+          ],
+          [
+            54.036764705882355,
+            20906.28384993641,
+            -2.494783038676636
+          ],
+          [
+            71.05514705882354,
+            20859.028636984014,
+            -3.0954475200334564
+          ],
+          [
+            88.07352941176471,
+            20799.74510998078,
+            -3.9038059222874404
+          ],
+          [
+            105.09191176470588,
+            20725.152443059516,
+            -4.8887934853725845
+          ],
+          [
+            122.11029411764707,
+            20632.558132014616,
+            -6.012557689626917
+          ],
+          [
+            139.12867647058823,
+            20519.96146572871,
+            -7.2319129068951655
+          ],
+          [
+            156.14705882352942,
+            20386.130412378883,
+            -8.5
+          ],
+          [
+            173.1654411764706,
+            20230.64896572871,
+            -9.768087093104834
+          ],
+          [
+            190.18382352941177,
+            20053.933132014616,
+            -10.987442310373083
+          ],
+          [
+            207.20220588235296,
+            19857.214943059516,
+            -12.111206514627412
+          ],
+          [
+            224.22058823529414,
+            19642.49510998078,
+            -13.096194077712559
+          ],
+          [
+            241.2389705882353,
+            19412.466136984014,
+            -13.904552479966544
+          ],
+          [
+            258.25735294117646,
+            19170.40884993641,
+            -14.505216961323363
+          ],
+          [
+            275.2757352941177,
+            18920.066316068576,
+            -14.875104322620999
+          ],
+          [
+            292.29411764705884,
+            18665.5,
+            -15.0
+          ],
+          [
+            309.3125,
+            18410.933683931424,
+            -14.875104322620999
+          ],
+          [
+            326.3308823529412,
+            18160.59115006359,
+            -14.505216961323365
+          ],
+          [
+            343.3492647058824,
+            17918.533863015986,
+            -13.904552479966545
+          ],
+          [
+            360.36764705882354,
+            17688.50489001922,
+            -13.09619407771256
+          ],
+          [
+            377.38602941176475,
+            17473.785056940484,
+            -12.111206514627414
+          ],
+          [
+            394.4044117647059,
+            17277.066867985384,
+            -10.987442310373087
+          ],
+          [
+            411.4227941176471,
+            17100.35103427129,
+            -9.768087093104835
+          ],
+          [
+            428.4411764705883,
+            16944.86958762112,
+            -8.500000000000002
+          ],
+          [
+            445.45955882352945,
+            16811.03853427129,
+            -7.231912906895166
+          ],
+          [
+            462.4779411764706,
+            16698.441867985384,
+            -6.012557689626915
+          ],
+          [
+            479.49632352941177,
+            16605.847556940484,
+            -4.888793485372588
+          ],
+          [
+            496.514705882353,
+            16531.25489001922,
+            -3.903805922287442
+          ],
+          [
+            513.5330882352941,
+            16471.971363015986,
+            -3.0954475200334564
+          ],
+          [
+            530.5514705882354,
+            16424.71615006359,
+            -2.494783038676638
+          ],
+          [
+            547.5698529411765,
+            16385.746183931424,
+            -2.124895677379003
+          ],
+          [
+            564.5882352941177,
+            16351.0,
+            -2.0
+          ],
+          [
+            584.5882352941177,
+            16331,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "id": "S4-026",
+        "session": "S4",
+        "block": 1,
+        "order": 26,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 19000,
+        "target": 15000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-027",
+        "session": "S4",
+        "block": 1,
+        "order": 27,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 10,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "end",
+        "id": "S4-028",
+        "session": "S4",
+        "block": 1,
+        "order": 28,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 6,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "start",
+        "id": "S4-029",
+        "session": "S4",
+        "block": 2,
+        "order": 29,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 17000,
+        "target": 13000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-030",
+        "session": "S4",
+        "block": 2,
+        "order": 30,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 17000,
+        "target": 13000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-031",
+        "session": "S4",
+        "block": 2,
+        "order": 31,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 13000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-032",
+        "session": "S4",
+        "block": 2,
+        "order": 32,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-033",
+        "session": "S4",
+        "block": 2,
+        "order": 33,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 16500,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            37.5,
+            21718.75,
+            -15
+          ],
+          [
+            288.0,
+            17961.25,
+            -15
+          ],
+          [
+            315.5,
+            17700,
+            -4
+          ],
+          [
+            610.5,
+            16520.0,
+            -4
+          ],
+          [
+            620.5,
+            16500,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 1200,
+        "ramp_start_pulse": 17961.25,
+        "switch_pulse": 17700,
+        "id": "S4-034",
+        "session": "S4",
+        "block": 2,
+        "order": 34,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 12,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S4-035",
+        "session": "S4",
+        "block": 2,
+        "order": 35,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 11000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-036",
+        "session": "S4",
+        "block": 2,
+        "order": 36,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 20500,
+        "target": 14000,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            20500,
+            0
+          ],
+          [
+            45.0,
+            20095.0,
+            -18
+          ],
+          [
+            295.55555555555554,
+            15585.0,
+            -18
+          ],
+          [
+            330.55555555555554,
+            15200,
+            -4
+          ],
+          [
+            625.5555555555555,
+            14020.0,
+            -4
+          ],
+          [
+            635.5555555555555,
+            14000,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 1200,
+        "ramp_start_pulse": 15585.0,
+        "switch_pulse": 15200,
+        "id": "S4-037",
+        "session": "S4",
+        "block": 2,
+        "order": 37,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S4-038",
+        "session": "S4",
+        "block": 2,
+        "order": 38,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 11000,
+        "target": 15000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-039",
+        "session": "S4",
+        "block": 2,
+        "order": 39,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-040",
+        "session": "S4",
+        "block": 2,
+        "order": 40,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 10000,
+        "speed": 10,
+        "acc": 100,
+        "hold_ms": 1000,
+        "knots": [],
+        "shape": "long_ramp",
+        "id": "S4-041",
+        "session": "S4",
+        "block": 2,
+        "order": 41,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 11000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-042",
+        "session": "S4",
+        "block": 2,
+        "order": 42,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 21000,
+        "target": 17000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-043",
+        "session": "S4",
+        "block": 2,
+        "order": 43,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 13000,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-044",
+        "session": "S4",
+        "block": 2,
+        "order": 44,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-045",
+        "session": "S4",
+        "block": 2,
+        "order": 45,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 16500,
+        "target": 20500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-046",
+        "session": "S4",
+        "block": 2,
+        "order": 46,
+        "role": "fit"
+      },
+      {
+        "group": "C2",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 15,
+        "acc": 100,
+        "hold_ms": 1000,
+        "knots": [],
+        "shape": "long_ramp",
+        "id": "S4-047",
+        "session": "S4",
+        "block": 2,
+        "order": 47,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 12,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "core",
+        "id": "S4-048",
+        "session": "S4",
+        "block": 2,
+        "order": 48,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 2,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S4-049",
+        "session": "S4",
+        "block": 2,
+        "order": 49,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20500,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-050",
+        "session": "S4",
+        "block": 2,
+        "order": 50,
+        "role": "fit"
+      },
+      {
+        "group": "B",
+        "backend": "TRAP",
+        "start": 15000,
+        "target": 11000,
+        "speed": 10,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "id": "S4-051",
+        "session": "S4",
+        "block": 2,
+        "order": 51,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 13500,
+        "target": 20000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            13500,
+            0
+          ],
+          [
+            50.0,
+            14000.0,
+            20
+          ],
+          [
+            205.25,
+            17105.0,
+            20
+          ],
+          [
+            250.25,
+            17600,
+            2
+          ],
+          [
+            1447.75,
+            19995.0,
+            2
+          ],
+          [
+            1452.75,
+            20000,
+            0
+          ]
+        ],
+        "low_speed": 2,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 17105.0,
+        "switch_pulse": 17600,
+        "id": "S4-052",
+        "session": "S4",
+        "block": 2,
+        "order": 52,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S4-053",
+        "session": "S4",
+        "block": 2,
+        "order": 53,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S4-054",
+        "session": "S4",
+        "block": 2,
+        "order": 54,
+        "role": "fit"
+      },
+      {
+        "group": "C1",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 14000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            37.5,
+            10281.25,
+            15
+          ],
+          [
+            152.0,
+            11998.75,
+            15
+          ],
+          [
+            169.5,
+            12200,
+            8
+          ],
+          [
+            384.5,
+            13920.0,
+            8
+          ],
+          [
+            404.5,
+            14000,
+            0
+          ]
+        ],
+        "low_speed": 8,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 11998.75,
+        "switch_pulse": 12200,
+        "id": "S4-055",
+        "session": "S4",
+        "block": 2,
+        "order": 55,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 15,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "id": "S4-056",
+        "session": "S4",
+        "block": 2,
+        "order": 56,
+        "role": "fit"
+      },
+      {
+        "group": "A",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 22000,
+        "speed": 6,
+        "acc": 400,
+        "hold_ms": 1000,
+        "knots": [],
+        "cell": "positive",
+        "anchor": "end",
+        "id": "S4-057",
+        "session": "S4",
+        "block": 2,
+        "order": 57,
+        "role": "fit"
+      }
+    ],
+    "S5": [
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 14000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-01",
+        "anchor": "start",
+        "id": "S5-001",
+        "session": "S5",
+        "block": 1,
+        "order": 1,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 14000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-01",
+        "id": "S5-002",
+        "session": "S5",
+        "block": 1,
+        "order": 2,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 18000,
+        "target": 14000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-02",
+        "id": "S5-003",
+        "session": "S5",
+        "block": 1,
+        "order": 3,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            50.0,
+            12500.0,
+            20
+          ],
+          [
+            237.25,
+            16245.0,
+            20
+          ],
+          [
+            272.25,
+            16700,
+            6
+          ],
+          [
+            564.75,
+            18455.0,
+            6
+          ],
+          [
+            579.75,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16245.0,
+        "switch_pulse": 16700,
+        "condition": "D1-07",
+        "id": "S5-004",
+        "session": "S5",
+        "block": 1,
+        "order": 4,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            50.0,
+            12500.0,
+            20
+          ],
+          [
+            237.25,
+            16245.0,
+            20
+          ],
+          [
+            272.25,
+            16700,
+            6
+          ],
+          [
+            564.75,
+            18455.0,
+            6
+          ],
+          [
+            579.75,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16245.0,
+        "switch_pulse": 16700,
+        "condition": "D1-07",
+        "id": "S5-005",
+        "session": "S5",
+        "block": 1,
+        "order": 5,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-05",
+        "id": "S5-006",
+        "session": "S5",
+        "block": 1,
+        "order": 6,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-06",
+        "id": "S5-007",
+        "session": "S5",
+        "block": 1,
+        "order": 7,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 18000,
+        "target": 14000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-02",
+        "id": "S5-008",
+        "session": "S5",
+        "block": 1,
+        "order": 8,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 18000,
+        "target": 14000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-02",
+        "id": "S5-009",
+        "session": "S5",
+        "block": 1,
+        "order": 9,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-05",
+        "id": "S5-010",
+        "session": "S5",
+        "block": 1,
+        "order": 10,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 12500,
+        "target": 16500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-03",
+        "id": "S5-011",
+        "session": "S5",
+        "block": 1,
+        "order": 11,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 12500,
+        "target": 16500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-03",
+        "id": "S5-012",
+        "session": "S5",
+        "block": 1,
+        "order": 12,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-06",
+        "id": "S5-013",
+        "session": "S5",
+        "block": 1,
+        "order": 13,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 20500,
+        "target": 16500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-04",
+        "id": "S5-014",
+        "session": "S5",
+        "block": 1,
+        "order": 14,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-06",
+        "id": "S5-015",
+        "session": "S5",
+        "block": 1,
+        "order": 15,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 18500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            45.0,
+            21595.0,
+            -18
+          ],
+          [
+            62.22222222222222,
+            21285.0,
+            -18
+          ],
+          [
+            97.22222222222223,
+            20900,
+            -4
+          ],
+          [
+            692.2222222222222,
+            18520.0,
+            -4
+          ],
+          [
+            702.2222222222222,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 21285.0,
+        "switch_pulse": 20900,
+        "condition": "D1-08",
+        "id": "S5-016",
+        "session": "S5",
+        "block": 1,
+        "order": 16,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 18500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            45.0,
+            21595.0,
+            -18
+          ],
+          [
+            62.22222222222222,
+            21285.0,
+            -18
+          ],
+          [
+            97.22222222222223,
+            20900,
+            -4
+          ],
+          [
+            692.2222222222222,
+            18520.0,
+            -4
+          ],
+          [
+            702.2222222222222,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 21285.0,
+        "switch_pulse": 20900,
+        "condition": "D1-08",
+        "id": "S5-017",
+        "session": "S5",
+        "block": 1,
+        "order": 17,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 18500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            45.0,
+            21595.0,
+            -18
+          ],
+          [
+            62.22222222222222,
+            21285.0,
+            -18
+          ],
+          [
+            97.22222222222223,
+            20900,
+            -4
+          ],
+          [
+            692.2222222222222,
+            18520.0,
+            -4
+          ],
+          [
+            702.2222222222222,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 21285.0,
+        "switch_pulse": 20900,
+        "condition": "D1-08",
+        "id": "S5-018",
+        "session": "S5",
+        "block": 1,
+        "order": 18,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 12500,
+        "target": 16500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-03",
+        "id": "S5-019",
+        "session": "S5",
+        "block": 1,
+        "order": 19,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 14000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-01",
+        "anchor": "end",
+        "id": "S5-020",
+        "session": "S5",
+        "block": 1,
+        "order": 20,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 14000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-01",
+        "anchor": "start",
+        "id": "S5-021",
+        "session": "S5",
+        "block": 2,
+        "order": 21,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 12500,
+        "target": 16500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-03",
+        "id": "S5-022",
+        "session": "S5",
+        "block": 2,
+        "order": 22,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 20500,
+        "target": 16500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-04",
+        "id": "S5-023",
+        "session": "S5",
+        "block": 2,
+        "order": 23,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            50.0,
+            12500.0,
+            20
+          ],
+          [
+            237.25,
+            16245.0,
+            20
+          ],
+          [
+            272.25,
+            16700,
+            6
+          ],
+          [
+            564.75,
+            18455.0,
+            6
+          ],
+          [
+            579.75,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16245.0,
+        "switch_pulse": 16700,
+        "condition": "D1-07",
+        "id": "S5-024",
+        "session": "S5",
+        "block": 2,
+        "order": 24,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-05",
+        "id": "S5-025",
+        "session": "S5",
+        "block": 2,
+        "order": 25,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 18000,
+        "target": 14000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-02",
+        "id": "S5-026",
+        "session": "S5",
+        "block": 2,
+        "order": 26,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-06",
+        "id": "S5-027",
+        "session": "S5",
+        "block": 2,
+        "order": 27,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            50.0,
+            12500.0,
+            20
+          ],
+          [
+            237.25,
+            16245.0,
+            20
+          ],
+          [
+            272.25,
+            16700,
+            6
+          ],
+          [
+            564.75,
+            18455.0,
+            6
+          ],
+          [
+            579.75,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16245.0,
+        "switch_pulse": 16700,
+        "condition": "D1-07",
+        "id": "S5-028",
+        "session": "S5",
+        "block": 2,
+        "order": 28,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 18500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            45.0,
+            21595.0,
+            -18
+          ],
+          [
+            62.22222222222222,
+            21285.0,
+            -18
+          ],
+          [
+            97.22222222222223,
+            20900,
+            -4
+          ],
+          [
+            692.2222222222222,
+            18520.0,
+            -4
+          ],
+          [
+            702.2222222222222,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 21285.0,
+        "switch_pulse": 20900,
+        "condition": "D1-08",
+        "id": "S5-029",
+        "session": "S5",
+        "block": 2,
+        "order": 29,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            50.0,
+            12500.0,
+            20
+          ],
+          [
+            237.25,
+            16245.0,
+            20
+          ],
+          [
+            272.25,
+            16700,
+            6
+          ],
+          [
+            564.75,
+            18455.0,
+            6
+          ],
+          [
+            579.75,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16245.0,
+        "switch_pulse": 16700,
+        "condition": "D1-07",
+        "id": "S5-030",
+        "session": "S5",
+        "block": 2,
+        "order": 30,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 20500,
+        "target": 16500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-04",
+        "id": "S5-031",
+        "session": "S5",
+        "block": 2,
+        "order": 31,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-05",
+        "id": "S5-032",
+        "session": "S5",
+        "block": 2,
+        "order": 32,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 12500,
+        "target": 16500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-03",
+        "id": "S5-033",
+        "session": "S5",
+        "block": 2,
+        "order": 33,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-05",
+        "id": "S5-034",
+        "session": "S5",
+        "block": 2,
+        "order": 34,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 18000,
+        "target": 14000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-02",
+        "id": "S5-035",
+        "session": "S5",
+        "block": 2,
+        "order": 35,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-06",
+        "id": "S5-036",
+        "session": "S5",
+        "block": 2,
+        "order": 36,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 18500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            45.0,
+            21595.0,
+            -18
+          ],
+          [
+            62.22222222222222,
+            21285.0,
+            -18
+          ],
+          [
+            97.22222222222223,
+            20900,
+            -4
+          ],
+          [
+            692.2222222222222,
+            18520.0,
+            -4
+          ],
+          [
+            702.2222222222222,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 21285.0,
+        "switch_pulse": 20900,
+        "condition": "D1-08",
+        "id": "S5-037",
+        "session": "S5",
+        "block": 2,
+        "order": 37,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 20500,
+        "target": 16500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-04",
+        "id": "S5-038",
+        "session": "S5",
+        "block": 2,
+        "order": 38,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 20500,
+        "target": 16500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-04",
+        "id": "S5-039",
+        "session": "S5",
+        "block": 2,
+        "order": 39,
+        "role": "tune"
+      },
+      {
+        "group": "D1",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 14000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D1-01",
+        "anchor": "end",
+        "id": "S5-040",
+        "session": "S5",
+        "block": 2,
+        "order": 40,
+        "role": "tune"
+      }
+    ]
+  },
+  "between_blocks_s": 120,
+  "setup_hold_ms": 1000,
+  "watch_us": 50,
+  "grid_ms": 5,
+  "units": {
+    "pulse_per_mm": 1000,
+    "raw_mA": 1.2
+  },
+  "files": {
+    "03_摩擦与残差补偿/空载基准_V2/dev_capture.py": "6bb6d1f23a304d184af545651c4ed40e664a5d735c5a2f3516b39aa2d5d91187",
+    "03_摩擦与残差补偿/空载基准_V2/dev_plan.py": "c188d8230322fe35e08842a6f4f019051241c837f3ae2f211e78fe7631bb0eef",
+    "03_摩擦与残差补偿/空载基准_V2/a0_menu.py": "a89e6f1dea52ccccffd711b86e783444c1976a908a9eddd56c07fea516c09d60",
+    "03_摩擦与残差补偿/空载基准_V2/a0.py": "63f106b7909fda4844ebdcb54ee04a46193d86cf93f7022ab28c68d62e1bb3fd",
+    "03_摩擦与残差补偿/空载基准_V2/方案原文.docx": "7a7425f25f768322d75d757bca47a7c382cb237e69e75279e30409cd353ff842",
+    "03_摩擦与残差补偿/空载基准_V2/manifest/Z-V2-A0-01/protocol.json": "486284c7dd44f532a242f3173e26faa9b6736526221ec3f8fbbee6a8147c07f3",
+    "03_摩擦与残差补偿/空载基准_V2/results/Z-V2-A0-01/accepted_trials.csv": "209031661a8b30605168b33eabedac7c4591430058429b602f3f878ec64e86a5",
+    "01_位置相关空载电流辨识/models/position_B_primary_v1.json": "e854bcf3816a68e2b3a3952936c7fb1ef970fb2979cdd947c788e3a75e49e195",
+    "02_等效惯性电流辨识/results/d/Z-DP_20261126-095126_343_29884_summary.json": "ec6ed3bc189df8a7c5493ad750d876ed2e3a58389615b6fbab840c495e3e1907",
+    "03_摩擦与残差补偿/manifest/formal_a/Z-AF-20261126-03/models_frozen.json": "e13fab8c4f2cb1ff8d46a2fee3e731042138344fe1f1a81beeb645bdc7912030",
+    "03_摩擦与残差补偿/bin/x64/Release/v2_dev_capture/ZRFrictionCurrent.exe": "73a4bf888ab82605f7d06bb3dbe6139fab2c4706d027a8117afc5fac3cca8903",
+    "03_摩擦与残差补偿/bin/x64/Release/v2_dev_capture/gts.dll": "e06871528fbcb9c94495745adce75cc28e1a200cd2c20dee36f38f04ceb144ed",
+    "03_摩擦与残差补偿/bin/x64/Release/v2_dev_menu/ZRFrictionCurrent.exe": "4caf7b1a8f966aca0dd48156fdb2209caabb1d9dffc81a8c2d5806f104f4a5f7",
+    "03_摩擦与残差补偿/src/v2_dev_capture.cpp": "f15d809800fb3eaa93a2520d12e73aed3ad12b5a6e6d105443416472433ecbdc",
+    "03_摩擦与残差补偿/src/v2_dev_menu.cpp": "b4b6c3089928ddcdba85726558e30414ba30209b8868bf6b79a97a61d166d452",
+    "03_摩擦与残差补偿/src/e_scan.cpp": "9e3e73ef62329a6283f6b673baecacdb692a8a9c26f6f50486b8aa82b4e58cbc",
+    "03_摩擦与残差补偿/ZRFrictionCurrent.vcxproj": "1a4a9b3e1db40622cebfc81f1abc9927862d7f2f94dcb28385c07d08c16a7286",
+    "03_摩擦与残差补偿/scripts/a_formal.py": "0ca7b5942bb2009c1db33128dc6cb27a244f61ad5bf10eb01e6129c5c4e64579",
+    "03_摩擦与残差补偿/scripts/b1_run.py": "44fb6b2007b90cd84f5a79c131833105ee2bd5b2b4768ce84097e629e600a2fb",
+    "03_摩擦与残差补偿/scripts/a0_replay.py": "602c9b7c7d545dd06b0386d54cb8632f5cd5de9cf4c82c847d5d12e7fe6c17b2",
+    "02_等效惯性电流辨识/include/matched_batch.hpp": "9789bdcae5609cca26128058d1727977a629d43c10ea292d5a27de9ef505d338",
+    "02_等效惯性电流辨识/include/matched_motion.hpp": "e4d5f9e41342dd369f4856c0f57dc2a98fc72fbf68f6cf1191d40fcff91875a4",
+    "02_等效惯性电流辨识/include/watch_capture.hpp": "710c264963f8402b1d4b013038a843a1da804460ceeec45975c17d2214aa690d"
+  },
+  "repeat_of": "Z-V2-DEV-01",
+  "round": 2,
+  "parent_protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "repeat_entry": {
+    "python_sha256": "ee19f98e9aa5f97bc81f495e38b9e6c043fabd2fa53ebae06f25ed948ae2aac3",
+    "menu_sha256": "69acc2dc67abcb45406b39f0dadeab7650e0bfcd1264bae7fe917c33f1bf0dde"
+  }
+}
