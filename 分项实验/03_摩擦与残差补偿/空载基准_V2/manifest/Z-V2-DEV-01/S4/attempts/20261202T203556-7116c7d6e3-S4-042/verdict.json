@@ -1,0 +1,49 @@
+{
+  "trial_id": "S4-042",
+  "group": "B",
+  "role": "fit",
+  "session": "S4",
+  "attempt": "20261202T203556-7116c7d6e3-S4-042",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "accepted": true,
+  "actual_session_id": "S4-20261202T202426-f0a86db8",
+  "launch_id": "7801bf05bf9d4e2398804786f7e52c55",
+  "problem": null,
+  "metrics": {
+    "frames": 106831,
+    "event_frames": {
+      "setup_hold_begin": 261,
+      "setup_hold_end": 20578,
+      "approach_before": 20592,
+      "approach_after": 20598,
+      "approach_settled": 26684,
+      "hold_begin": 26686,
+      "hold_end": 106823
+    },
+    "measured_peak_mm_s": 11.2,
+    "hold_span_pulse": 10.0,
+    "pre_hold_span_pulse": 1.0,
+    "arrival_pulse": 10991.0,
+    "flags": [],
+    "preceding_transfer_direction": 0
+  },
+  "history": {
+    "direction": -1,
+    "static_age_s": 5.033093,
+    "source": "previous_trial_same_launch"
+  },
+  "files": {
+    "binding.json": "390f43fcf8da1f8db7f1f7922c09cf437b1818f9703f5100c7766d254c653dd1",
+    "console.txt": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae",
+    "exit.json": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae",
+    "guard.csv": "3cf9c9087dfb4180f0804b7e8ead1b564c63b57a8d8850c8e65f0ab659ef9469",
+    "native.txt": "dcda956f5609d895ac7b3e7d64f5944b6221eb0fad81c159c6bf10a244c7f848",
+    "post-read-retry-1.txt": "f7c8d399506936b35a6f3b14bc58d04f1c7785f51a39f98abccfa64ec4c9a125",
+    "post.txt": "008559bef45b6c1c7c735caaa5439f0b3c471eef5ccdd17f5551416ab7c13ec2",
+    "pre-read-retry-1.txt": "977469002251c8ec8180ee1f5436c36c4980cb27397c99ea018b7a3b578eeb0d",
+    "pre.txt": "7f375578b65a2880b0d38141907cbc7609ee1cada3b777906628f2581fc16ea6",
+    "request.txt": "f256b9c5b26941f1841d423db75b509b90177267cd5e4cd602d2825c6cbb2fbb",
+    "watch.csv": "22d73239f0e0f15063807c5b0526d5f2d75f51aceb981aa5484d7f3bf8a2557c",
+    "watch_batches.csv": "cec72bb20a5f8858396fec9edab1c7f22872f807922082e26f104d32f3cd5e5a"
+  }
+}
