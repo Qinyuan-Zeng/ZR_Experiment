@@ -1,0 +1,9 @@
+{
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "session": "S5",
+  "at": "2026-12-03T09:51:19.179673+08:00",
+  "confirmed_site": true,
+  "actual_session_id": "S5-20261203T093604-e815b6e1",
+  "independent_device_start": "not_verified",
+  "new_planned_session": false
+}
