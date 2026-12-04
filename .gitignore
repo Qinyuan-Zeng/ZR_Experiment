@@ -32,3 +32,6 @@ obj/
 
 # 云盘客户端的临时上传暂存目录（2026-11-30）
 .tmp.driveupload/
+
+# 本地 V3 Python 依赖，入口仍沿用原位置
+/tmp/zr3_python/
