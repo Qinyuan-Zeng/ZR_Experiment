@@ -1,0 +1,2421 @@
+{
+  "id": "Z-V2-BLIND-01",
+  "role": "blind_sealed_D2_E",
+  "protection": {
+    "lo": 0,
+    "hi": 37000,
+    "reserve": 4000,
+    "follow": 500,
+    "stop": 0.99,
+    "response": 50,
+    "transfer_guard": 5,
+    "measurement_guard": 25,
+    "pvt_table": 1
+  },
+  "sessions": {
+    "B1": [
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 14000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-01",
+        "anchor": "start",
+        "id": "B1-001",
+        "session": "B1",
+        "block": 1,
+        "order": 1,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 16000,
+        "speed": 12.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            31.25,
+            21804.6875,
+            -12.5
+          ],
+          [
+            360.9,
+            17684.0625,
+            -12.5
+          ],
+          [
+            384.65,
+            17500,
+            -3
+          ],
+          [
+            880.9,
+            16011.25,
+            -3
+          ],
+          [
+            888.4,
+            16000,
+            0
+          ]
+        ],
+        "low_speed": 3,
+        "soft_distance_pulse": 1500,
+        "ramp_start_pulse": 17684.0625,
+        "switch_pulse": 17500,
+        "condition": "E-D-16000-R-12.5-3-1500",
+        "subset": "dual",
+        "id": "B1-002",
+        "session": "B1",
+        "block": 1,
+        "order": 2,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 16000,
+        "speed": 17.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            43.75,
+            21617.1875,
+            -17.5
+          ],
+          [
+            258.92857142857144,
+            17851.5625,
+            -17.5
+          ],
+          [
+            290.17857142857144,
+            17500,
+            -5
+          ],
+          [
+            583.9285714285714,
+            16031.25,
+            -5
+          ],
+          [
+            596.4285714285714,
+            16000,
+            0
+          ]
+        ],
+        "low_speed": 5,
+        "soft_distance_pulse": 1500,
+        "ramp_start_pulse": 17851.5625,
+        "switch_pulse": 17500,
+        "condition": "E-D-16000-R-17.5-5-1500",
+        "subset": "dual",
+        "id": "B1-003",
+        "session": "B1",
+        "block": 1,
+        "order": 3,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 19500,
+        "speed": 12.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-19500-12.5",
+        "subset": "single",
+        "id": "B1-004",
+        "session": "B1",
+        "block": 1,
+        "order": 4,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 12500,
+        "target": 16500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-03",
+        "id": "B1-005",
+        "session": "B1",
+        "block": 1,
+        "order": 5,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 12500,
+        "target": 16500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-03",
+        "id": "B1-006",
+        "session": "B1",
+        "block": 1,
+        "order": 6,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 18500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            45.0,
+            21595.0,
+            -18
+          ],
+          [
+            62.22222222222222,
+            21285.0,
+            -18
+          ],
+          [
+            97.22222222222223,
+            20900,
+            -4
+          ],
+          [
+            692.2222222222222,
+            18520.0,
+            -4
+          ],
+          [
+            702.2222222222222,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 21285.0,
+        "switch_pulse": 20900,
+        "condition": "D2-08",
+        "id": "B1-007",
+        "session": "B1",
+        "block": 1,
+        "order": 7,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 12000,
+        "speed": 7.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-12000-7.5",
+        "subset": "single",
+        "id": "B1-008",
+        "session": "B1",
+        "block": 1,
+        "order": 8,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 12000,
+        "target": 16000,
+        "speed": 12.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-16000-12.5",
+        "subset": "single",
+        "id": "B1-009",
+        "session": "B1",
+        "block": 1,
+        "order": 9,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            50.0,
+            12500.0,
+            20
+          ],
+          [
+            237.25,
+            16245.0,
+            20
+          ],
+          [
+            272.25,
+            16700,
+            6
+          ],
+          [
+            564.75,
+            18455.0,
+            6
+          ],
+          [
+            579.75,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16245.0,
+        "switch_pulse": 16700,
+        "condition": "D2-07",
+        "id": "B1-010",
+        "session": "B1",
+        "block": 1,
+        "order": 10,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-05",
+        "id": "B1-011",
+        "session": "B1",
+        "block": 1,
+        "order": 11,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 16000,
+        "target": 12000,
+        "speed": 12.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-12000-12.5",
+        "subset": "single",
+        "id": "B1-012",
+        "session": "B1",
+        "block": 1,
+        "order": 12,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 20000,
+        "target": 16000,
+        "speed": 17.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-16000-17.5",
+        "subset": "single",
+        "id": "B1-013",
+        "session": "B1",
+        "block": 1,
+        "order": 13,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 14000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-01",
+        "id": "B1-014",
+        "session": "B1",
+        "block": 1,
+        "order": 14,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-05",
+        "id": "B1-015",
+        "session": "B1",
+        "block": 1,
+        "order": 15,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-06",
+        "id": "B1-016",
+        "session": "B1",
+        "block": 1,
+        "order": 16,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 12000,
+        "target": 16000,
+        "speed": 12.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-16000-12.5",
+        "subset": "single",
+        "id": "B1-017",
+        "session": "B1",
+        "block": 1,
+        "order": 17,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 12000,
+        "target": 16000,
+        "speed": 17.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-16000-17.5",
+        "subset": "single",
+        "id": "B1-018",
+        "session": "B1",
+        "block": 1,
+        "order": 18,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 16000,
+        "speed": 17.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            43.75,
+            10382.8125,
+            17.5
+          ],
+          [
+            224.64285714285714,
+            13548.4375,
+            17.5
+          ],
+          [
+            255.89285714285714,
+            13900,
+            5
+          ],
+          [
+            669.6428571428571,
+            15968.75,
+            5
+          ],
+          [
+            682.1428571428571,
+            16000,
+            0
+          ]
+        ],
+        "low_speed": 5,
+        "soft_distance_pulse": 2100,
+        "ramp_start_pulse": 13548.4375,
+        "switch_pulse": 13900,
+        "condition": "E-D-16000-F-17.5-5-2100",
+        "subset": "dual",
+        "id": "B1-019",
+        "session": "B1",
+        "block": 1,
+        "order": 19,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 15500,
+        "target": 19500,
+        "speed": 17.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-19500-17.5",
+        "subset": "single",
+        "id": "B1-020",
+        "session": "B1",
+        "block": 1,
+        "order": 20,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 15500,
+        "target": 19500,
+        "speed": 7.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-19500-7.5",
+        "subset": "single",
+        "id": "B1-021",
+        "session": "B1",
+        "block": 1,
+        "order": 21,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 15500,
+        "target": 19500,
+        "speed": 12.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-19500-12.5",
+        "subset": "single",
+        "id": "B1-022",
+        "session": "B1",
+        "block": 1,
+        "order": 22,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 14000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-01",
+        "anchor": "end",
+        "id": "B1-023",
+        "session": "B1",
+        "block": 1,
+        "order": 23,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 18000,
+        "target": 14000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-02",
+        "anchor": "start",
+        "id": "B1-024",
+        "session": "B1",
+        "block": 2,
+        "order": 24,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-06",
+        "id": "B1-025",
+        "session": "B1",
+        "block": 2,
+        "order": 25,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 15500,
+        "target": 19500,
+        "speed": 7.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-19500-7.5",
+        "subset": "single",
+        "id": "B1-026",
+        "session": "B1",
+        "block": 2,
+        "order": 26,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 20500,
+        "target": 16500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-04",
+        "id": "B1-027",
+        "session": "B1",
+        "block": 2,
+        "order": 27,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 12000,
+        "speed": 17.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-12000-17.5",
+        "subset": "single",
+        "id": "B1-028",
+        "session": "B1",
+        "block": 2,
+        "order": 28,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 15500,
+        "target": 19500,
+        "speed": 17.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-19500-17.5",
+        "subset": "single",
+        "id": "B1-029",
+        "session": "B1",
+        "block": 2,
+        "order": 29,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 20000,
+        "target": 16000,
+        "speed": 7.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-16000-7.5",
+        "subset": "single",
+        "id": "B1-030",
+        "session": "B1",
+        "block": 2,
+        "order": 30,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 18500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            45.0,
+            21595.0,
+            -18
+          ],
+          [
+            62.22222222222222,
+            21285.0,
+            -18
+          ],
+          [
+            97.22222222222223,
+            20900,
+            -4
+          ],
+          [
+            692.2222222222222,
+            18520.0,
+            -4
+          ],
+          [
+            702.2222222222222,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 21285.0,
+        "switch_pulse": 20900,
+        "condition": "D2-08",
+        "id": "B1-031",
+        "session": "B1",
+        "block": 2,
+        "order": 31,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            50.0,
+            12500.0,
+            20
+          ],
+          [
+            237.25,
+            16245.0,
+            20
+          ],
+          [
+            272.25,
+            16700,
+            6
+          ],
+          [
+            564.75,
+            18455.0,
+            6
+          ],
+          [
+            579.75,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16245.0,
+        "switch_pulse": 16700,
+        "condition": "D2-07",
+        "id": "B1-032",
+        "session": "B1",
+        "block": 2,
+        "order": 32,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 13000,
+        "target": 19500,
+        "speed": 12.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            13000,
+            0
+          ],
+          [
+            31.25,
+            13195.3125,
+            12.5
+          ],
+          [
+            402.5,
+            17835.9375,
+            12.5
+          ],
+          [
+            421.25,
+            18000,
+            5
+          ],
+          [
+            715.0,
+            19468.75,
+            5
+          ],
+          [
+            727.5,
+            19500,
+            0
+          ]
+        ],
+        "low_speed": 5,
+        "soft_distance_pulse": 1500,
+        "ramp_start_pulse": 17835.9375,
+        "switch_pulse": 18000,
+        "condition": "E-D-19500-F-12.5-5-1500",
+        "subset": "dual",
+        "id": "B1-033",
+        "session": "B1",
+        "block": 2,
+        "order": 33,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 12000,
+        "speed": 17.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-12000-17.5",
+        "subset": "single",
+        "id": "B1-034",
+        "session": "B1",
+        "block": 2,
+        "order": 34,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 16000,
+        "speed": 12.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            31.25,
+            10195.3125,
+            12.5
+          ],
+          [
+            360.9,
+            14315.9375,
+            12.5
+          ],
+          [
+            384.65,
+            14500,
+            3
+          ],
+          [
+            880.9,
+            15988.75,
+            3
+          ],
+          [
+            888.4,
+            16000,
+            0
+          ]
+        ],
+        "low_speed": 3,
+        "soft_distance_pulse": 1500,
+        "ramp_start_pulse": 14315.9375,
+        "switch_pulse": 14500,
+        "condition": "E-D-16000-F-12.5-3-1500",
+        "subset": "dual",
+        "id": "B1-035",
+        "session": "B1",
+        "block": 2,
+        "order": 35,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 16000,
+        "speed": 12.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            31.25,
+            10195.3125,
+            12.5
+          ],
+          [
+            312.9,
+            13715.9375,
+            12.5
+          ],
+          [
+            336.65,
+            13900,
+            3
+          ],
+          [
+            1032.9,
+            15988.75,
+            3
+          ],
+          [
+            1040.4,
+            16000,
+            0
+          ]
+        ],
+        "low_speed": 3,
+        "soft_distance_pulse": 2100,
+        "ramp_start_pulse": 13715.9375,
+        "switch_pulse": 13900,
+        "condition": "E-D-16000-F-12.5-3-2100",
+        "subset": "dual",
+        "id": "B1-036",
+        "session": "B1",
+        "block": 2,
+        "order": 36,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 12000,
+        "target": 16000,
+        "speed": 7.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-16000-7.5",
+        "subset": "single",
+        "id": "B1-037",
+        "session": "B1",
+        "block": 2,
+        "order": 37,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 20500,
+        "target": 16500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-04",
+        "id": "B1-038",
+        "session": "B1",
+        "block": 2,
+        "order": 38,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 13000,
+        "target": 19500,
+        "speed": 17.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            13000,
+            0
+          ],
+          [
+            43.75,
+            13382.8125,
+            17.5
+          ],
+          [
+            252.07142857142858,
+            17028.4375,
+            17.5
+          ],
+          [
+            288.32142857142856,
+            17400,
+            3
+          ],
+          [
+            984.5714285714286,
+            19488.75,
+            3
+          ],
+          [
+            992.0714285714286,
+            19500,
+            0
+          ]
+        ],
+        "low_speed": 3,
+        "soft_distance_pulse": 2100,
+        "ramp_start_pulse": 17028.4375,
+        "switch_pulse": 17400,
+        "condition": "E-D-19500-F-17.5-3-2100",
+        "subset": "dual",
+        "id": "B1-039",
+        "session": "B1",
+        "block": 2,
+        "order": 39,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 12000,
+        "speed": 7.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-12000-7.5",
+        "subset": "single",
+        "id": "B1-040",
+        "session": "B1",
+        "block": 2,
+        "order": 40,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 12000,
+        "speed": 12.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-12000-12.5",
+        "subset": "single",
+        "id": "B1-041",
+        "session": "B1",
+        "block": 2,
+        "order": 41,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            50.0,
+            12500.0,
+            20
+          ],
+          [
+            237.25,
+            16245.0,
+            20
+          ],
+          [
+            272.25,
+            16700,
+            6
+          ],
+          [
+            564.75,
+            18455.0,
+            6
+          ],
+          [
+            579.75,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16245.0,
+        "switch_pulse": 16700,
+        "condition": "D2-07",
+        "id": "B1-042",
+        "session": "B1",
+        "block": 2,
+        "order": 42,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 12500,
+        "target": 16500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-03",
+        "id": "B1-043",
+        "session": "B1",
+        "block": 2,
+        "order": 43,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-05",
+        "id": "B1-044",
+        "session": "B1",
+        "block": 2,
+        "order": 44,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 18000,
+        "target": 14000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-02",
+        "anchor": "end",
+        "id": "B1-045",
+        "session": "B1",
+        "block": 2,
+        "order": 45,
+        "role": "blind"
+      }
+    ],
+    "B2": [
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 14000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-01",
+        "anchor": "start",
+        "id": "B2-001",
+        "session": "B2",
+        "block": 1,
+        "order": 1,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 16000,
+        "speed": 12.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            31.25,
+            21804.6875,
+            -12.5
+          ],
+          [
+            362.5,
+            17664.0625,
+            -12.5
+          ],
+          [
+            381.25,
+            17500,
+            -5
+          ],
+          [
+            675.0,
+            16031.25,
+            -5
+          ],
+          [
+            687.5,
+            16000,
+            0
+          ]
+        ],
+        "low_speed": 5,
+        "soft_distance_pulse": 1500,
+        "ramp_start_pulse": 17664.0625,
+        "switch_pulse": 17500,
+        "condition": "E-D-16000-R-12.5-5-1500",
+        "subset": "dual",
+        "id": "B2-002",
+        "session": "B2",
+        "block": 1,
+        "order": 2,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 15500,
+        "target": 19500,
+        "speed": 12.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-19500-12.5",
+        "subset": "single",
+        "id": "B2-003",
+        "session": "B2",
+        "block": 1,
+        "order": 3,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 16000,
+        "speed": 12.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            31.25,
+            10195.3125,
+            12.5
+          ],
+          [
+            314.5,
+            13735.9375,
+            12.5
+          ],
+          [
+            333.25,
+            13900,
+            5
+          ],
+          [
+            747.0,
+            15968.75,
+            5
+          ],
+          [
+            759.5,
+            16000,
+            0
+          ]
+        ],
+        "low_speed": 5,
+        "soft_distance_pulse": 2100,
+        "ramp_start_pulse": 13735.9375,
+        "switch_pulse": 13900,
+        "condition": "E-D-16000-F-12.5-5-2100",
+        "subset": "dual",
+        "id": "B2-004",
+        "session": "B2",
+        "block": 1,
+        "order": 4,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 13000,
+        "target": 19500,
+        "speed": 17.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            13000,
+            0
+          ],
+          [
+            43.75,
+            13382.8125,
+            17.5
+          ],
+          [
+            253.21428571428572,
+            17048.4375,
+            17.5
+          ],
+          [
+            284.4642857142857,
+            17400,
+            5
+          ],
+          [
+            698.2142857142858,
+            19468.75,
+            5
+          ],
+          [
+            710.7142857142858,
+            19500,
+            0
+          ]
+        ],
+        "low_speed": 5,
+        "soft_distance_pulse": 2100,
+        "ramp_start_pulse": 17048.4375,
+        "switch_pulse": 17400,
+        "condition": "E-D-19500-F-17.5-5-2100",
+        "subset": "dual",
+        "id": "B2-005",
+        "session": "B2",
+        "block": 1,
+        "order": 5,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 15500,
+        "target": 19500,
+        "speed": 7.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-19500-7.5",
+        "subset": "single",
+        "id": "B2-006",
+        "session": "B2",
+        "block": 1,
+        "order": 6,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            50.0,
+            12500.0,
+            20
+          ],
+          [
+            237.25,
+            16245.0,
+            20
+          ],
+          [
+            272.25,
+            16700,
+            6
+          ],
+          [
+            564.75,
+            18455.0,
+            6
+          ],
+          [
+            579.75,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16245.0,
+        "switch_pulse": 16700,
+        "condition": "D2-07",
+        "id": "B2-007",
+        "session": "B2",
+        "block": 1,
+        "order": 7,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-06",
+        "id": "B2-008",
+        "session": "B2",
+        "block": 1,
+        "order": 8,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 15500,
+        "target": 19500,
+        "speed": 17.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-19500-17.5",
+        "subset": "single",
+        "id": "B2-009",
+        "session": "B2",
+        "block": 1,
+        "order": 9,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 16000,
+        "target": 12000,
+        "speed": 17.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-12000-17.5",
+        "subset": "single",
+        "id": "B2-010",
+        "session": "B2",
+        "block": 1,
+        "order": 10,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 15500,
+        "target": 19500,
+        "speed": 12.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-19500-12.5",
+        "subset": "single",
+        "id": "B2-011",
+        "session": "B2",
+        "block": 1,
+        "order": 11,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 16000,
+        "speed": 17.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            43.75,
+            10382.8125,
+            17.5
+          ],
+          [
+            258.92857142857144,
+            14148.4375,
+            17.5
+          ],
+          [
+            290.17857142857144,
+            14500,
+            5
+          ],
+          [
+            583.9285714285714,
+            15968.75,
+            5
+          ],
+          [
+            596.4285714285714,
+            16000,
+            0
+          ]
+        ],
+        "low_speed": 5,
+        "soft_distance_pulse": 1500,
+        "ramp_start_pulse": 14148.4375,
+        "switch_pulse": 14500,
+        "condition": "E-D-16000-F-17.5-5-1500",
+        "subset": "dual",
+        "id": "B2-012",
+        "session": "B2",
+        "block": 1,
+        "order": 12,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 19500,
+        "speed": 17.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-19500-17.5",
+        "subset": "single",
+        "id": "B2-013",
+        "session": "B2",
+        "block": 1,
+        "order": 13,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 18500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            45.0,
+            21595.0,
+            -18
+          ],
+          [
+            62.22222222222222,
+            21285.0,
+            -18
+          ],
+          [
+            97.22222222222223,
+            20900,
+            -4
+          ],
+          [
+            692.2222222222222,
+            18520.0,
+            -4
+          ],
+          [
+            702.2222222222222,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 21285.0,
+        "switch_pulse": 20900,
+        "condition": "D2-08",
+        "id": "B2-014",
+        "session": "B2",
+        "block": 1,
+        "order": 14,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 12000,
+        "speed": 12.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-12000-12.5",
+        "subset": "single",
+        "id": "B2-015",
+        "session": "B2",
+        "block": 1,
+        "order": 15,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-05",
+        "id": "B2-016",
+        "session": "B2",
+        "block": 1,
+        "order": 16,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 18500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            45.0,
+            21595.0,
+            -18
+          ],
+          [
+            62.22222222222222,
+            21285.0,
+            -18
+          ],
+          [
+            97.22222222222223,
+            20900,
+            -4
+          ],
+          [
+            692.2222222222222,
+            18520.0,
+            -4
+          ],
+          [
+            702.2222222222222,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 21285.0,
+        "switch_pulse": 20900,
+        "condition": "D2-08",
+        "id": "B2-017",
+        "session": "B2",
+        "block": 1,
+        "order": 17,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 18000,
+        "target": 14000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-02",
+        "id": "B2-018",
+        "session": "B2",
+        "block": 1,
+        "order": 18,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 10000,
+        "target": 16000,
+        "speed": 17.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            10000,
+            0
+          ],
+          [
+            43.75,
+            10382.8125,
+            17.5
+          ],
+          [
+            223.5,
+            13528.4375,
+            17.5
+          ],
+          [
+            259.75,
+            13900,
+            3
+          ],
+          [
+            956.0,
+            15988.75,
+            3
+          ],
+          [
+            963.5,
+            16000,
+            0
+          ]
+        ],
+        "low_speed": 3,
+        "soft_distance_pulse": 2100,
+        "ramp_start_pulse": 13528.4375,
+        "switch_pulse": 13900,
+        "condition": "E-D-16000-F-17.5-3-2100",
+        "subset": "dual",
+        "id": "B2-019",
+        "session": "B2",
+        "block": 1,
+        "order": 19,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 12500,
+        "target": 16500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-03",
+        "id": "B2-020",
+        "session": "B2",
+        "block": 1,
+        "order": 20,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 18500,
+        "speed": 18,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            45.0,
+            21595.0,
+            -18
+          ],
+          [
+            62.22222222222222,
+            21285.0,
+            -18
+          ],
+          [
+            97.22222222222223,
+            20900,
+            -4
+          ],
+          [
+            692.2222222222222,
+            18520.0,
+            -4
+          ],
+          [
+            702.2222222222222,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 4,
+        "soft_distance_pulse": 2400,
+        "ramp_start_pulse": 21285.0,
+        "switch_pulse": 20900,
+        "condition": "D2-08",
+        "id": "B2-021",
+        "session": "B2",
+        "block": 1,
+        "order": 21,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 12000,
+        "target": 16000,
+        "speed": 12.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-16000-12.5",
+        "subset": "single",
+        "id": "B2-022",
+        "session": "B2",
+        "block": 1,
+        "order": 22,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 14000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-01",
+        "anchor": "end",
+        "id": "B2-023",
+        "session": "B2",
+        "block": 1,
+        "order": 23,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 18000,
+        "target": 14000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-02",
+        "anchor": "start",
+        "id": "B2-024",
+        "session": "B2",
+        "block": 2,
+        "order": 24,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 12000,
+        "target": 16000,
+        "speed": 7.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-16000-7.5",
+        "subset": "single",
+        "id": "B2-025",
+        "session": "B2",
+        "block": 2,
+        "order": 25,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 19500,
+        "speed": 7.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-19500-7.5",
+        "subset": "single",
+        "id": "B2-026",
+        "session": "B2",
+        "block": 2,
+        "order": 26,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 20500,
+        "target": 16500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-04",
+        "id": "B2-027",
+        "session": "B2",
+        "block": 2,
+        "order": 27,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-06",
+        "id": "B2-028",
+        "session": "B2",
+        "block": 2,
+        "order": 28,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 12000,
+        "speed": 12.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-12000-12.5",
+        "subset": "single",
+        "id": "B2-029",
+        "session": "B2",
+        "block": 2,
+        "order": 29,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 12500,
+        "target": 16500,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-03",
+        "id": "B2-030",
+        "session": "B2",
+        "block": 2,
+        "order": 30,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 20000,
+        "target": 16000,
+        "speed": 12.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-16000-12.5",
+        "subset": "single",
+        "id": "B2-031",
+        "session": "B2",
+        "block": 2,
+        "order": 31,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 22000,
+        "target": 20000,
+        "speed": 5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-06",
+        "id": "B2-032",
+        "session": "B2",
+        "block": 2,
+        "order": 32,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 12000,
+        "target": 16000,
+        "speed": 7.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-16000-7.5",
+        "subset": "single",
+        "id": "B2-033",
+        "session": "B2",
+        "block": 2,
+        "order": 33,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 20500,
+        "target": 16500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-04",
+        "id": "B2-034",
+        "session": "B2",
+        "block": 2,
+        "order": 34,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "PVT",
+        "start": 12000,
+        "target": 18500,
+        "speed": 20,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            12000,
+            0
+          ],
+          [
+            50.0,
+            12500.0,
+            20
+          ],
+          [
+            237.25,
+            16245.0,
+            20
+          ],
+          [
+            272.25,
+            16700,
+            6
+          ],
+          [
+            564.75,
+            18455.0,
+            6
+          ],
+          [
+            579.75,
+            18500,
+            0
+          ]
+        ],
+        "low_speed": 6,
+        "soft_distance_pulse": 1800,
+        "ramp_start_pulse": 16245.0,
+        "switch_pulse": 16700,
+        "condition": "D2-07",
+        "id": "B2-035",
+        "session": "B2",
+        "block": 2,
+        "order": 35,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 12000,
+        "target": 16000,
+        "speed": 17.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-16000-17.5",
+        "subset": "single",
+        "id": "B2-036",
+        "session": "B2",
+        "block": 2,
+        "order": 36,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 14500,
+        "target": 18500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-05",
+        "id": "B2-037",
+        "session": "B2",
+        "block": 2,
+        "order": 37,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 20500,
+        "target": 16500,
+        "speed": 20,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-04",
+        "id": "B2-038",
+        "session": "B2",
+        "block": 2,
+        "order": 38,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 12000,
+        "target": 16000,
+        "speed": 17.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-16000-17.5",
+        "subset": "single",
+        "id": "B2-039",
+        "session": "B2",
+        "block": 2,
+        "order": 39,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 22000,
+        "target": 16000,
+        "speed": 17.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            22000,
+            0
+          ],
+          [
+            43.75,
+            21617.1875,
+            -17.5
+          ],
+          [
+            223.5,
+            18471.5625,
+            -17.5
+          ],
+          [
+            259.75,
+            18100,
+            -3
+          ],
+          [
+            956.0,
+            16011.25,
+            -3
+          ],
+          [
+            963.5,
+            16000,
+            0
+          ]
+        ],
+        "low_speed": 3,
+        "soft_distance_pulse": 2100,
+        "ramp_start_pulse": 18471.5625,
+        "switch_pulse": 18100,
+        "condition": "E-D-16000-R-17.5-3-2100",
+        "subset": "dual",
+        "id": "B2-040",
+        "session": "B2",
+        "block": 2,
+        "order": 40,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 12000,
+        "speed": 17.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-12000-17.5",
+        "subset": "single",
+        "id": "B2-041",
+        "session": "B2",
+        "block": 2,
+        "order": 41,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 10000,
+        "target": 12000,
+        "speed": 7.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-12000-7.5",
+        "subset": "single",
+        "id": "B2-042",
+        "session": "B2",
+        "block": 2,
+        "order": 42,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "TRAP",
+        "start": 16000,
+        "target": 12000,
+        "speed": 7.5,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "E-S-12000-7.5",
+        "subset": "single",
+        "id": "B2-043",
+        "session": "B2",
+        "block": 2,
+        "order": 43,
+        "role": "blind"
+      },
+      {
+        "group": "E",
+        "backend": "PVT",
+        "start": 13000,
+        "target": 19500,
+        "speed": 12.5,
+        "acc": 400,
+        "hold_ms": 4000,
+        "shape": "dual_speed",
+        "knots": [
+          [
+            0,
+            13000,
+            0
+          ],
+          [
+            31.25,
+            13195.3125,
+            12.5
+          ],
+          [
+            400.9,
+            17815.9375,
+            12.5
+          ],
+          [
+            424.65,
+            18000,
+            3
+          ],
+          [
+            920.9,
+            19488.75,
+            3
+          ],
+          [
+            928.4,
+            19500,
+            0
+          ]
+        ],
+        "low_speed": 3,
+        "soft_distance_pulse": 1500,
+        "ramp_start_pulse": 17815.9375,
+        "switch_pulse": 18000,
+        "condition": "E-D-19500-F-12.5-3-1500",
+        "subset": "dual",
+        "id": "B2-044",
+        "session": "B2",
+        "block": 2,
+        "order": 44,
+        "role": "blind"
+      },
+      {
+        "group": "D2",
+        "backend": "TRAP",
+        "start": 18000,
+        "target": 14000,
+        "speed": 15,
+        "acc": 600,
+        "hold_ms": 4000,
+        "knots": [],
+        "condition": "D2-02",
+        "anchor": "end",
+        "id": "B2-045",
+        "session": "B2",
+        "block": 2,
+        "order": 45,
+        "role": "blind"
+      }
+    ]
+  },
+  "between_blocks_s": 120,
+  "setup_hold_ms": 1000,
+  "watch_us": 50,
+  "grid_ms": 5,
+  "units": {
+    "pulse_per_mm": 1000,
+    "raw_mA": 1.2
+  },
+  "files": {
+    "03_摩擦与残差补偿/空载基准_V2/dev_capture.py": "6bb6d1f23a304d184af545651c4ed40e664a5d735c5a2f3516b39aa2d5d91187",
+    "03_摩擦与残差补偿/空载基准_V2/dev_plan.py": "c188d8230322fe35e08842a6f4f019051241c837f3ae2f211e78fe7631bb0eef",
+    "03_摩擦与残差补偿/空载基准_V2/a0_menu.py": "a89e6f1dea52ccccffd711b86e783444c1976a908a9eddd56c07fea516c09d60",
+    "03_摩擦与残差补偿/空载基准_V2/a0.py": "63f106b7909fda4844ebdcb54ee04a46193d86cf93f7022ab28c68d62e1bb3fd",
+    "03_摩擦与残差补偿/空载基准_V2/方案原文.docx": "7a7425f25f768322d75d757bca47a7c382cb237e69e75279e30409cd353ff842",
+    "03_摩擦与残差补偿/空载基准_V2/manifest/Z-V2-A0-01/protocol.json": "486284c7dd44f532a242f3173e26faa9b6736526221ec3f8fbbee6a8147c07f3",
+    "03_摩擦与残差补偿/空载基准_V2/results/Z-V2-A0-01/accepted_trials.csv": "209031661a8b30605168b33eabedac7c4591430058429b602f3f878ec64e86a5",
+    "01_位置相关空载电流辨识/models/position_B_primary_v1.json": "e854bcf3816a68e2b3a3952936c7fb1ef970fb2979cdd947c788e3a75e49e195",
+    "02_等效惯性电流辨识/results/d/Z-DP_20261126-095126_343_29884_summary.json": "ec6ed3bc189df8a7c5493ad750d876ed2e3a58389615b6fbab840c495e3e1907",
+    "03_摩擦与残差补偿/manifest/formal_a/Z-AF-20261126-03/models_frozen.json": "e13fab8c4f2cb1ff8d46a2fee3e731042138344fe1f1a81beeb645bdc7912030",
+    "03_摩擦与残差补偿/bin/x64/Release/v2_dev_capture/ZRFrictionCurrent.exe": "73a4bf888ab82605f7d06bb3dbe6139fab2c4706d027a8117afc5fac3cca8903",
+    "03_摩擦与残差补偿/bin/x64/Release/v2_dev_capture/gts.dll": "e06871528fbcb9c94495745adce75cc28e1a200cd2c20dee36f38f04ceb144ed",
+    "03_摩擦与残差补偿/bin/x64/Release/v2_dev_menu/ZRFrictionCurrent.exe": "4caf7b1a8f966aca0dd48156fdb2209caabb1d9dffc81a8c2d5806f104f4a5f7",
+    "03_摩擦与残差补偿/src/v2_dev_capture.cpp": "f15d809800fb3eaa93a2520d12e73aed3ad12b5a6e6d105443416472433ecbdc",
+    "03_摩擦与残差补偿/src/v2_dev_menu.cpp": "b4b6c3089928ddcdba85726558e30414ba30209b8868bf6b79a97a61d166d452",
+    "03_摩擦与残差补偿/src/e_scan.cpp": "9e3e73ef62329a6283f6b673baecacdb692a8a9c26f6f50486b8aa82b4e58cbc",
+    "03_摩擦与残差补偿/ZRFrictionCurrent.vcxproj": "1a4a9b3e1db40622cebfc81f1abc9927862d7f2f94dcb28385c07d08c16a7286",
+    "03_摩擦与残差补偿/scripts/a_formal.py": "0ca7b5942bb2009c1db33128dc6cb27a244f61ad5bf10eb01e6129c5c4e64579",
+    "03_摩擦与残差补偿/scripts/b1_run.py": "44fb6b2007b90cd84f5a79c131833105ee2bd5b2b4768ce84097e629e600a2fb",
+    "03_摩擦与残差补偿/scripts/a0_replay.py": "602c9b7c7d545dd06b0386d54cb8632f5cd5de9cf4c82c847d5d12e7fe6c17b2",
+    "02_等效惯性电流辨识/include/matched_batch.hpp": "9789bdcae5609cca26128058d1727977a629d43c10ea292d5a27de9ef505d338",
+    "02_等效惯性电流辨识/include/matched_motion.hpp": "e4d5f9e41342dd369f4856c0f57dc2a98fc72fbf68f6cf1191d40fcff91875a4",
+    "02_等效惯性电流辨识/include/watch_capture.hpp": "710c264963f8402b1d4b013038a843a1da804460ceeec45975c17d2214aa690d",
+    "03_摩擦与残差补偿/空载基准_V2/blind_capture.py": "63c28b89cacde32f92292c39e99d86b1fc16ca287f760d5c5237eededf4e72de",
+    "03_摩擦与残差补偿/空载基准_V2/blind_plan.py": "772f02f1b1e678745394fe21b3ba03e9092dde956f44bf2d08d51ad66dab42d1",
+    "03_摩擦与残差补偿/bin/x64/Release/v2_blind_menu/ZRFrictionCurrent.exe": "c9800be58b0e830d2367d3be471eeffdb92889f9479bf32aa0d10d687d124a8c",
+    "03_摩擦与残差补偿/src/v2_blind_menu.cpp": "cdc3692507c3f52e8d3f80f0111b5dcd815f135f87f5b31f086720eb1da0a8d0"
+  },
+  "seal_sha256": "0b222aabb847e384e6cb6eb0253cda73889dce1b1e12ec553c3185b6998c8587"
+}

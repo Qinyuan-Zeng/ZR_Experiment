@@ -1,0 +1,6 @@
+column,type,host_begin_us,host_end_us,count,rc,capacity
+1,1201,3000718,3248987,60005,0,unavailable
+2,30000,3249473,3499362,60005,0,unavailable
+3,61201,3499699,3744505,60005,0,unavailable
+4,6000,3744829,3996215,60005,0,unavailable
+5,6001,3996544,4243922,60005,0,unavailable
