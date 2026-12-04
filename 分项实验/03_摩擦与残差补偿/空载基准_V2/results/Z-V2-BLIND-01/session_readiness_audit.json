@@ -1,0 +1,217 @@
+{
+  "independent_device_start": "not_verified",
+  "reason": "PCIe 卡时钟连续递增；B1/B2 存在独立的时间戳就绪记录；无控制卡重新上电证据。",
+  "card_calibration_gap_s": 2706.483,
+  "high_precision_gap_s": 2707.1446,
+  "host_B1_last_hold_end_to_B2_first_setup_hold_s": 2701.969608,
+  "session_start_gap_s": 3401.19955,
+  "sessions": {
+    "B1": {
+      "identity": {
+        "actual_session_id": "B1-20261203T143731-c588dc93",
+        "planned_session": "B1",
+        "protocol_sha256": "2190291e92b2d5563caf6f45b51f9c812b26ec97ebd3db8fc420f0ce8023622d",
+        "created_at": "2026-12-03T14:37:31.690623+08:00"
+      },
+      "accepted": 45,
+      "attempts": 46,
+      "launches": {
+        "e1c3ee6187f04df2ad55d29bdd7695ce": [
+          "B1-001",
+          "B1-002",
+          "B1-003",
+          "B1-004",
+          "B1-005",
+          "B1-006",
+          "B1-007",
+          "B1-008",
+          "B1-009",
+          "B1-010",
+          "B1-011",
+          "B1-012",
+          "B1-013",
+          "B1-014",
+          "B1-015",
+          "B1-016",
+          "B1-017",
+          "B1-018",
+          "B1-019",
+          "B1-020",
+          "B1-021",
+          "B1-022",
+          "B1-023",
+          "B1-024",
+          "B1-025",
+          "B1-026",
+          "B1-027",
+          "B1-028",
+          "B1-029",
+          "B1-030",
+          "B1-031",
+          "B1-032",
+          "B1-033",
+          "B1-034",
+          "B1-035",
+          "B1-036",
+          "B1-037",
+          "B1-038",
+          "B1-039",
+          "B1-040",
+          "B1-041",
+          "B1-042",
+          "B1-043",
+          "B1-044"
+        ],
+        "95bc71be7faf48f4a010789ca9b2694b": [
+          "B1-045"
+        ]
+      },
+      "omitted_attempts": [
+        {
+          "attempt": "20261203T144828-0300b6deaf-B1-045",
+          "post_reason": "not_idle_or_not_aligned",
+          "position_pulse": "14000",
+          "feedback_speed_pulse_s": "-20000",
+          "planned_speed_pulse_s": "0",
+          "watch_contiguous": "1",
+          "exit_code": 0
+        }
+      ],
+      "first": {
+        "attempt": "20261203T143731-5866585bb6-B1-001",
+        "trial": "B1-001",
+        "binding_at": "2026-12-03T14:37:31.697218+08:00",
+        "clock_ms": 4232481471,
+        "clock_tick": 3044945627,
+        "hold_end_host_us": 1394063855180,
+        "setup_hold_begin_host_us": 1394057982236,
+        "pre_position_pulse": 5500.0,
+        "post_position_pulse": 14000.0,
+        "sha256": {
+          "pre.txt": "ccd2c5845478065977ace6f2d305acff1d75f365d10e26425b405c9c167e3f7c",
+          "post.txt": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3",
+          "native.txt": "6eb0a374f4b49cc1af326c43fd426fd9c1f4ed704c382ca6101f3771c92554dc"
+        }
+      },
+      "last": {
+        "attempt": "20261203T144905-640535b760-B1-045",
+        "trial": "B1-045",
+        "binding_at": "2026-12-03T14:49:05.713456+08:00",
+        "clock_ms": 4233175308,
+        "clock_tick": 3058825750,
+        "hold_end_host_us": 1394757215977,
+        "setup_hold_begin_host_us": 1394751771216,
+        "pre_position_pulse": 14000.0,
+        "post_position_pulse": 14000.0,
+        "sha256": {
+          "pre.txt": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3",
+          "post.txt": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3",
+          "native.txt": "3c8bdf88210f74f13712ee1ba7c54d2a4ca3ab4085f04b0691708c1fbd90ddc5"
+        }
+      },
+      "native_frames": 5129030,
+      "hold_quality_flag_trials": [
+        "B1-011",
+        "B1-020"
+      ]
+    },
+    "B2": {
+      "identity": {
+        "actual_session_id": "B2-20261203T153412-0468aa88",
+        "planned_session": "B2",
+        "protocol_sha256": "2190291e92b2d5563caf6f45b51f9c812b26ec97ebd3db8fc420f0ce8023622d",
+        "created_at": "2026-12-03T15:34:12.890173+08:00"
+      },
+      "accepted": 45,
+      "attempts": 45,
+      "launches": {
+        "308fbb9d5b86484894229bfa771a6d1c": [
+          "B2-001",
+          "B2-002",
+          "B2-003",
+          "B2-004",
+          "B2-005",
+          "B2-006",
+          "B2-007",
+          "B2-008",
+          "B2-009",
+          "B2-010",
+          "B2-011",
+          "B2-012",
+          "B2-013",
+          "B2-014",
+          "B2-015",
+          "B2-016",
+          "B2-017",
+          "B2-018",
+          "B2-019",
+          "B2-020",
+          "B2-021",
+          "B2-022",
+          "B2-023",
+          "B2-024",
+          "B2-025",
+          "B2-026",
+          "B2-027",
+          "B2-028",
+          "B2-029",
+          "B2-030",
+          "B2-031",
+          "B2-032",
+          "B2-033",
+          "B2-034",
+          "B2-035",
+          "B2-036",
+          "B2-037",
+          "B2-038",
+          "B2-039",
+          "B2-040",
+          "B2-041",
+          "B2-042",
+          "B2-043",
+          "B2-044",
+          "B2-045"
+        ]
+      },
+      "omitted_attempts": [],
+      "first": {
+        "attempt": "20261203T153412-4ed91ce026-B2-001",
+        "trial": "B2-001",
+        "binding_at": "2026-12-03T15:34:12.897176+08:00",
+        "clock_ms": 4235881791,
+        "clock_tick": 3112968642,
+        "hold_end_host_us": 1397465058972,
+        "setup_hold_begin_host_us": 1397459185585,
+        "pre_position_pulse": 5500.0,
+        "post_position_pulse": 14000.0,
+        "sha256": {
+          "pre.txt": "ccd2c5845478065977ace6f2d305acff1d75f365d10e26425b405c9c167e3f7c",
+          "post.txt": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3",
+          "native.txt": "7e934f43d3e1ed3b63706f40e72908a79b65e7168a8ba8b19914f925a93d7c03"
+        }
+      },
+      "last": {
+        "attempt": "20261203T154504-799cc08d08-B2-045",
+        "trial": "B2-045",
+        "binding_at": "2026-12-03T15:45:04.987529+08:00",
+        "clock_ms": 4236533707,
+        "clock_tick": 3126010142,
+        "hold_end_host_us": 1398115098280,
+        "setup_hold_begin_host_us": 1398109744330,
+        "pre_position_pulse": 19500.0,
+        "post_position_pulse": 14000.0,
+        "sha256": {
+          "pre.txt": "aa52f77d939cbc55979ba189d965e6e466bcd757edf11f1b03066298abf89e19",
+          "post.txt": "d92ed5788ad3b0d5e6f31a5a976dc9b37a1c490436738dccad2c326da48b2cc3",
+          "native.txt": "ad07cc513e2b41d871760583cea177c8c78b61e5265d4c7d63c7f93ad2757a8e"
+        }
+      },
+      "native_frames": 5115267,
+      "hold_quality_flag_trials": [
+        "B2-015",
+        "B2-024",
+        "B2-026"
+      ]
+    }
+  }
+}
