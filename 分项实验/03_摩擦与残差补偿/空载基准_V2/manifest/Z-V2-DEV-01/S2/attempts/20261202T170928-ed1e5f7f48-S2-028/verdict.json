@@ -1,0 +1,49 @@
+{
+  "trial_id": "S2-028",
+  "group": "A",
+  "role": "fit",
+  "session": "S2",
+  "attempt": "20261202T170928-ed1e5f7f48-S2-028",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "accepted": true,
+  "actual_session_id": "S2-20261202T170413-fe46301c",
+  "launch_id": "c3ce4218fc7d451b9bd8dc0d34a99599",
+  "problem": null,
+  "metrics": {
+    "frames": 60032,
+    "event_frames": {
+      "setup_hold_begin": 265,
+      "setup_hold_end": 20347,
+      "approach_before": 20357,
+      "approach_after": 20362,
+      "approach_settled": 39979,
+      "hold_begin": 39981,
+      "hold_end": 60027
+    },
+    "measured_peak_mm_s": 15.6,
+    "hold_span_pulse": 9.0,
+    "pre_hold_span_pulse": 1.0,
+    "arrival_pulse": 21991.0,
+    "flags": [],
+    "preceding_transfer_direction": 0
+  },
+  "history": {
+    "direction": -1,
+    "static_age_s": 4.776678,
+    "source": "previous_trial_same_launch"
+  },
+  "files": {
+    "binding.json": "00db976d9626d78eaaa7299d7b239376eb8198093dca5371e146436b91223497",
+    "console.txt": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae",
+    "exit.json": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae",
+    "guard.csv": "240612a5c88e3e57c4181fde9b7c1f320242cb011471cdeb7040e1f2fec62af5",
+    "native.txt": "10a1032c2d88886c22eb1fed41db90f2c500b1bb17bcedc49f4ab9efeb3d50c1",
+    "post-read-retry-1.txt": "9b5fb3107ce1e579d1423c8c37e1379ee65697486f12542c85c21fbf2f259aa6",
+    "post.txt": "efd31244df1bbd4d1cda3daad0b1e0b5aa77108a2500743fa889676b27a281be",
+    "pre-read-retry-1.txt": "d4cdc59c61882d574c804a84556ba5ae59f9c0c406314de929793cdb0ae0d1b2",
+    "pre.txt": "7f375578b65a2880b0d38141907cbc7609ee1cada3b777906628f2581fc16ea6",
+    "request.txt": "deb50d34165f3c685baa04a170e733de9ab882a5bafe1ceda0391674d73a390d",
+    "watch.csv": "d6368ff02a8bd86cbddf1d60c38ed227ef50f0e33c142a37d2045b3442427f40",
+    "watch_batches.csv": "1b484f234e88e2470632266f06eedb84808ebd7e6fdd820acab5511c96fb5117"
+  }
+}

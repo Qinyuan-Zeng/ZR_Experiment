@@ -1,0 +1,51 @@
+{
+  "trial_id": "S2-016",
+  "group": "B",
+  "role": "fit",
+  "session": "S2",
+  "attempt": "20261202T170704-7e5661795f-S2-016",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "accepted": true,
+  "actual_session_id": "S2-20261202T170413-fe46301c",
+  "launch_id": "c3ce4218fc7d451b9bd8dc0d34a99599",
+  "problem": null,
+  "metrics": {
+    "frames": 108361,
+    "event_frames": {
+      "setup_hold_begin": 287,
+      "setup_hold_end": 20349,
+      "approach_before": 20358,
+      "approach_after": 20365,
+      "approach_settled": 28155,
+      "hold_begin": 28157,
+      "hold_end": 108356
+    },
+    "measured_peak_mm_s": 20.8,
+    "hold_span_pulse": 10.0,
+    "pre_hold_span_pulse": 1.0,
+    "arrival_pulse": 12991.0,
+    "flags": [
+      "has_samples_outside_position_domain",
+      "has_samples_above_nominal_speed_domain"
+    ],
+    "preceding_transfer_direction": -1
+  },
+  "history": {
+    "direction": -1,
+    "static_age_s": 1.176443,
+    "source": "this_transfer"
+  },
+  "files": {
+    "binding.json": "ef126490b10f581e44efc94efa554cf60ed528ccdf414f9a73543fae07d6d816",
+    "console.txt": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae",
+    "exit.json": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae",
+    "guard.csv": "504deaeea71c4287e1d9363b2371056f1daa3984aaceb142bcf8d4f355cfff97",
+    "native.txt": "b211435dfdd9524af68584006335bd803a836dc28cf73458216f02cd44f88689",
+    "post-read-retry-1.txt": "31805c6686461e7dc2c1126f0221e17e266c0074dbe09054550771df0332a5c1",
+    "post.txt": "7314c5d7652d9f28f418b72c246ad8470f726dc08bf5b43db4260ce2a013fe4e",
+    "pre.txt": "76c4bfc33b0ada0b081384aedc7e08ad059ffeb42b392a1987926eee43ddc17b",
+    "request.txt": "4c8dd89c5d2a1c84a80ce57fe0a41c081ce21c1b00841e494b0271f57692da8d",
+    "watch.csv": "9ecc1a6715946121de04d188b540e811ad60acbf190c1d1e9d90aa89d1643d9a",
+    "watch_batches.csv": "dc5ecdfd9436e5f3c0878b4f20140c86b77953e27dd63e0adb9d8c76ec1d33e4"
+  }
+}
