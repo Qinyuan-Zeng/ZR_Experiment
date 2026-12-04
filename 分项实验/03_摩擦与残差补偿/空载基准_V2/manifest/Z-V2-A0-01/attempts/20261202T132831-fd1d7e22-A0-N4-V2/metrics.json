@@ -1,0 +1,9 @@
+{
+  "noise_p95_mm_s": 0.0,
+  "noise_max_mm_s": 0.0,
+  "longest_eligible_points": 73,
+  "first_speed_band_distance_mm": 0.029,
+  "last_speed_band_to_target_mm": 0.008,
+  "cruise_current_raw": 419.0,
+  "passed": true
+}

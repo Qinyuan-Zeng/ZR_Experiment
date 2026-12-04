@@ -1,0 +1,49 @@
+{
+  "status": "readiness_audit_only",
+  "inputs": [
+    {
+      "path": "分项实验/03_摩擦与残差补偿/空载基准_V2/方案原文.docx",
+      "sha256": "7a7425f25f768322d75d757bca47a7c382cb237e69e75279e30409cd353ff842"
+    },
+    {
+      "path": "分项实验/03_摩擦与残差补偿/空载基准_V2/v2_inference.py",
+      "sha256": "fc3e91931035983e72eddf9ae264d679f8a4b2e5ec6c5828f48173dc25ea19e7"
+    },
+    {
+      "path": "分项实验/03_摩擦与残差补偿/空载基准_V2/check_s1_readiness.py",
+      "sha256": "163caf143e4fa97f9d90bf89fc83127d7be6ef7cc2f1f4427588d58022e8b092"
+    },
+    {
+      "path": "分项实验/03_摩擦与残差补偿/空载基准_V2/manifest/Z-V2-A0-01/protocol.json",
+      "sha256": "486284c7dd44f532a242f3173e26faa9b6736526221ec3f8fbbee6a8147c07f3"
+    },
+    {
+      "path": "分项实验/03_摩擦与残差补偿/空载基准_V2/results/Z-V2-A0-01/accepted_trials.csv",
+      "sha256": "209031661a8b30605168b33eabedac7c4591430058429b602f3f878ec64e86a5"
+    },
+    {
+      "path": "分项实验\\03_摩擦与残差补偿/D-EXT/manifest/Z-D-EXT-01/protocol.json",
+      "sha256": "7302d238e950b2f2053b7b3d638e8dfbff74ce2644e7bc5d248e0542dd72e8d5"
+    },
+    {
+      "path": "分项实验\\03_摩擦与残差补偿/APP-02/manifest/Z-APP-02/protocol.json",
+      "sha256": "2ce4e3992946f236b5007481bb31e17a123c7998acf1499b29afa7d5be6acacd"
+    },
+    {
+      "path": "分项实验\\03_摩擦与残差补偿/APP-02/manifest/Z-APP-02/S1-score-complete.json",
+      "sha256": "da075f47a44dac5f0e82a61ecc5c5da6a414790249abec810b1600d96a010472"
+    },
+    {
+      "path": "分项实验/01_位置相关空载电流辨识/models/position_B_primary_v1.json",
+      "sha256": "e854bcf3816a68e2b3a3952936c7fb1ef970fb2979cdd947c788e3a75e49e195"
+    },
+    {
+      "path": "分项实验/02_等效惯性电流辨识/results/d/Z-DP_20261126-095126_343_29884_summary.json",
+      "sha256": "ec6ed3bc189df8a7c5493ad750d876ed2e3a58389615b6fbab840c495e3e1907"
+    },
+    {
+      "path": "分项实验\\03_摩擦与残差补偿/manifest/formal_a/Z-AF-20261126-03/models_frozen.json",
+      "sha256": "e13fab8c4f2cb1ff8d46a2fee3e731042138344fe1f1a81beeb645bdc7912030"
+    }
+  ]
+}

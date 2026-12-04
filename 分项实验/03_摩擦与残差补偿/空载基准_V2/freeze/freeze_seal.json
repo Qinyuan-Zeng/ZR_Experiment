@@ -1,0 +1,15 @@
+{
+  "status": "frozen",
+  "sealed_at": "2026-12-03T14:32:29.966049+08:00",
+  "note": "2026-12-03 用户确认按方案 A 正式冻结 C0_base_clamped（口径 A 为主口径、口径 B 为敏感性对照），放行 Z-V2-BLIND-01 盲测采集",
+  "files": {
+    "03_摩擦与残差补偿/空载基准_V2/blind_capture.py": "63c28b89cacde32f92292c39e99d86b1fc16ca287f760d5c5237eededf4e72de",
+    "03_摩擦与残差补偿/空载基准_V2/blind_plan.py": "772f02f1b1e678745394fe21b3ba03e9092dde956f44bf2d08d51ad66dab42d1",
+    "03_摩擦与残差补偿/空载基准_V2/冻结前定型_Z-V2-DEV/prefreeze_replay.py": "7f77dbe38e54a3a03c66450e4fa651f1f682e7cc66504857dffa53ba84d8531f",
+    "03_摩擦与残差补偿/空载基准_V2/冻结前定型_Z-V2-DEV/release/Z-V2-BLIND-01_冻结评分标准_20261203.json": "5be8f83013ca6674e220e3e6008171a0304a12795c1c0e93d762d586b284764b",
+    "03_摩擦与残差补偿/空载基准_V2/冻结前定型_Z-V2-DEV/release/Z-V2-MODEL-01_frozen_model.json": "38724712ab5fbf289bf3082c33d92ba7436bbfeaa2deacc9e829fe4c7af8c954",
+    "03_摩擦与残差补偿/空载基准_V2/冻结前定型_Z-V2-DEV/release/evaluate_blind_once.py": "803323c96ae00db5af83991c24565581329efc19885292c9d9a4ab68213761f6",
+    "03_摩擦与残差补偿/空载基准_V2/冻结前定型_Z-V2-DEV/release/v2_frozen_inference.py": "7ad64dbda0f6e8af10f648da98fa28d854f3c238f2ae9071249a24a9dd5d5f70"
+  },
+  "blind_plan_sha256": "ea8af30796f0ff64b5fd6752a61441743a6d7ebf467841ed062e465a547bfa62"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "A0-P4-V2",
+  "session": "20261202T132831-fd1d7e22",
+  "quality": {
+    "measured_speed_mm_s": 2.0,
+    "arrival_pulse": 18002.0,
+    "frames": 81327,
+    "watch_period_us": 50.0,
+    "arrival_to_hold_end_ms": 1006.9,
+    "guaranteed_hold_ms": 1006.2,
+    "inputs": {
+      "空载基准_V2/data/raw/Z-V2-A0-01/20261202T132831-fd1d7e22-A0-P4-V2/A0-P4-V2.txt": "cf26d93e328bf0d22ba37372730166e7a86491767d5230e9499584319fbc7e9b",
+      "空载基准_V2/data/raw/Z-V2-A0-01/20261202T132831-fd1d7e22-A0-P4-V2/A0-P4-V2.csv": "3f230db4a90edc34947f14fc2e1d31fd3a5e48019d3cdaebc96152a5cd148294",
+      "空载基准_V2/data/raw/Z-V2-A0-01/20261202T132831-fd1d7e22-A0-P4-V2/A0-P4-V2.sdk.csv": "12cfe5c522dcd7a077ea29fc042d97763a56a690dd135892b32c1a58f0921b02",
+      "空载基准_V2/data/raw/Z-V2-A0-01/20261202T132831-fd1d7e22-A0-P4-V2/A0-P4-V2.batches.csv": "943a777d783d108ff4761ca9bea715715dacf80356f8895fef13cf568390ca72"
+    }
+  },
+  "metrics": {
+    "noise_p95_mm_s": 0.2,
+    "noise_max_mm_s": 0.2,
+    "longest_eligible_points": 35,
+    "first_speed_band_distance_mm": 0.015,
+    "last_speed_band_to_target_mm": 0.007,
+    "cruise_current_raw": 584.0,
+    "passed": true
+  },
+  "protocol_sha256": "486284c7dd44f532a242f3173e26faa9b6736526221ec3f8fbbee6a8147c07f3"
+}

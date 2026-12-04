@@ -1,0 +1,15 @@
+{
+  "session": "20261202T132831-fd1d7e22",
+  "authorization": "Z-V2-A0-01",
+  "trial": {
+    "id": "A0-N4-V10",
+    "start": 18000,
+    "target": 14000,
+    "sign": -1,
+    "speed": 10,
+    "stroke": 4000,
+    "hold_ms": 1000
+  },
+  "protocol_sha256": "486284c7dd44f532a242f3173e26faa9b6736526221ec3f8fbbee6a8147c07f3",
+  "time": "2026-12-02T13:29:12.786793+08:00"
+}

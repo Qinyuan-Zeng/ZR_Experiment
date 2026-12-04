@@ -1,0 +1,145 @@
+{
+  "id": "Z-V2-A0-01",
+  "slots": [
+    {
+      "id": "A0-P4-V2",
+      "start": 14000,
+      "target": 18000,
+      "sign": 1,
+      "speed": 2,
+      "stroke": 4000,
+      "hold_ms": 1000
+    },
+    {
+      "id": "A0-N4-V2",
+      "start": 18000,
+      "target": 14000,
+      "sign": -1,
+      "speed": 2,
+      "stroke": 4000,
+      "hold_ms": 1000
+    },
+    {
+      "id": "A0-P8-V2",
+      "start": 12000,
+      "target": 20000,
+      "sign": 1,
+      "speed": 2,
+      "stroke": 8000,
+      "hold_ms": 1000
+    },
+    {
+      "id": "A0-N8-V2",
+      "start": 20000,
+      "target": 12000,
+      "sign": -1,
+      "speed": 2,
+      "stroke": 8000,
+      "hold_ms": 1000
+    },
+    {
+      "id": "A0-P4-V10",
+      "start": 14000,
+      "target": 18000,
+      "sign": 1,
+      "speed": 10,
+      "stroke": 4000,
+      "hold_ms": 1000
+    },
+    {
+      "id": "A0-N4-V10",
+      "start": 18000,
+      "target": 14000,
+      "sign": -1,
+      "speed": 10,
+      "stroke": 4000,
+      "hold_ms": 1000
+    },
+    {
+      "id": "A0-P8-V10",
+      "start": 12000,
+      "target": 20000,
+      "sign": 1,
+      "speed": 10,
+      "stroke": 8000,
+      "hold_ms": 1000
+    },
+    {
+      "id": "A0-N8-V10",
+      "start": 20000,
+      "target": 12000,
+      "sign": -1,
+      "speed": 10,
+      "stroke": 8000,
+      "hold_ms": 1000
+    },
+    {
+      "id": "A0-P4-V20",
+      "start": 14000,
+      "target": 18000,
+      "sign": 1,
+      "speed": 20,
+      "stroke": 4000,
+      "hold_ms": 1000
+    },
+    {
+      "id": "A0-N4-V20",
+      "start": 18000,
+      "target": 14000,
+      "sign": -1,
+      "speed": 20,
+      "stroke": 4000,
+      "hold_ms": 1000
+    },
+    {
+      "id": "A0-P8-V20",
+      "start": 12000,
+      "target": 20000,
+      "sign": 1,
+      "speed": 20,
+      "stroke": 8000,
+      "hold_ms": 1000
+    },
+    {
+      "id": "A0-N8-V20",
+      "start": 20000,
+      "target": 12000,
+      "sign": -1,
+      "speed": 20,
+      "stroke": 8000,
+      "hold_ms": 1000
+    }
+  ],
+  "limits": {
+    "lo": 0,
+    "hi": 37000,
+    "reserve": 4000,
+    "follow": 500,
+    "stop": 0.99,
+    "response": 50
+  },
+  "acc_mm_s2": 400,
+  "transfer_mm_s": 2,
+  "transfer_acc_mm_s2": 20,
+  "transfer_guard_mm_s": 5,
+  "measurement_guard_mm_s": 25,
+  "scale_pulse_mm": 1000,
+  "raw_mA": 1.2,
+  "watch_us": 50,
+  "grid_ms": 5,
+  "files": {
+    "03_摩擦与残差补偿\\空载基准_V2\\a0.py": "63f106b7909fda4844ebdcb54ee04a46193d86cf93f7022ab28c68d62e1bb3fd",
+    "03_摩擦与残差补偿\\空载基准_V2\\quality.py": "6bea9129fc9fb736de2bcad17dc78626cb217040093d3ddf9686d5d41cf18d72",
+    "03_摩擦与残差补偿\\空载基准_V2\\方案原文.docx": "7a7425f25f768322d75d757bca47a7c382cb237e69e75279e30409cd353ff842",
+    "03_摩擦与残差补偿\\bin\\x64\\Release\\v2_a0\\ZRFrictionCurrent.exe": "88129192238e9b2ff2b5cca44b36639bd1c8611c27caf021a300a13aed88f0c6",
+    "03_摩擦与残差补偿\\bin\\x64\\Release\\v2_a0\\gts.dll": "e06871528fbcb9c94495745adce75cc28e1a200cd2c20dee36f38f04ceb144ed",
+    "03_摩擦与残差补偿\\src\\v2_a0_capture.cpp": "d2655dfa3822b3d7ffc8c4d83709f2ed739d7bc589122041578d28b8eacababd",
+    "03_摩擦与残差补偿\\src\\e_scan.cpp": "9e3e73ef62329a6283f6b673baecacdb692a8a9c26f6f50486b8aa82b4e58cbc",
+    "03_摩擦与残差补偿\\scripts\\a0_replay.py": "602c9b7c7d545dd06b0386d54cb8632f5cd5de9cf4c82c847d5d12e7fe6c17b2",
+    "03_摩擦与残差补偿\\scripts\\a_formal.py": "0ca7b5942bb2009c1db33128dc6cb27a244f61ad5bf10eb01e6129c5c4e64579",
+    "03_摩擦与残差补偿\\scripts\\b1_run.py": "44fb6b2007b90cd84f5a79c131833105ee2bd5b2b4768ce84097e629e600a2fb",
+    "02_等效惯性电流辨识\\include\\matched_batch.hpp": "9789bdcae5609cca26128058d1727977a629d43c10ea292d5a27de9ef505d338",
+    "02_等效惯性电流辨识\\include\\matched_motion.hpp": "e4d5f9e41342dd369f4856c0f57dc2a98fc72fbf68f6cf1191d40fcff91875a4",
+    "02_等效惯性电流辨识\\include\\watch_capture.hpp": "710c264963f8402b1d4b013038a843a1da804460ceeec45975c17d2214aa690d"
+  }
+}

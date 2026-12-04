@@ -1,0 +1,59 @@
+{
+  "protocol_sha256": "2190291e92b2d5563caf6f45b51f9c812b26ec97ebd3db8fc420f0ce8023622d",
+  "trial": {
+    "group": "E",
+    "backend": "PVT",
+    "start": 22000,
+    "target": 16000,
+    "speed": 12.5,
+    "acc": 400,
+    "hold_ms": 4000,
+    "shape": "dual_speed",
+    "knots": [
+      [
+        0,
+        22000,
+        0
+      ],
+      [
+        31.25,
+        21804.6875,
+        -12.5
+      ],
+      [
+        360.9,
+        17684.0625,
+        -12.5
+      ],
+      [
+        384.65,
+        17500,
+        -3
+      ],
+      [
+        880.9,
+        16011.25,
+        -3
+      ],
+      [
+        888.4,
+        16000,
+        0
+      ]
+    ],
+    "low_speed": 3,
+    "soft_distance_pulse": 1500,
+    "ramp_start_pulse": 17684.0625,
+    "switch_pulse": 17500,
+    "condition": "E-D-16000-R-12.5-3-1500",
+    "subset": "dual",
+    "id": "B1-002",
+    "session": "B1",
+    "block": 1,
+    "order": 2,
+    "role": "blind"
+  },
+  "launch_id": "e1c3ee6187f04df2ad55d29bdd7695ce",
+  "actual_session_id": "B1-20261203T143731-c588dc93",
+  "at": "2026-12-03T14:37:43.992880+08:00"
+}

@@ -1,0 +1,11 @@
+schema=v2_a0_watch_v1
+slot_id=A0-N4-V10
+direction=-1
+start_pulse=18000
+target_pulse=14000
+stroke_pulse=4000
+hold_ms=1000
+core_period_ns=50000
+watch_aligned_contiguous=0
+outcome=incomplete
+reason=D_transfer_initial_state_not_idle
