@@ -1,0 +1,51 @@
+{
+  "trial_id": "S4-053",
+  "group": "A",
+  "role": "fit",
+  "session": "S4",
+  "attempt": "20261202T203817-d5a6be8ed4-S4-053",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "accepted": true,
+  "actual_session_id": "S4-20261202T202426-f0a86db8",
+  "launch_id": "7801bf05bf9d4e2398804786f7e52c55",
+  "problem": null,
+  "metrics": {
+    "frames": 57675,
+    "event_frames": {
+      "setup_hold_begin": 284,
+      "setup_hold_end": 20330,
+      "approach_before": 20340,
+      "approach_after": 20345,
+      "approach_settled": 37582,
+      "hold_begin": 37585,
+      "hold_end": 57670
+    },
+    "measured_peak_mm_s": 20.6,
+    "hold_span_pulse": 9.0,
+    "pre_hold_span_pulse": 1.0,
+    "arrival_pulse": 21992.0,
+    "flags": [
+      "has_samples_outside_position_domain",
+      "has_samples_above_nominal_speed_domain"
+    ],
+    "preceding_transfer_direction": -1
+  },
+  "history": {
+    "direction": -1,
+    "static_age_s": 1.174655,
+    "source": "this_transfer"
+  },
+  "files": {
+    "binding.json": "7fa0d564d2a600722016be25d29c9d89cd645ed60fcae3e9d1f3f3fe053af025",
+    "console.txt": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae",
+    "exit.json": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae",
+    "guard.csv": "2c83854eab7141135b7392f2470d22863aa2c459f86a7e01951b4eeb5da1a385",
+    "native.txt": "7bd721187de23c26949898a2650d4220231cf5d44f3b541279cbb7e3ab924cf2",
+    "post-read-retry-1.txt": "65b9a42a6dd570948887c47040a2bec8488de4bb8d576793fd365f27128ef40e",
+    "post.txt": "81e377c44ccab214630da85e78470c31edadacce2f3945060b433f48c759b186",
+    "pre.txt": "5608efbb6c88622a8717990a0f0b83bd7bd0cebee6b346a824d5fdc449b86a39",
+    "request.txt": "e7102665d86b2dd6bb80d45c03792005e8dde6a08b3ba5d1a282b016960d8df2",
+    "watch.csv": "3de0dc14f6db443f7e537749c0fb350858c576c40f0b0acb08797d7e7ee03557",
+    "watch_batches.csv": "ffe10cb1c3ee741ebbd35eed808f2fe9ab2402cdffcc9af7198a9f23a84197d6"
+  }
+}
