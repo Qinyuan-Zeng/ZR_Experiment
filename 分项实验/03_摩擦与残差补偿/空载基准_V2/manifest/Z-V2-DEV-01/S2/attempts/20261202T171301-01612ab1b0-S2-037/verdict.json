@@ -1,0 +1,53 @@
+{
+  "trial_id": "S2-037",
+  "group": "A",
+  "role": "fit",
+  "session": "S2",
+  "attempt": "20261202T171301-01612ab1b0-S2-037",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "accepted": true,
+  "actual_session_id": "S2-20261202T170413-fe46301c",
+  "launch_id": "c3ce4218fc7d451b9bd8dc0d34a99599",
+  "problem": null,
+  "metrics": {
+    "frames": 58015,
+    "event_frames": {
+      "setup_hold_begin": 273,
+      "setup_hold_end": 20428,
+      "approach_before": 20438,
+      "approach_after": 20445,
+      "approach_settled": 37843,
+      "hold_begin": 37845,
+      "hold_end": 58011
+    },
+    "measured_peak_mm_s": 20.6,
+    "hold_span_pulse": 9.0,
+    "pre_hold_span_pulse": 1.0,
+    "arrival_pulse": 21991.0,
+    "flags": [
+      "has_samples_outside_position_domain",
+      "has_samples_above_nominal_speed_domain"
+    ],
+    "preceding_transfer_direction": -1
+  },
+  "history": {
+    "direction": -1,
+    "static_age_s": 1.178806,
+    "source": "this_transfer"
+  },
+  "files": {
+    "binding.json": "0fc12d4e31fd3fb02bec67766f5cc746d5de1b38cbfd4c96e429d91f81f58687",
+    "console.txt": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae",
+    "exit.json": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae",
+    "guard.csv": "1d9a0f3ba604413f4c94dc47f50e2ef08110a1c2e7e639a791d8e59b79bd16c5",
+    "native.txt": "094d85d0d6d51420f55d91685fcf4c710552c367bc3c3e38d3d83bac6b8caeb2",
+    "post-read-retry-1.txt": "65b9a42a6dd570948887c47040a2bec8488de4bb8d576793fd365f27128ef40e",
+    "post-read-retry-2.txt": "9b5fb3107ce1e579d1423c8c37e1379ee65697486f12542c85c21fbf2f259aa6",
+    "post-read-retry-3.txt": "5750a394b96c592bb339ae5bc873bd218477b6b82d1ed9111a6c31a7fddcc1cf",
+    "post.txt": "efd31244df1bbd4d1cda3daad0b1e0b5aa77108a2500743fa889676b27a281be",
+    "pre.txt": "5da25aa1b7131e4a71b65282f726df622036f616966051d0f26c8acd805f89ae",
+    "request.txt": "705612d32cbe741d815b6a565f3acc539101f10ec0f987c7456d829eb6ed25b8",
+    "watch.csv": "93e7a6485feff68f3380d7fcaf047b20202990b708ed55d85209c8fb27b3d6d6",
+    "watch_batches.csv": "879eb8981714f4bc5add57c19283473569ed7c339e38501baec6d66fdef46167"
+  }
+}
