@@ -1,0 +1,51 @@
+{
+  "trial_id": "S4-020",
+  "group": "A",
+  "role": "fit",
+  "session": "S4",
+  "attempt": "20261202T202940-4c2c56f8c6-S4-020",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "accepted": true,
+  "actual_session_id": "S4-20261202T202426-f0a86db8",
+  "launch_id": "7801bf05bf9d4e2398804786f7e52c55",
+  "problem": null,
+  "metrics": {
+    "frames": 57897,
+    "event_frames": {
+      "setup_hold_begin": 292,
+      "setup_hold_end": 20544,
+      "approach_before": 20553,
+      "approach_after": 20560,
+      "approach_settled": 37689,
+      "hold_begin": 37691,
+      "hold_end": 57893
+    },
+    "measured_peak_mm_s": 20.4,
+    "hold_span_pulse": 10.0,
+    "pre_hold_span_pulse": 1.0,
+    "arrival_pulse": 21991.0,
+    "flags": [
+      "has_samples_outside_position_domain",
+      "has_samples_above_nominal_speed_domain"
+    ],
+    "preceding_transfer_direction": -1
+  },
+  "history": {
+    "direction": -1,
+    "static_age_s": 1.183954,
+    "source": "this_transfer"
+  },
+  "files": {
+    "binding.json": "8b01be4729b6592ecde5989937a982ba1bef4d6eb67139dc0c2bd5211d9e6013",
+    "console.txt": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae",
+    "exit.json": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae",
+    "guard.csv": "f6f4361a5552562710d3c2aae0578915f84bdadf65119847c21040987ab9b20d",
+    "native.txt": "f4909432b8df066a67324eae1fac0008bc431da78c69ff4f18aec351cd187ea8",
+    "post.txt": "efd31244df1bbd4d1cda3daad0b1e0b5aa77108a2500743fa889676b27a281be",
+    "pre-read-retry-1.txt": "65b9a42a6dd570948887c47040a2bec8488de4bb8d576793fd365f27128ef40e",
+    "pre.txt": "efd31244df1bbd4d1cda3daad0b1e0b5aa77108a2500743fa889676b27a281be",
+    "request.txt": "39a0fabec7a8e70d2cefd23eba7b920973374370d8300d18e057c8036511ef15",
+    "watch.csv": "8e1c4a43b3f7c032727c4119474ffb037caf7a33b06e4e4898912c95c234d78a",
+    "watch_batches.csv": "5f596e14ffd5e57aa32548239982fc5b136a324a2c42d43a99e103394a7973dc"
+  }
+}

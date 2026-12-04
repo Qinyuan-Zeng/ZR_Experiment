@@ -1,0 +1,51 @@
+{
+  "trial_id": "S4-024",
+  "group": "B",
+  "role": "fit",
+  "session": "S4",
+  "attempt": "20261202T203030-72329e97c6-S4-024",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "accepted": true,
+  "actual_session_id": "S4-20261202T202426-f0a86db8",
+  "launch_id": "7801bf05bf9d4e2398804786f7e52c55",
+  "problem": null,
+  "metrics": {
+    "frames": 109504,
+    "event_frames": {
+      "setup_hold_begin": 292,
+      "setup_hold_end": 20332,
+      "approach_before": 20343,
+      "approach_after": 20350,
+      "approach_settled": 29304,
+      "hold_begin": 29306,
+      "hold_end": 109497
+    },
+    "measured_peak_mm_s": 20.8,
+    "hold_span_pulse": 10.0,
+    "pre_hold_span_pulse": 0.0,
+    "arrival_pulse": 18509.0,
+    "flags": [
+      "has_samples_outside_position_domain",
+      "has_samples_above_nominal_speed_domain"
+    ],
+    "preceding_transfer_direction": 1
+  },
+  "history": {
+    "direction": 1,
+    "static_age_s": 1.173582,
+    "source": "this_transfer"
+  },
+  "files": {
+    "binding.json": "01d5bf3606a06a68a99abc0ccd0c95785c43cedae78611934ff5d59fcb45bfb2",
+    "console.txt": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae",
+    "exit.json": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae",
+    "guard.csv": "3b1d486b84170fa4bea2a75beeb87d2eceaf7075605a54cd644be032ea561138",
+    "native.txt": "627ea34207372faa7a664735ce7fbd58f73b832a84e96153e2fff152fe9cf220",
+    "post.txt": "1af424d4b6e602ad02892c7355478ce19b43f5e58636878e694734ab5cf46103",
+    "pre-read-retry-1.txt": "6656891bcc2e2525d9a5423c48df9ee62e511560bba6ad6fd7394c9d5f012965",
+    "pre.txt": "76c4bfc33b0ada0b081384aedc7e08ad059ffeb42b392a1987926eee43ddc17b",
+    "request.txt": "c5874b1231b23f35ec7e37014c482b4ab9853ef70d44d1d95eb06dfb9e125b26",
+    "watch.csv": "e0333f96d256c3ccd1d08b8951569949d846108395052a4e4ac2e6af44ff0105",
+    "watch_batches.csv": "7e79d3209f85710cb404c1d2d4ef77579b8ee4405821169d11d54c4bb815ae42"
+  }
+}

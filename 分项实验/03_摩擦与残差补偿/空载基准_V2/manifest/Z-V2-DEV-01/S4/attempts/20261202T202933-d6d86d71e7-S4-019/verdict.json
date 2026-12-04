@@ -1,0 +1,51 @@
+{
+  "trial_id": "S4-019",
+  "group": "A",
+  "role": "fit",
+  "session": "S4",
+  "attempt": "20261202T202933-d6d86d71e7-S4-019",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "accepted": true,
+  "actual_session_id": "S4-20261202T202426-f0a86db8",
+  "launch_id": "7801bf05bf9d4e2398804786f7e52c55",
+  "problem": null,
+  "metrics": {
+    "frames": 57577,
+    "event_frames": {
+      "setup_hold_begin": 273,
+      "setup_hold_end": 20277,
+      "approach_before": 20286,
+      "approach_after": 20292,
+      "approach_settled": 37334,
+      "hold_begin": 37335,
+      "hold_end": 57571
+    },
+    "measured_peak_mm_s": 20.6,
+    "hold_span_pulse": 9.0,
+    "pre_hold_span_pulse": 1.0,
+    "arrival_pulse": 21991.0,
+    "flags": [
+      "has_samples_outside_position_domain",
+      "has_samples_above_nominal_speed_domain"
+    ],
+    "preceding_transfer_direction": -1
+  },
+  "history": {
+    "direction": -1,
+    "static_age_s": 1.169775,
+    "source": "this_transfer"
+  },
+  "files": {
+    "binding.json": "3d6e52146dd3d0c7338095e6c6f96c93b79cbd6c14df393139e5623387157ec4",
+    "console.txt": "1e9d76084fac4f2cc19645dd8143069d2bf464778a8c47008027e50421db06ae",
+    "exit.json": "915162e083f2919d02dd0256744cdfa0ded3692822e24f44bf34abe86aeb75ae",
+    "guard.csv": "2d30490c51ea346e3484e615aa05c28a87513998d8135684a0825d16d07d3b64",
+    "native.txt": "d2849aaa25ab1543cf2e4e81993b094d18e38f4ef993616094c9e5c09aeec8a1",
+    "post-read-retry-1.txt": "9b5fb3107ce1e579d1423c8c37e1379ee65697486f12542c85c21fbf2f259aa6",
+    "post.txt": "efd31244df1bbd4d1cda3daad0b1e0b5aa77108a2500743fa889676b27a281be",
+    "pre.txt": "7314c5d7652d9f28f418b72c246ad8470f726dc08bf5b43db4260ce2a013fe4e",
+    "request.txt": "b3c8beacf6b8000a5418336987d825569dc635879c4ade6f6da58ac494e1aece",
+    "watch.csv": "8cbf38c4bfe9d6647642b9b5af9d640ee19b78e7b28c4e9e8a19d6bf0591390d",
+    "watch_batches.csv": "4b5795bda52f041d6e328a3e4f238af535ff94eafc66bab549b305fb33e628a2"
+  }
+}
