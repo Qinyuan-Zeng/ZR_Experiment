@@ -1,0 +1,411 @@
+{
+  "session_id": "Z-P4-0-HARD_20261204-172354_036_29924",
+  "protocol": "Z-P4-0-HARD-01",
+  "mode": "pilot_1N",
+  "structure_ok": true,
+  "first_tick": 677613293,
+  "watch_frames": 214240,
+  "core_period_ns": 50000,
+  "events": {
+    "pre_hold_begin": {
+      "watch_frame": 1,
+      "card_tick": 677613294,
+      "card_clock_ms": 33872393,
+      "host_us": 738899
+    },
+    "pre_hold_end": {
+      "watch_frame": 20180,
+      "card_tick": 677633473,
+      "card_clock_ms": 33873401,
+      "host_us": 1747862
+    },
+    "press_before": {
+      "watch_frame": 21448,
+      "card_tick": 677634741,
+      "card_clock_ms": 33873465,
+      "host_us": 1811263
+    },
+    "press_after": {
+      "watch_frame": 21454,
+      "card_tick": 677634747,
+      "card_clock_ms": 33873465,
+      "host_us": 1811565
+    },
+    "force_trigger": {
+      "watch_frame": 90467,
+      "card_tick": 677703760,
+      "card_clock_ms": 33876915,
+      "host_us": 5262250
+    },
+    "press_stopped": {
+      "watch_frame": 91373,
+      "card_tick": 677704666,
+      "card_clock_ms": 33876960,
+      "host_us": 5307555
+    },
+    "peak_hold_begin": {
+      "watch_frame": 91408,
+      "card_tick": 677704701,
+      "card_clock_ms": 33876962,
+      "host_us": 5309303
+    },
+    "peak_hold_end": {
+      "watch_frame": 121475,
+      "card_tick": 677734768,
+      "card_clock_ms": 33878465,
+      "host_us": 6812670
+    },
+    "return_before": {
+      "watch_frame": 122720,
+      "card_tick": 677736013,
+      "card_clock_ms": 33878527,
+      "host_us": 6874921
+    },
+    "return_after": {
+      "watch_frame": 122725,
+      "card_tick": 677736018,
+      "card_clock_ms": 33878527,
+      "host_us": 6875172
+    },
+    "return_settled": {
+      "watch_frame": 193393,
+      "card_tick": 677806686,
+      "card_clock_ms": 33882060,
+      "host_us": 10408612
+    },
+    "post_hold_begin": {
+      "watch_frame": 193395,
+      "card_tick": 677806688,
+      "card_clock_ms": 33882060,
+      "host_us": 10408713
+    },
+    "post_hold_end": {
+      "watch_frame": 213624,
+      "card_tick": 677826917,
+      "card_clock_ms": 33883071,
+      "host_us": 11420175
+    }
+  },
+  "stop_reason": "force_threshold",
+  "stopped_pulse": 17215,
+  "force_calibration": {
+    "gf_per_sdk": 0.029752137374591762,
+    "gf_intercept": 0.011157704797483348,
+    "N_per_gf": 0.00980665,
+    "delay_ms": 24.3125,
+    "shift_frames": 486,
+    "observed_meter_range_g": [
+      -0.4,
+      126.7
+    ],
+    "ai_model_id": "ZR_P4_0_AI_LINK_V1"
+  },
+  "alignment_rule": "aligned[i] = raw[i + shift_frames]; discard unavailable tail frames.",
+  "holds": {
+    "pre_hold": {
+      "window_first_frame": 10180,
+      "window_end_exclusive": 20180,
+      "requested_tail_ms": 500,
+      "covered_tail_ms": 500.0,
+      "clipped_frames": 0,
+      "encoder_pulse": 15500.0,
+      "raw_force_gf": 0.011157704797483348,
+      "raw_force_N": 0.00010941970575224007,
+      "aligned_force_gf": 0.011157704797483348,
+      "aligned_force_N": 0.00010941970575224007,
+      "current_raw": 520.0,
+      "current_A": 0.624
+    },
+    "peak_hold": {
+      "window_first_frame": 111475,
+      "window_end_exclusive": 121475,
+      "requested_tail_ms": 500,
+      "covered_tail_ms": 500.0,
+      "clipped_frames": 0,
+      "encoder_pulse": 17220.0,
+      "raw_force_gf": 103.84611714212274,
+      "raw_force_N": 1.018382524671798,
+      "aligned_force_gf": 103.84611714212274,
+      "aligned_force_N": 1.018382524671798,
+      "current_raw": 754.0,
+      "current_A": 0.9047999999999999
+    },
+    "post_hold": {
+      "window_first_frame": 203624,
+      "window_end_exclusive": 213624,
+      "requested_tail_ms": 500,
+      "covered_tail_ms": 500.0,
+      "clipped_frames": 0,
+      "encoder_pulse": 15498.0,
+      "raw_force_gf": -0.048346569951700176,
+      "raw_force_N": -0.00047411789021684054,
+      "aligned_force_gf": -0.048346569951700176,
+      "aligned_force_N": -0.00047411789021684054,
+      "current_raw": 454.0,
+      "current_A": 0.5448
+    }
+  },
+  "return_zero_drift_gf": {
+    "raw": -0.059504274749183524,
+    "aligned": -0.059504274749183524
+  },
+  "return_zero_drift_N": {
+    "raw": -0.0005835375959690806,
+    "aligned": -0.0005835375959690806
+  },
+  "contact": {
+    "3_gf": {
+      "threshold_gf": 3,
+      "first_frame": 62055,
+      "confirmed_frame": 62254,
+      "encoder_pulse": 16507.0,
+      "minimum_duration_ms": 10
+    },
+    "5_gf": {
+      "threshold_gf": 5,
+      "first_frame": 62943,
+      "confirmed_frame": 63142,
+      "encoder_pulse": 16528.0,
+      "minimum_duration_ms": 10
+    }
+  },
+  "stiffness": {
+    "band_N": [
+      0.2,
+      0.9165442722046181
+    ],
+    "samples": 19360,
+    "status": "ok",
+    "xc_pulse": 16504.00536122186,
+    "k_gf_per_mm": 149.80488330199753,
+    "k_N_per_mm": 1.469084058833534,
+    "rmse_gf": 0.36028441631559377,
+    "rmse_N": 0.0035331831712613177,
+    "max_abs_residual_gf": 1.0250326597154213,
+    "max_abs_residual_N": 0.010052136532398236,
+    "observed_force_N": [
+      0.2002628151231469,
+      0.9162634453772087
+    ]
+  },
+  "local_stiffness": [],
+  "hysteresis": {
+    "bin_width_pulse": 50,
+    "force_band_N": [
+      0.2,
+      0.9183825246717979
+    ],
+    "paired_bins": 8,
+    "unaligned": {
+      "mean_gf": 7.5759863741064795,
+      "median_gf": 7.636257571168645,
+      "max_abs_gf": 12.226155147804796
+    },
+    "aligned": {
+      "mean_gf": 11.56298053813948,
+      "median_gf": 11.659531827117593,
+      "max_abs_gf": 15.732229690127351
+    },
+    "grid": [
+      {
+        "pulse": 16775,
+        "press_raw_gf": 39.19065071246255,
+        "release_raw_gf": 26.964495564657753,
+        "press_aligned_gf": 40.73363512321201,
+        "release_aligned_gf": 25.00140543308466,
+        "raw_delta_gf": 12.226155147804796,
+        "aligned_delta_gf": 15.732229690127351
+      },
+      {
+        "pulse": 16825,
+        "press_raw_gf": 45.798751461715675,
+        "release_raw_gf": 35.60516567889541,
+        "press_aligned_gf": 47.68808583645399,
+        "release_aligned_gf": 33.44678015452606,
+        "raw_delta_gf": 10.193585782820264,
+        "aligned_delta_gf": 14.241305681927933
+      },
+      {
+        "pulse": 16875,
+        "press_raw_gf": 53.46444456048161,
+        "release_raw_gf": 44.18218560225738,
+        "press_aligned_gf": 55.27724754771678,
+        "release_aligned_gf": 42.072881824183604,
+        "raw_delta_gf": 9.282258958224233,
+        "aligned_delta_gf": 13.20436572353318
+      },
+      {
+        "pulse": 16925,
+        "press_raw_gf": 60.97555074204438,
+        "release_raw_gf": 52.76552745919528,
+        "press_aligned_gf": 62.79900373705255,
+        "release_aligned_gf": 50.638919353216394,
+        "raw_delta_gf": 8.2100232828491,
+        "aligned_delta_gf": 12.160084383836157
+      },
+      {
+        "pulse": 16975,
+        "press_raw_gf": 68.63078680245737,
+        "release_raw_gf": 61.568294942969175,
+        "press_aligned_gf": 70.53681519621551,
+        "release_aligned_gf": 59.377835925816484,
+        "raw_delta_gf": 7.0624918594881905,
+        "aligned_delta_gf": 11.15897927039903
+      },
+      {
+        "pulse": 17025,
+        "press_raw_gf": 76.27332900164404,
+        "release_raw_gf": 70.36580653812094,
+        "press_aligned_gf": 78.01008479998569,
+        "release_aligned_gf": 68.16612877925964,
+        "raw_delta_gf": 5.907522463523108,
+        "aligned_delta_gf": 9.843956020726054
+      },
+      {
+        "pulse": 17075,
+        "press_raw_gf": 83.74957164917745,
+        "release_raw_gf": 79.36657435921502,
+        "press_aligned_gf": 85.70213723901493,
+        "release_aligned_gf": 77.12704526606633,
+        "raw_delta_gf": 4.382997289962432,
+        "aligned_delta_gf": 8.575091972948599
+      },
+      {
+        "pulse": 17125,
+        "press_raw_gf": 91.70741127623884,
+        "release_raw_gf": 88.36455506805913,
+        "press_aligned_gf": 93.60119422252556,
+        "release_aligned_gf": 86.01336266090803,
+        "raw_delta_gf": 3.342856208179711,
+        "aligned_delta_gf": 7.587831561617534
+      }
+    ]
+  },
+  "force_targets": [
+    {
+      "force_N": 0.2,
+      "force_gf": 20.394324259558566,
+      "target_pulse": 16640.82627890274,
+      "source": "observed",
+      "rounded_command_pulse": 16641
+    },
+    {
+      "force_N": 0.5,
+      "force_gf": 50.98581064889641,
+      "target_pulse": 16845.272142359616,
+      "source": "observed",
+      "rounded_command_pulse": 16845
+    },
+    {
+      "force_N": 1.0,
+      "force_gf": 101.97162129779282,
+      "target_pulse": 17180.24894029731,
+      "source": "observed",
+      "rounded_command_pulse": 17180
+    },
+    {
+      "force_N": 1.5,
+      "force_gf": 152.95743194668924,
+      "target_pulse": 17525.049726233225,
+      "source": "extrapolated",
+      "rounded_command_pulse": 17525
+    },
+    {
+      "force_N": 2.0,
+      "force_gf": 203.94324259558564,
+      "target_pulse": 17865.397847903678,
+      "source": "extrapolated",
+      "rounded_command_pulse": 17865
+    },
+    {
+      "force_N": 2.5,
+      "force_gf": 254.92905324448205,
+      "target_pulse": 18205.74596957413,
+      "source": "extrapolated",
+      "rounded_command_pulse": 18206
+    },
+    {
+      "force_N": 3.0,
+      "force_gf": 305.9148638933785,
+      "target_pulse": 18546.094091244584,
+      "source": "extrapolated",
+      "rounded_command_pulse": 18546
+    }
+  ],
+  "phase5_quintic": {
+    "model": "quintic (10u^3 - 15u^4 + 6u^5)",
+    "duration_s": 0.4,
+    "start_pulse": 16640.82627890274,
+    "end_pulse": 18546.094091244584,
+    "start_source": "observed",
+    "end_source": "extrapolated",
+    "approach_start_pulse": 10500,
+    "unloaded_approach_to_xc_pulse": 6004.005361221862,
+    "approach_to_3gf_touch_pulse": 6007.0,
+    "v2_domain": {
+      "position_pulse": [
+        10000,
+        22000
+      ],
+      "speed_mm_s": [
+        2,
+        20
+      ],
+      "acceleration_mm_s2": [
+        50,
+        600
+      ]
+    },
+    "velocity_acceleration_scope": "Average and peak speed, and peak absolute acceleration. Quintic endpoints are at rest.",
+    "all_force_targets_observed": false,
+    "status": "evaluated",
+    "travel_pulse": 1905.2678123418445,
+    "travel_mm": 1.9052678123418445,
+    "average_speed_mm_s": 4.763169530854611,
+    "peak_speed_mm_s": 8.930942870352396,
+    "peak_acceleration_mm_s2": 68.75043027086832,
+    "checks": {
+      "position": true,
+      "average_speed": true,
+      "peak_speed": true,
+      "peak_acceleration": true,
+      "precontact_approach_available": true
+    },
+    "within_v2_domain": true
+  },
+  "current": {
+    "absolute_peak_signed_raw": 807,
+    "absolute_peak_signed_A": 0.9683999999999999,
+    "positive_peak_raw": 807,
+    "negative_peak_raw": 398,
+    "peak_hold_median_raw": 754.0,
+    "peak_hold_median_A": 0.9047999999999999,
+    "A_per_raw": 0.0012
+  },
+  "quasistatic_KF_preview": {
+    "basis": "Frozen position_B_primary_v1; 0.5 mm/s positive-motion friction remains in the intercept.",
+    "usage": "Preview only. Formal P4-1 calibration uses Z-V2-MODEL-01.",
+    "status": "ok",
+    "samples": 19360,
+    "slope_gf_per_raw": 0.5018531018724737,
+    "slope_N_per_A": 4.101248101231412,
+    "intercept_gf": -43.26594207993054,
+    "intercept_N": -0.4242939508981508,
+    "rmse_gf": 2.5936738596505444,
+    "rmse_N": 0.025435251755742013,
+    "peak_abs_residual_gf": 6.937637156464255,
+    "current_residual_range_raw": [
+      118.25,
+      276.46593438175
+    ]
+  },
+  "input_sha256": {
+    "manifest/Z-P4-0-HARD_20261204-172354_036_29924.txt": "559dbc1f507ce7cd799557c5b23676897879a2490b44ffaf64a61204845180f7",
+    "data/raw/Z-P4-0-HARD_20261204-172354_036_29924.monitor.csv": "102e0297f905e90feefb81bf446d1af6f0dac260f8ef12230fbb3ebd0d80ba4a",
+    "data/raw/Z-P4-0-HARD_20261204-172354_036_29924.watch.csv": "0685aa6ebbe59026ddd1b00a4def2b7ba863bc725569b2ed0fa71907dbcd9ef9",
+    "data/raw/Z-P4-0-HARD_20261204-172354_036_29924.batches.csv": "c54485173d2b5d3484536b8fbe0bea2fe6d7bfc642a993da160447b76a75cc34",
+    "data/raw/Z-P4-0-HARD_20261204-172354_036_29924.events.csv": "dfb185c8d070d2dd288c75268f4a7519ee144b6d8fa33264c2ad4f5570953483",
+    "models/p4_0_ai_link_v1.json": "decf8526bf0dd3504e95960cdb3e0fdbeb37c98476dc9f94d1a96fb2dee62e4d",
+    "../01_位置相关空载电流辨识/models/position_B_primary_v1.json": "e854bcf3816a68e2b3a3952936c7fb1ef970fb2979cdd947c788e3a75e49e195"
+  }
+}

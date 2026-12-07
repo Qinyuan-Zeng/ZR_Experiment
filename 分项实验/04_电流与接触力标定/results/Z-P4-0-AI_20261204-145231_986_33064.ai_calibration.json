@@ -1,0 +1,738 @@
+{
+  "session_id": "Z-P4-0-AI_20261204-145231_986_33064",
+  "protocol": "Z-P4-0-AI-STAIR-02",
+  "contact_pulse": 14600,
+  "core_period_ns": 50000,
+  "structure_ok": true,
+  "meter_readings_source": "session_meter_readings",
+  "force_N_per_gf": 0.00980665,
+  "steps": [
+    {
+      "step_index": 1,
+      "direction": "start",
+      "target_pulse": 14330,
+      "nominal_force_g": 0,
+      "watch_frames": 50215,
+      "watch_ai_median_sdk": -2.0,
+      "watch_ai_sd_sdk": 3.079996388085554,
+      "adc_count_median": -2.0,
+      "adc_v_median": -0.000762939453125,
+      "current_median_raw": 452.0,
+      "enc_pos_min_pulse": 14330.0,
+      "enc_pos_max_pulse": 14331.0,
+      "watch_span_ns": 2510700000,
+      "watch_discontinuities": 0,
+      "watch": {
+        "card_tick_sdk": {
+          "median": 496021483.0,
+          "sd": 14495.821880804137,
+          "min": 495996376.0,
+          "max": 496046590.0
+        },
+        "encoder_position_raw": {
+          "median": 14330.0,
+          "sd": 0.011805979205286882,
+          "min": 14330.0,
+          "max": 14331.0
+        },
+        "current_feedback_raw": {
+          "median": 452.0,
+          "sd": 0.16685111720257867,
+          "min": 436.0,
+          "max": 455.0
+        },
+        "planner_position_watch": {
+          "median": 14330.0,
+          "sd": 0.0,
+          "min": 14330.0,
+          "max": 14330.0
+        },
+        "planner_velocity_watch": {
+          "median": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ai_sdk": {
+          "median": -2.0,
+          "sd": 3.079996388085554,
+          "min": -10.0,
+          "max": 10.0
+        }
+      },
+      "adc": {
+        "samples": 162,
+        "voltage_v": {
+          "median": -0.000762939453125,
+          "sd": 0.0009916973941186495,
+          "min": -0.00274658203125,
+          "max": 0.0018310546875
+        },
+        "adc_count": {
+          "median": -2.0,
+          "sd": 3.334459114876384,
+          "min": -8,
+          "max": 5
+        }
+      },
+      "encoder_span_pulse": 1.0,
+      "meter_g": 0.0
+    },
+    {
+      "step_index": 2,
+      "direction": "ascending",
+      "target_pulse": 15600,
+      "nominal_force_g": 24,
+      "watch_frames": 50098,
+      "watch_ai_median_sdk": 595.0,
+      "watch_ai_sd_sdk": 3.8785314369291024,
+      "adc_count_median": 595,
+      "adc_v_median": 0.18157958984375,
+      "current_median_raw": 536.0,
+      "enc_pos_min_pulse": 15600.0,
+      "enc_pos_max_pulse": 15601.0,
+      "watch_span_ns": 2504850000,
+      "watch_discontinuities": 0,
+      "watch": {
+        "card_tick_sdk": {
+          "median": 496178562.5,
+          "sd": 14462.04689004983,
+          "min": 496153514.0,
+          "max": 496203611.0
+        },
+        "encoder_position_raw": {
+          "median": 15600.0,
+          "sd": 0.33816635443772486,
+          "min": 15600.0,
+          "max": 15601.0
+        },
+        "current_feedback_raw": {
+          "median": 536.0,
+          "sd": 5.070423991077881,
+          "min": 520.0,
+          "max": 552.0
+        },
+        "planner_position_watch": {
+          "median": 15600.0,
+          "sd": 0.0,
+          "min": 15600.0,
+          "max": 15600.0
+        },
+        "planner_velocity_watch": {
+          "median": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ai_sdk": {
+          "median": 595.0,
+          "sd": 3.8785314369291024,
+          "min": 580.0,
+          "max": 610.0
+        }
+      },
+      "adc": {
+        "samples": 161,
+        "voltage_v": {
+          "median": 0.18157958984375,
+          "sd": 0.001189849794354075,
+          "min": 0.17852783203125,
+          "max": 0.18524169921875
+        },
+        "adc_count": {
+          "median": 595,
+          "sd": 3.944573747577199,
+          "min": 585,
+          "max": 606
+        }
+      },
+      "encoder_span_pulse": 1.0,
+      "meter_g": 17.8
+    },
+    {
+      "step_index": 3,
+      "direction": "ascending",
+      "target_pulse": 17100,
+      "nominal_force_g": 60,
+      "watch_frames": 50011,
+      "watch_ai_median_sdk": 1825.0,
+      "watch_ai_sd_sdk": 3.717575960521083,
+      "adc_count_median": 1825,
+      "adc_v_median": 0.5569610595703125,
+      "current_median_raw": 615.0,
+      "enc_pos_min_pulse": 17100.0,
+      "enc_pos_max_pulse": 17101.0,
+      "watch_span_ns": 2500500000,
+      "watch_discontinuities": 0,
+      "watch": {
+        "card_tick_sdk": {
+          "median": 496340506.0,
+          "sd": 14436.93215333507,
+          "min": 496315501.0,
+          "max": 496365511.0
+        },
+        "encoder_position_raw": {
+          "median": 17100.0,
+          "sd": 0.4915583416845697,
+          "min": 17100.0,
+          "max": 17101.0
+        },
+        "current_feedback_raw": {
+          "median": 615.0,
+          "sd": 4.673705039570111,
+          "min": 599.0,
+          "max": 631.0
+        },
+        "planner_position_watch": {
+          "median": 17100.0,
+          "sd": 0.0,
+          "min": 17100.0,
+          "max": 17100.0
+        },
+        "planner_velocity_watch": {
+          "median": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ai_sdk": {
+          "median": 1825.0,
+          "sd": 3.717575960521083,
+          "min": 1812.0,
+          "max": 1838.0
+        }
+      },
+      "adc": {
+        "samples": 161,
+        "voltage_v": {
+          "median": 0.5569610595703125,
+          "sd": 0.0010244165494405258,
+          "min": 0.5539093017578125,
+          "max": 0.5600128173828125
+        },
+        "adc_count": {
+          "median": 1825,
+          "sd": 3.4498842478047607,
+          "min": 1816,
+          "max": 1838
+        }
+      },
+      "encoder_span_pulse": 1.0,
+      "meter_g": 54.4
+    },
+    {
+      "step_index": 4,
+      "direction": "ascending",
+      "target_pulse": 18600,
+      "nominal_force_g": 96,
+      "watch_frames": 50289,
+      "watch_ai_median_sdk": 3050.0,
+      "watch_ai_sd_sdk": 4.353445838264641,
+      "adc_count_median": 3050.0,
+      "adc_v_median": 0.9308013916015625,
+      "current_median_raw": 691.0,
+      "enc_pos_min_pulse": 18600.0,
+      "enc_pos_max_pulse": 18601.0,
+      "watch_span_ns": 2514400000,
+      "watch_discontinuities": 0,
+      "watch": {
+        "card_tick_sdk": {
+          "median": 496502270.0,
+          "sd": 14517.183840768383,
+          "min": 496477126.0,
+          "max": 496527414.0
+        },
+        "encoder_position_raw": {
+          "median": 18600.0,
+          "sd": 0.47987195501843444,
+          "min": 18600.0,
+          "max": 18601.0
+        },
+        "current_feedback_raw": {
+          "median": 691.0,
+          "sd": 3.7148872814492506,
+          "min": 675.0,
+          "max": 704.0
+        },
+        "planner_position_watch": {
+          "median": 18600.0,
+          "sd": 0.0,
+          "min": 18600.0,
+          "max": 18600.0
+        },
+        "planner_velocity_watch": {
+          "median": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ai_sdk": {
+          "median": 3050.0,
+          "sd": 4.353445838264641,
+          "min": 3032.0,
+          "max": 3065.0
+        }
+      },
+      "adc": {
+        "samples": 160,
+        "voltage_v": {
+          "median": 0.9308013916015625,
+          "sd": 0.001316262659620241,
+          "min": 0.9268341064453125,
+          "max": 0.9338531494140625
+        },
+        "adc_count": {
+          "median": 3050.0,
+          "sd": 4.151388133805366,
+          "min": 3040,
+          "max": 3060
+        }
+      },
+      "encoder_span_pulse": 1.0,
+      "meter_g": 90.7
+    },
+    {
+      "step_index": 5,
+      "direction": "ascending",
+      "target_pulse": 20100,
+      "nominal_force_g": 132,
+      "watch_frames": 50049,
+      "watch_ai_median_sdk": 4258.0,
+      "watch_ai_sd_sdk": 4.285687272916206,
+      "adc_count_median": 4258.0,
+      "adc_v_median": 1.29931640625,
+      "current_median_raw": 827.0,
+      "enc_pos_min_pulse": 20100.0,
+      "enc_pos_max_pulse": 20101.0,
+      "watch_span_ns": 2502400000,
+      "watch_discontinuities": 0,
+      "watch": {
+        "card_tick_sdk": {
+          "median": 496664477.0,
+          "sd": 14447.901808451865,
+          "min": 496639453.0,
+          "max": 496689501.0
+        },
+        "encoder_position_raw": {
+          "median": 20100.0,
+          "sd": 0.33048938374142417,
+          "min": 20100.0,
+          "max": 20101.0
+        },
+        "current_feedback_raw": {
+          "median": 827.0,
+          "sd": 4.8699563746218,
+          "min": 811.0,
+          "max": 843.0
+        },
+        "planner_position_watch": {
+          "median": 20100.0,
+          "sd": 0.0,
+          "min": 20100.0,
+          "max": 20100.0
+        },
+        "planner_velocity_watch": {
+          "median": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ai_sdk": {
+          "median": 4258.0,
+          "sd": 4.285687272916206,
+          "min": 4241.0,
+          "max": 4275.0
+        }
+      },
+      "adc": {
+        "samples": 160,
+        "voltage_v": {
+          "median": 1.29931640625,
+          "sd": 0.0013688532333623726,
+          "min": 1.295806884765625,
+          "max": 1.303131103515625
+        },
+        "adc_count": {
+          "median": 4258.0,
+          "sd": 4.39715817318413,
+          "min": 4247,
+          "max": 4268
+        }
+      },
+      "encoder_span_pulse": 1.0,
+      "meter_g": 126.7
+    },
+    {
+      "step_index": 6,
+      "direction": "descending",
+      "target_pulse": 17100,
+      "nominal_force_g": 60,
+      "watch_frames": 50083,
+      "watch_ai_median_sdk": 1801.0,
+      "watch_ai_sd_sdk": 3.4505095053300137,
+      "adc_count_median": 1800,
+      "adc_v_median": 0.5493316650390625,
+      "current_median_raw": 565.0,
+      "enc_pos_min_pulse": 17099.0,
+      "enc_pos_max_pulse": 17100.0,
+      "watch_span_ns": 2504100000,
+      "watch_discontinuities": 0,
+      "watch": {
+        "card_tick_sdk": {
+          "median": 496856308.0,
+          "sd": 14457.716763030046,
+          "min": 496831267.0,
+          "max": 496881349.0
+        },
+        "encoder_position_raw": {
+          "median": 17100.0,
+          "sd": 0.369847209490724,
+          "min": 17099.0,
+          "max": 17100.0
+        },
+        "current_feedback_raw": {
+          "median": 565.0,
+          "sd": 5.474059596336124,
+          "min": 547.0,
+          "max": 581.0
+        },
+        "planner_position_watch": {
+          "median": 17100.0,
+          "sd": 0.0,
+          "min": 17100.0,
+          "max": 17100.0
+        },
+        "planner_velocity_watch": {
+          "median": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ai_sdk": {
+          "median": 1801.0,
+          "sd": 3.4505095053300137,
+          "min": 1790.0,
+          "max": 1817.0
+        }
+      },
+      "adc": {
+        "samples": 161,
+        "voltage_v": {
+          "median": 0.5493316650390625,
+          "sd": 0.0009585055862405338,
+          "min": 0.5478057861328125,
+          "max": 0.5529937744140625
+        },
+        "adc_count": {
+          "median": 1800,
+          "sd": 3.269016737396978,
+          "min": 1795,
+          "max": 1813
+        }
+      },
+      "encoder_span_pulse": 1.0,
+      "meter_g": 53.7
+    },
+    {
+      "step_index": 7,
+      "direction": "descending",
+      "target_pulse": 14330,
+      "nominal_force_g": 0,
+      "watch_frames": 50284,
+      "watch_ai_median_sdk": -5.0,
+      "watch_ai_sd_sdk": 2.164788525396158,
+      "adc_count_median": -5,
+      "adc_v_median": -0.00152587890625,
+      "current_median_raw": 452.0,
+      "enc_pos_min_pulse": 14329.0,
+      "enc_pos_max_pulse": 14330.0,
+      "watch_span_ns": 2514150000,
+      "watch_discontinuities": 0,
+      "watch": {
+        "card_tick_sdk": {
+          "median": 497043734.5,
+          "sd": 14515.740465095123,
+          "min": 497018593.0,
+          "max": 497068876.0
+        },
+        "encoder_position_raw": {
+          "median": 14330.0,
+          "sd": 0.4620749469030342,
+          "min": 14329.0,
+          "max": 14330.0
+        },
+        "current_feedback_raw": {
+          "median": 452.0,
+          "sd": 2.954506256154943,
+          "min": 441.0,
+          "max": 468.0
+        },
+        "planner_position_watch": {
+          "median": 14330.0,
+          "sd": 0.0,
+          "min": 14330.0,
+          "max": 14330.0
+        },
+        "planner_velocity_watch": {
+          "median": 0.0,
+          "sd": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "ai_sdk": {
+          "median": -5.0,
+          "sd": 2.164788525396158,
+          "min": -10.0,
+          "max": 3.0
+        }
+      },
+      "adc": {
+        "samples": 161,
+        "voltage_v": {
+          "median": -0.00152587890625,
+          "sd": 0.0006174391457717411,
+          "min": -0.00274658203125,
+          "max": 0.00030517578125
+        },
+        "adc_count": {
+          "median": -5,
+          "sd": 2.049444743534089,
+          "min": -10,
+          "max": 0
+        }
+      },
+      "encoder_span_pulse": 1.0,
+      "meter_g": -0.3
+    }
+  ],
+  "channel_semantics": {
+    "watch_ai_vs_adc_count": {
+      "slope": 1.000010011992121,
+      "intercept": 0.12637883411071016,
+      "rmse_sdk": 0.34961194407336754,
+      "max_abs_residual_sdk": 0.8555995800716119
+    },
+    "watch_ai_vs_adc_voltage": {
+      "slope": 3276.8613023649423,
+      "intercept": 0.21921131375006553,
+      "rmse_sdk": 0.3534749380227696,
+      "max_abs_residual_sdk": 0.6971133560452927
+    },
+    "identity_delta_sdk_minus_count": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    "identity_rmse_sdk": 0.3779644730092272,
+    "identity_max_abs_sdk": 1.0,
+    "identity_at_all_seven_medians": false,
+    "compatible_with_identity_within_one_count": true,
+    "scope": "Comparison of stationary window medians from the two interfaces."
+  },
+  "fits": {
+    "ai_sdk": {
+      "all_7": {
+        "gf": {
+          "slope": 0.029756292034908507,
+          "intercept": 0.021143310540594484,
+          "rmse": 0.0897366955537214,
+          "max_abs_residual": 0.17236185036605195,
+          "loso_rmse": 0.12466542592380529
+        },
+        "N": {
+          "slope": 0.0002918095412841355,
+          "intercept": 0.0002073450463129209,
+          "rmse": 0.0008800163654519019,
+          "max_abs_residual": 0.0016902923398922434,
+          "loso_rmse": 0.0012225501991356851
+        },
+        "residuals_gf": [
+          0.03836927352922253,
+          0.07386292868884325,
+          0.0736237257513821,
+          -0.07783401701153991,
+          -0.023434795181017876,
+          0.08777473458918905,
+          -0.17236185036605195
+        ],
+        "loso_residuals_gf": [
+          0.056363969837366225,
+          0.09404528121912392,
+          0.08610340218098145,
+          -0.1067521406678793,
+          -0.056604525105271364,
+          0.1025906266439307,
+          -0.25343666385910435
+        ]
+      },
+      "ascending_5_including_start": {
+        "gf": {
+          "slope": 0.029729774218288197,
+          "intercept": 0.08964319058579662,
+          "rmse": 0.042300478158232305,
+          "max_abs_residual": 0.06545455636479858,
+          "loso_rmse": 0.06551997141162287
+        },
+        "N": {
+          "slope": 0.00029154949033777597,
+          "intercept": 0.0008790993949582024,
+          "rmse": 0.00041482598413042886,
+          "max_abs_residual": 0.000641889925174852,
+          "loso_rmse": 0.0006425314276437915
+        },
+        "residuals_gf": [
+          -0.030183642149220223,
+          0.02114114953272761,
+          0.053518861038241994,
+          -0.06545455636479858,
+          0.020978187943072157
+        ],
+        "loso_residuals_gf": [
+          -0.06170239293181173,
+          0.03249711797829491,
+          0.06699776577881522,
+          -0.09351431475424477,
+          0.05802979937224961
+        ]
+      }
+    },
+    "adc_v": {
+      "all_7": {
+        "gf": {
+          "slope": 97.50722199020578,
+          "intercept": 0.027676211431533204,
+          "rmse": 0.09464380164759738,
+          "max_abs_residual": 0.17889199818964205,
+          "loso_rmse": 0.1308256006829128
+        },
+        "N": {
+          "slope": 0.9562191985302515,
+          "intercept": 0.0002714109188350451,
+          "rmse": 0.0009281386374274109,
+          "max_abs_residual": 0.0017543312140464531,
+          "loso_rmse": 0.0012829608769370868
+        },
+        "residuals_gf": [
+          0.04671589518941237,
+          0.06700241278342034,
+          0.06459811314577735,
+          -0.08753413111755037,
+          -0.020409471166672688,
+          0.10851917935524114,
+          -0.17889199818964205
+        ],
+        "loso_residuals_gf": [
+          0.06863111265476356,
+          0.0853067787260926,
+          0.07554851624130521,
+          -0.1200659959807382,
+          -0.04929305913567816,
+          0.1268345433993474,
+          -0.26302026473653606
+        ]
+      },
+      "ascending_5_including_start": {
+        "gf": {
+          "slope": 97.41774320910005,
+          "intercept": 0.0948635096960544,
+          "rmse": 0.04203974347505496,
+          "max_abs_residual": 0.07143445541004212,
+          "loso_rmse": 0.06718951379889107
+        },
+        "N": {
+          "slope": 0.955341711441521,
+          "intercept": 0.0009302932373608118,
+          "rmse": 0.00041226905034964773,
+          "max_abs_residual": 0.0007005327021468896,
+          "loso_rmse": 0.0006589040454958951
+        },
+        "residuals_gf": [
+          -0.020539669967431923,
+          0.016062634891795824,
+          0.047247011614963697,
+          -0.07143445541004212,
+          0.028664478870723542
+        ],
+        "loso_residuals_gf": [
+          -0.041996759353329485,
+          0.024689244132478194,
+          0.05914602247673173,
+          -0.10206305375588443,
+          0.07927009734980572
+        ]
+      }
+    }
+  },
+  "hysteresis_step06_minus_step03": {
+    "meter_g": -0.6999999999999957,
+    "ai_sdk": -24.0,
+    "residual_ai_gf": 0.014151008837806955,
+    "residual_adc_v_gf": 0.04392106620946379
+  },
+  "zero_drift_step07_minus_step01": {
+    "meter_g": -0.3,
+    "ai_sdk": -3.0,
+    "adc_v": -0.000762939453125
+  },
+  "zero_force_noise": {
+    "step01": {
+      "ai_sd_sdk": 3.079996388085554,
+      "force_sd_gf": 0.09164927199033714,
+      "force_sd_N": 0.0008987723331640397
+    },
+    "step07": {
+      "ai_sd_sdk": 2.164788525396158,
+      "force_sd_gf": 0.06441607955550703,
+      "force_sd_N": 0.000631705946573013
+    }
+  },
+  "range_3N": {
+    "target_N": 3.0,
+    "target_gf": 305.9148638933785,
+    "observed_meter_range_g": [
+      -0.3,
+      126.7
+    ],
+    "outside_observed_meter_range": true,
+    "ai_sdk": {
+      "value": 10279.967686295711,
+      "full_scale_magnitude": 32767,
+      "full_scale_fraction": 0.3137292912471606
+    },
+    "adc_v": {
+      "value": 3.13707212079811,
+      "full_scale_magnitude": 10,
+      "full_scale_fraction": 0.313707212079811
+    }
+  },
+  "input_sha256": {
+    "manifest/Z-P4-0-AI_20261204-145231_986_33064.txt": "1fc2da675ebcb0ce76389811b9c8ca9986a324ff844eae03f0ac9e57a5dd64ca",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064.meter_readings.csv": "60a69253b9c9485d55e0b00b42b78f98ab95cbaace60335e437736e1c17de6a0",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064.monitor.csv": "c7be6826b47a4924a5c14171e136852aab7319bf333d766d5d142647a22a847d",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step01.watch.csv": "9837f834c63d1bb06c27992455f11ddc59ff436003acff058f6320b4276f6f5e",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step01.batches.csv": "8384e53144c9376b20f700d3615ac8cfb80d4eb779bd46ec3bb12cc46493af84",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step01.adc.csv": "76ae4c0549ba689f41a39d01acf3dadc2913bfb6b6e7028eac32a57b948e5213",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step02.watch.csv": "8fb3e16a3241ab8c3f794d35a6b3dfa9ca4a91b4b09866389670ee848b86dfa6",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step02.batches.csv": "5793bb61567db1f61af6fedc4d2e469440869df7a4b7f8a0f04a65df8e1ec73e",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step02.adc.csv": "0ec683076f8edb4ab8f3332ca945da54d48c2cd5dcd5b4eed80f6e531139d361",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step03.watch.csv": "7a3c7f52fc2317e29c38faeb7090a4dc15b5f5c3945543dbaebed65161394747",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step03.batches.csv": "165a50e91af6504e5342de4b5f2bd4559d94e2c30c207eeff5d2602c6164af05",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step03.adc.csv": "f2765f1e589b0da5e6ddb361ddafea7439d41905c5a8567b72f2e89ae436eb95",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step04.watch.csv": "7137fd0182d098ff18aabe18590615bf0e04b57812c2403ad43c49b54d54af23",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step04.batches.csv": "94f12ff0ce1fca7c029c5b4b8b325a063b20a62c59097d285021c7e0ab2097eb",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step04.adc.csv": "6c015f659935af797dbd4130cfe2d7a4db5a9e8d5ac7e9406db53fcb3985a222",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step05.watch.csv": "4e0e25791de079d5c92c768913d367d9c43db4e42f689c4ebe92a1f87c5533a0",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step05.batches.csv": "222adc007f83aa4fcfd78d40931c13efa68d12baa47ebd56f2612852289bbecf",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step05.adc.csv": "1f8d1240f3770e843af1c3475188196cc4c8084a72e9ffef522a6ce3bad41d93",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step06.watch.csv": "062e91f1d00b106cabb9fb8f8cc8e6c5d7139f444517f14166db06c269d07d76",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step06.batches.csv": "84dd7759019458e9e8848709ba6d71e78e9a2477dc2b26c04be97369319443b9",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step06.adc.csv": "bdc2288a8cf752cf2e302019c0a47360fd3be644783418d75a986cf2576dec25",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step07.watch.csv": "b1e9cb6215ab0a33dd17444b4e33a6acddf0af5e3c032b2664537965e2cd4d4c",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step07.batches.csv": "d6a6daa09689b0f84f87d2433beb1a4e3b68afe4df41c8b6fe545dda16a61cd4",
+    "data/raw/Z-P4-0-AI_20261204-145231_986_33064_step07.adc.csv": "916e87b2c29a5d4b8665aa6628a7af68ab5a49310fa54456128e0c6794e579a3"
+  }
+}

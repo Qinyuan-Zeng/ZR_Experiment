@@ -1,0 +1,70 @@
+{
+  "watch_frames": 40218,
+  "watch_span_ns": 2010850000,
+  "watch_discontinuities": 0,
+  "watch": {
+    "card_tick_sdk": {
+      "median": 241068579.5,
+      "sd": 11609.936559545305,
+      "min": 241048471.0,
+      "max": 241088688.0
+    },
+    "encoder_position_raw": {
+      "median": 15000.0,
+      "sd": 0.0,
+      "min": 15000.0,
+      "max": 15000.0
+    },
+    "current_feedback_raw": {
+      "median": 450.0,
+      "sd": 0.0,
+      "min": 450.0,
+      "max": 450.0
+    },
+    "planner_position_watch": {
+      "median": 15000.0,
+      "sd": 0.0,
+      "min": 15000.0,
+      "max": 15000.0
+    },
+    "planner_velocity_watch": {
+      "median": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "ai_sdk": {
+      "median": 0.0,
+      "sd": 3.4695543039586614,
+      "min": -10.0,
+      "max": 12.0
+    }
+  },
+  "adc": {
+    "samples": 129,
+    "voltage_v": {
+      "median": 0.0,
+      "sd": 0.0010454429961550193,
+      "min": -0.00274658203125,
+      "max": 0.00152587890625
+    },
+    "adc_count": {
+      "median": 0,
+      "sd": 3.3791336994295262,
+      "min": -9,
+      "max": 5
+    }
+  },
+  "encoder_span_pulse": 0.0,
+  "session_id": "Z-P4-0-W6_20261204-112005_836_47928",
+  "protocol": "Z-P4-0-AI-STAIR-01",
+  "core_period_ns": 50000,
+  "structure_ok": true,
+  "input_sha256": {
+    "manifest/Z-P4-0-W6_20261204-112005_836_47928.txt": "a996756491a6a43362f15aa8b3cf79b0095577586fea57bb0a66d82ca0a5d69a",
+    "data/raw/Z-P4-0-W6_20261204-112005_836_47928.watch.csv": "50ae29b6dab99d14507c02b6ceee70d9a018dd95d3fecfeadf9d5755afd4e4b9",
+    "data/raw/Z-P4-0-W6_20261204-112005_836_47928.batches.csv": "9c971915ba479c4f8cce3458f1ced45d708e69d3fd2bbd5e7a882b24890ee314",
+    "data/raw/Z-P4-0-W6_20261204-112005_836_47928.adc.csv": "e7a6ec262895d00651debfc2b53d9ffa93b46e976575d27acc4a154829c60d6e"
+  },
+  "watch_ai_minus_adc_count_median": 0.0
+}

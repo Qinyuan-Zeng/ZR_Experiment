@@ -1,0 +1,152 @@
+Z-P4-3-VAL-01 离线验收记录 2026-12-07
+所有程序仅运行离线分支。合成端到端数据用于验证评分失败路径；另由 Python 自检测得通过样例及拒绝样例。
+
+=== MSBuild Rebuild Release|x64 and Debug|x64 /W4 ===
+BUILD Release|x64
+  ZRForceAcquisition.vcxproj -> E:\A_ZQY\ZR_Experiment\分项实验\04_电流与接触力标定\bin\x64\Release\p4_3_independent_val\ZRP4IndependentVal.exe
+已成功生成。
+    0 个警告
+    0 个错误
+BUILD Debug|x64
+  ZRForceAcquisition.vcxproj -> E:\A_ZQY\ZR_Experiment\分项实验\04_电流与接触力标定\bin\x64\Debug\p4_3_independent_val\ZRP4IndependentVal.exe
+已成功生成。
+    0 个警告
+    0 个错误
+
+=== C++ --plan and --self-test (Release, Debug) ===
+=== Release --plan ===
+Z-P4-3-VAL-01 硬弹簧带载动态采集，6 通道 Watch，50 us，300000 帧。
+停泊 10500 pulse，接触风险线 16000 pulse，退回 5 mm/s、100 mm/s²。
+保护 18450 pulse / AI 3.70 V / 电流预警 1333 raw、停轴 1500 raw / 跟随 500 pulse / 50 ms。
+速度上限 12.5 mm/s，监控余量 0.15 mm/s。
+S1 seed=20261207
+S1 T01_V0_v12 10500 → 16000 → 16000 pulse，12 mm/s，250 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+S1 T02_V0_v6 10500 → 16000 → 16000 pulse，6 mm/s，180 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+S1 T03_V2_2p5N_pvt 10500 → 16000 → 18032 pulse，10 mm/s，200 mm/s²，2.5 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.08/9.525 mm/s，峰加 73.3235 mm/s²，Hermite 通过
+S1 T04_V1_3p0N_v6 10500 → 18266 → 18266 pulse，6 mm/s，180 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+S1 T05_V2_3p0N_pvt 10500 → 16000 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.665/10.6219 mm/s，峰加 81.7672 mm/s²，Hermite 通过
+S1 T06_V1_1p5N_v12 10500 → 17494 → 17494 pulse，12 mm/s，250 mm/s²，1.5 N，hold 2500 ms，V2 计划域通过
+S1 T07_V3_0p2_3p0N_pvt 10500 → 16730 → 18266 pulse，6 mm/s，180 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 3.84/7.2 mm/s，峰加 55.4256 mm/s²，Hermite 通过
+S1 T08_V1_0p2N_v12 10500 → 16730 → 16730 pulse，12 mm/s，250 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+S1 T09_V2_1p5N_pvt 10500 → 16000 → 17494 pulse，10 mm/s，200 mm/s²，1.5 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～350 ms，步长 17.5 ms，均速/峰速 4.26857/8.00357 mm/s，峰加 70.4132 mm/s²，Hermite 通过
+S1 T10_V1_2p5N_v6 10500 → 18032 → 18032 pulse，6 mm/s，180 mm/s²，2.5 N，hold 2500 ms，V2 计划域通过
+S1 T11_V1_3p0N_v12 10500 → 18266 → 18266 pulse，12 mm/s，250 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+S1 T12_V1_2p5N_v12 10500 → 18032 → 18032 pulse，12 mm/s，250 mm/s²，2.5 N，hold 2500 ms，V2 计划域通过
+S1 T13_V1_1p0N_v12 10500 → 17179 → 17179 pulse，12 mm/s，250 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+S1 T14_V1_1p0N_v6 10500 → 17179 → 17179 pulse，6 mm/s，180 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+S1 T15_V1_1p5N_v6 10500 → 17494 → 17494 pulse，6 mm/s，180 mm/s²，1.5 N，hold 2500 ms，V2 计划域通过
+S1 T16_V1_0p2N_v6 10500 → 16730 → 16730 pulse，6 mm/s，180 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+S2 seed=20261208
+S2 T01_V0_v12 10500 → 16000 → 16000 pulse，12 mm/s，250 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+S2 T02_V1_1p5N_v12 10500 → 17494 → 17494 pulse，12 mm/s，250 mm/s²，1.5 N，hold 2500 ms，V2 计划域通过
+S2 T03_V3_0p2_3p0N_pvt 10500 → 16730 → 18266 pulse，6 mm/s，180 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 3.84/7.2 mm/s，峰加 55.4256 mm/s²，Hermite 通过
+S2 T04_V1_1p5N_v6 10500 → 17494 → 17494 pulse，6 mm/s，180 mm/s²，1.5 N，hold 2500 ms，V2 计划域通过
+S2 T05_V1_3p0N_v6 10500 → 18266 → 18266 pulse，6 mm/s，180 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+S2 T06_V1_1p0N_v12 10500 → 17179 → 17179 pulse，12 mm/s，250 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+S2 T07_V1_2p5N_v12 10500 → 18032 → 18032 pulse，12 mm/s，250 mm/s²，2.5 N，hold 2500 ms，V2 计划域通过
+S2 T08_V2_2p5N_pvt 10500 → 16000 → 18032 pulse，10 mm/s，200 mm/s²，2.5 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.08/9.525 mm/s，峰加 73.3235 mm/s²，Hermite 通过
+S2 T09_V2_1p5N_pvt 10500 → 16000 → 17494 pulse，10 mm/s，200 mm/s²，1.5 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～350 ms，步长 17.5 ms，均速/峰速 4.26857/8.00357 mm/s，峰加 70.4132 mm/s²，Hermite 通过
+S2 T10_V2_3p0N_pvt 10500 → 16000 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.665/10.6219 mm/s，峰加 81.7672 mm/s²，Hermite 通过
+S2 T11_V1_2p5N_v6 10500 → 18032 → 18032 pulse，6 mm/s，180 mm/s²，2.5 N，hold 2500 ms，V2 计划域通过
+S2 T12_V1_0p2N_v6 10500 → 16730 → 16730 pulse，6 mm/s，180 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+S2 T13_V0_v6 10500 → 16000 → 16000 pulse，6 mm/s，180 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+S2 T14_V1_1p0N_v6 10500 → 17179 → 17179 pulse，6 mm/s，180 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+S2 T15_V1_3p0N_v12 10500 → 18266 → 18266 pulse，12 mm/s，250 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+S2 T16_V1_0p2N_v12 10500 → 16730 → 16730 pulse，12 mm/s，250 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+exit=0
+=== Release --self-test ===
+Endpoint tolerances 10/25 pulse and independent planner tolerance passed.
+P4-3 offline self-test passed: S1/S2 16+16, V2 plan domain, 21-knot Hermite, 12.50 mm/s, stopping reserve, protection and trial IDs. No SDK calls.
+exit=0
+=== Debug --plan ===
+Z-P4-3-VAL-01 硬弹簧带载动态采集，6 通道 Watch，50 us，300000 帧。
+停泊 10500 pulse，接触风险线 16000 pulse，退回 5 mm/s、100 mm/s²。
+保护 18450 pulse / AI 3.70 V / 电流预警 1333 raw、停轴 1500 raw / 跟随 500 pulse / 50 ms。
+速度上限 12.5 mm/s，监控余量 0.15 mm/s。
+S1 seed=20261207
+S1 T01_V0_v12 10500 → 16000 → 16000 pulse，12 mm/s，250 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+S1 T02_V0_v6 10500 → 16000 → 16000 pulse，6 mm/s，180 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+S1 T03_V2_2p5N_pvt 10500 → 16000 → 18032 pulse，10 mm/s，200 mm/s²，2.5 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.08/9.525 mm/s，峰加 73.3235 mm/s²，Hermite 通过
+S1 T04_V1_3p0N_v6 10500 → 18266 → 18266 pulse，6 mm/s，180 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+S1 T05_V2_3p0N_pvt 10500 → 16000 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.665/10.6219 mm/s，峰加 81.7672 mm/s²，Hermite 通过
+S1 T06_V1_1p5N_v12 10500 → 17494 → 17494 pulse，12 mm/s，250 mm/s²，1.5 N，hold 2500 ms，V2 计划域通过
+S1 T07_V3_0p2_3p0N_pvt 10500 → 16730 → 18266 pulse，6 mm/s，180 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 3.84/7.2 mm/s，峰加 55.4256 mm/s²，Hermite 通过
+S1 T08_V1_0p2N_v12 10500 → 16730 → 16730 pulse，12 mm/s，250 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+S1 T09_V2_1p5N_pvt 10500 → 16000 → 17494 pulse，10 mm/s，200 mm/s²，1.5 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～350 ms，步长 17.5 ms，均速/峰速 4.26857/8.00357 mm/s，峰加 70.4132 mm/s²，Hermite 通过
+S1 T10_V1_2p5N_v6 10500 → 18032 → 18032 pulse，6 mm/s，180 mm/s²，2.5 N，hold 2500 ms，V2 计划域通过
+S1 T11_V1_3p0N_v12 10500 → 18266 → 18266 pulse，12 mm/s，250 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+S1 T12_V1_2p5N_v12 10500 → 18032 → 18032 pulse，12 mm/s，250 mm/s²，2.5 N，hold 2500 ms，V2 计划域通过
+S1 T13_V1_1p0N_v12 10500 → 17179 → 17179 pulse，12 mm/s，250 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+S1 T14_V1_1p0N_v6 10500 → 17179 → 17179 pulse，6 mm/s，180 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+S1 T15_V1_1p5N_v6 10500 → 17494 → 17494 pulse，6 mm/s，180 mm/s²，1.5 N，hold 2500 ms，V2 计划域通过
+S1 T16_V1_0p2N_v6 10500 → 16730 → 16730 pulse，6 mm/s，180 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+S2 seed=20261208
+S2 T01_V0_v12 10500 → 16000 → 16000 pulse，12 mm/s，250 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+S2 T02_V1_1p5N_v12 10500 → 17494 → 17494 pulse，12 mm/s，250 mm/s²，1.5 N，hold 2500 ms，V2 计划域通过
+S2 T03_V3_0p2_3p0N_pvt 10500 → 16730 → 18266 pulse，6 mm/s，180 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 3.84/7.2 mm/s，峰加 55.4256 mm/s²，Hermite 通过
+S2 T04_V1_1p5N_v6 10500 → 17494 → 17494 pulse，6 mm/s，180 mm/s²，1.5 N，hold 2500 ms，V2 计划域通过
+S2 T05_V1_3p0N_v6 10500 → 18266 → 18266 pulse，6 mm/s，180 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+S2 T06_V1_1p0N_v12 10500 → 17179 → 17179 pulse，12 mm/s，250 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+S2 T07_V1_2p5N_v12 10500 → 18032 → 18032 pulse，12 mm/s，250 mm/s²，2.5 N，hold 2500 ms，V2 计划域通过
+S2 T08_V2_2p5N_pvt 10500 → 16000 → 18032 pulse，10 mm/s，200 mm/s²，2.5 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.08/9.525 mm/s，峰加 73.3235 mm/s²，Hermite 通过
+S2 T09_V2_1p5N_pvt 10500 → 16000 → 17494 pulse，10 mm/s，200 mm/s²，1.5 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～350 ms，步长 17.5 ms，均速/峰速 4.26857/8.00357 mm/s，峰加 70.4132 mm/s²，Hermite 通过
+S2 T10_V2_3p0N_pvt 10500 → 16000 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.665/10.6219 mm/s，峰加 81.7672 mm/s²，Hermite 通过
+S2 T11_V1_2p5N_v6 10500 → 18032 → 18032 pulse，6 mm/s，180 mm/s²，2.5 N，hold 2500 ms，V2 计划域通过
+S2 T12_V1_0p2N_v6 10500 → 16730 → 16730 pulse，6 mm/s，180 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+S2 T13_V0_v6 10500 → 16000 → 16000 pulse，6 mm/s，180 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+S2 T14_V1_1p0N_v6 10500 → 17179 → 17179 pulse，6 mm/s，180 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+S2 T15_V1_3p0N_v12 10500 → 18266 → 18266 pulse，12 mm/s，250 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+S2 T16_V1_0p2N_v12 10500 → 16730 → 16730 pulse，12 mm/s，250 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+exit=0
+=== Debug --self-test ===
+Endpoint tolerances 10/25 pulse and independent planner tolerance passed.
+P4-3 offline self-test passed: S1/S2 16+16, V2 plan domain, 21-knot Hermite, 12.50 mm/s, stopping reserve, protection and trial IDs. No SDK calls.
+exit=0
+
+=== Python p4_2_force_inference.py --self-test (exit 0) ===
+Frozen force model, V2 seal, model and code verified; 4/4 tampered copies rejected.
+Causal current update, force units, native history, strict domain and same-launch anchor latch passed.
+P4-2 offline self-test passed.
+
+=== Python p4_3_val_evaluate.py --self-test (exit 0) ===
+Frozen criteria/AI hashes, S1/S2 matrix and truncated trial list passed.
+Native tick wrap, inserted gap rejection, causal single/PVT grids and +486 truth-only shift passed.
+Single PASS, cross-day 32-trial PASS, same-day FAIL, target/floor and session FAIL preservation passed.
+F_min all/warm false positives, by-force detection, 5/15 gf latency and gap reset passed.
+Raw input SHA-256, manifest duplication and JSON/Markdown/CSV output passed.
+P4-3 offline self-test passed.
+
+=== PE delay-load audit (exit 0) ===
+Release
+
+  Image has the following delay load dependencies:
+    gts.dll
+Debug
+  Image has the following delay load dependencies:
+    gts.dll
+
+=== Native/Python schedule comparison (exit 0) ===
+Release: C++ and Python S1/S2 schedule entries match (32/32)
+Debug: C++ and Python S1/S2 schedule entries match (32/32)
+
+=== Synthetic S1/S2 end-to-end failure-path scoring (test exit 0) ===
+S1: hashed 50 raw files + manifest, parsed 16 captures, independently evaluated: FAIL
+S2: hashed 50 raw files + manifest, parsed 16 captures, independently evaluated: FAIL
+Cross-day pooled 32-file-group scoring: FAIL; all 3 reports written; raw tampering rejected.
+Full synthetic S1/S2 capture and evaluation pipeline passed; temporary directory removed.
+
+=== Build intermediate cleanup and final SHA-256 hashes ===
+Removed obj/x64/Release/p4_3_independent_val
+E:\A_ZQY\ZR_Experiment\分项实验\04_电流与接触力标定\bin\x64\Release\p4_3_independent_val\ZRP4IndependentVal.exe [476672 bytes]
+Removed obj/x64/Debug/p4_3_independent_val
+E:\A_ZQY\ZR_Experiment\分项实验\04_电流与接触力标定\bin\x64\Debug\p4_3_independent_val\ZRP4IndependentVal.exe [1065984 bytes]
+eb0253d417c2773af2f2ae733bf4836c554c70bc6dce2bfd1b7a95c2727f52b7  models/p4_2_force_model_v1.json
+c306e724ae60748f0c4f099ea4906f8cbe48ed4cde6a25618273ebb6f2dc5bf3  models/Z-P4-3-VAL-01_冻结评分标准_20261207.json
+decf8526bf0dd3504e95960cdb3e0fdbeb37c98476dc9f94d1a96fb2dee62e4d  models/p4_0_ai_link_v1.json
+8c2279dc5775329cee5789d5583c1603ad0069e84e00e96beb6c55e5b602baf8  models/p4_0_hard_spring_v1.json
+0b222aabb847e384e6cb6eb0253cda73889dce1b1e12ec553c3185b6998c8587  ../03_摩擦与残差补偿/空载基准_V2/freeze/freeze_seal.json
+38724712ab5fbf289bf3082c33d92ba7436bbfeaa2deacc9e829fe4c7af8c954  ../03_摩擦与残差补偿/空载基准_V2/冻结前定型_Z-V2-DEV/release/Z-V2-MODEL-01_frozen_model.json
+7ad64dbda0f6e8af10f648da98fa28d854f3c238f2ae9071249a24a9dd5d5f70  ../03_摩擦与残差补偿/空载基准_V2/冻结前定型_Z-V2-DEV/release/v2_frozen_inference.py
+737209f4811bf8b0ea6c5458a345d4c266428f039d5a6041308e6541a8fc83a8  ../03_摩擦与残差补偿/空载基准_V2/方法对比_MLP基线/results/frozen_baseline/mlp_frozen_model.npz
+83b7cd739eb7c615ad171f446bf647221be7ba0dc93bb0ecaf4ff360f94ac212  src/p4_1_loaded_dev.cpp
+78dfb8fe713ba9b0d4fb520a500def633f383edf468d133999fb07b43b93f5d5  scripts/p4_1_dev_replay.py

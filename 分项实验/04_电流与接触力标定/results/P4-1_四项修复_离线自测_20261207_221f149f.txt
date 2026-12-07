@@ -1,0 +1,100 @@
+Release x64 /W4: 0 errors, 0 warnings. Debug x64 /W4: 0 errors, 0 warnings.
+== Release x64 --plan ==
+Z-P4-1-DEV-01 硬弹簧带载动态采集，6 通道 Watch，50 us，300000 帧。
+停泊 10500 pulse，接触风险线 16000 pulse，退回 5 mm/s、100 mm/s²。
+保护 18450 pulse / AI 3.70 V / 电流预警 1333 raw、停轴 1500 raw / 跟随 500 pulse / 50 ms。
+pilot_4
+Block 0 T01_G0_v10 10500 → 16000 → 16000 pulse，10 mm/s，200 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+Block 0 T02_G1_1p0N_v4 10500 → 17179 → 17179 pulse，4 mm/s，150 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+Block 0 T03_G1_3p0N_v10 10500 → 18266 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+Block 0 T04_G2_3p0N_pvt 10500 → 16000 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.665/10.6219 mm/s，峰加 81.7672 mm/s²，Hermite 通过
+dev_32
+Block 1 T01_G0_v10 10500 → 16000 → 16000 pulse，10 mm/s，200 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+Block 1 T02_G1_2p0N_v4 10500 → 17786 → 17786 pulse，4 mm/s，150 mm/s²，2 N，hold 2500 ms，V2 计划域通过
+Block 1 T03_G1_1p0N_v4 10500 → 17179 → 17179 pulse，4 mm/s，150 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+Block 1 T04_G3_0p2_3p0N_pvt 10500 → 16642 → 18266 pulse，4 mm/s，150 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 4.06/7.6125 mm/s，峰加 58.6011 mm/s²，Hermite 通过
+Block 1 T05_G1_2p0N_v10 10500 → 17786 → 17786 pulse，10 mm/s，200 mm/s²，2 N，hold 2500 ms，V2 计划域通过
+Block 1 T06_G2_2p0N_pvt 10500 → 16000 → 17786 pulse，10 mm/s，200 mm/s²，2 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 4.465/8.37187 mm/s，峰加 64.4467 mm/s²，Hermite 通过
+Block 1 T07_G0_v4 10500 → 16000 → 16000 pulse，4 mm/s，150 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+Block 1 T08_G2_3p0N_pvt 10500 → 16000 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.665/10.6219 mm/s，峰加 81.7672 mm/s²，Hermite 通过
+Block 1 T09_G1_1p0N_v10 10500 → 17179 → 17179 pulse，10 mm/s，200 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+Block 1 T10_G1_0p5N_v10 10500 → 16848 → 16848 pulse，10 mm/s，200 mm/s²，0.5 N，hold 2500 ms，V2 计划域通过
+Block 1 T11_G1_0p2N_v10 10500 → 16642 → 16642 pulse，10 mm/s，200 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+Block 1 T12_G1_3p0N_v4 10500 → 18266 → 18266 pulse，4 mm/s，150 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+Block 1 T13_G1_0p2N_v4 10500 → 16642 → 16642 pulse，4 mm/s，150 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+Block 1 T14_G2_1p0N_pvt 10500 → 16000 → 17179 pulse，10 mm/s，200 mm/s²，1 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～300 ms，步长 15 ms，均速/峰速 3.93/7.36875 mm/s，峰加 75.6329 mm/s²，Hermite 通过
+Block 1 T15_G1_0p5N_v4 10500 → 16848 → 16848 pulse，4 mm/s，150 mm/s²，0.5 N，hold 2500 ms，V2 计划域通过
+Block 1 T16_G1_3p0N_v10 10500 → 18266 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+Block 2 T17_G0_v10 10500 → 16000 → 16000 pulse，10 mm/s，200 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+Block 2 T18_G1_0p2N_v4 10500 → 16642 → 16642 pulse，4 mm/s，150 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+Block 2 T19_G3_0p2_3p0N_pvt 10500 → 16642 → 18266 pulse，4 mm/s，150 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 4.06/7.6125 mm/s，峰加 58.6011 mm/s²，Hermite 通过
+Block 2 T20_G1_3p0N_v10 10500 → 18266 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+Block 2 T21_G2_1p0N_pvt 10500 → 16000 → 17179 pulse，10 mm/s，200 mm/s²，1 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～300 ms，步长 15 ms，均速/峰速 3.93/7.36875 mm/s，峰加 75.6329 mm/s²，Hermite 通过
+Block 2 T22_G1_2p0N_v4 10500 → 17786 → 17786 pulse，4 mm/s，150 mm/s²，2 N，hold 2500 ms，V2 计划域通过
+Block 2 T23_G1_0p5N_v4 10500 → 16848 → 16848 pulse，4 mm/s，150 mm/s²，0.5 N，hold 2500 ms，V2 计划域通过
+Block 2 T24_G1_0p5N_v10 10500 → 16848 → 16848 pulse，10 mm/s，200 mm/s²，0.5 N，hold 2500 ms，V2 计划域通过
+Block 2 T25_G1_1p0N_v10 10500 → 17179 → 17179 pulse，10 mm/s，200 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+Block 2 T26_G1_0p2N_v10 10500 → 16642 → 16642 pulse，10 mm/s，200 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+Block 2 T27_G2_3p0N_pvt 10500 → 16000 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.665/10.6219 mm/s，峰加 81.7672 mm/s²，Hermite 通过
+Block 2 T28_G1_2p0N_v10 10500 → 17786 → 17786 pulse，10 mm/s，200 mm/s²，2 N，hold 2500 ms，V2 计划域通过
+Block 2 T29_G1_3p0N_v4 10500 → 18266 → 18266 pulse，4 mm/s，150 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+Block 2 T30_G2_2p0N_pvt 10500 → 16000 → 17786 pulse，10 mm/s，200 mm/s²，2 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 4.465/8.37187 mm/s，峰加 64.4467 mm/s²，Hermite 通过
+Block 2 T31_G0_v4 10500 → 16000 → 16000 pulse，4 mm/s，150 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+Block 2 T32_G1_1p0N_v4 10500 → 17179 → 17179 pulse，4 mm/s，150 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+Exit 0
+== Release x64 --self-test ==
+Endpoint tolerances 10/25 pulse and independent planner tolerance passed.
+P4-1 offline self-test passed: 4 + 32 schedule, 21-knot Hermite, protection, and trial IDs. No SDK calls.
+Exit 0
+== Debug x64 --plan ==
+Z-P4-1-DEV-01 硬弹簧带载动态采集，6 通道 Watch，50 us，300000 帧。
+停泊 10500 pulse，接触风险线 16000 pulse，退回 5 mm/s、100 mm/s²。
+保护 18450 pulse / AI 3.70 V / 电流预警 1333 raw、停轴 1500 raw / 跟随 500 pulse / 50 ms。
+pilot_4
+Block 0 T01_G0_v10 10500 → 16000 → 16000 pulse，10 mm/s，200 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+Block 0 T02_G1_1p0N_v4 10500 → 17179 → 17179 pulse，4 mm/s，150 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+Block 0 T03_G1_3p0N_v10 10500 → 18266 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+Block 0 T04_G2_3p0N_pvt 10500 → 16000 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.665/10.6219 mm/s，峰加 81.7672 mm/s²，Hermite 通过
+dev_32
+Block 1 T01_G0_v10 10500 → 16000 → 16000 pulse，10 mm/s，200 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+Block 1 T02_G1_2p0N_v4 10500 → 17786 → 17786 pulse，4 mm/s，150 mm/s²，2 N，hold 2500 ms，V2 计划域通过
+Block 1 T03_G1_1p0N_v4 10500 → 17179 → 17179 pulse，4 mm/s，150 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+Block 1 T04_G3_0p2_3p0N_pvt 10500 → 16642 → 18266 pulse，4 mm/s，150 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 4.06/7.6125 mm/s，峰加 58.6011 mm/s²，Hermite 通过
+Block 1 T05_G1_2p0N_v10 10500 → 17786 → 17786 pulse，10 mm/s，200 mm/s²，2 N，hold 2500 ms，V2 计划域通过
+Block 1 T06_G2_2p0N_pvt 10500 → 16000 → 17786 pulse，10 mm/s，200 mm/s²，2 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 4.465/8.37187 mm/s，峰加 64.4467 mm/s²，Hermite 通过
+Block 1 T07_G0_v4 10500 → 16000 → 16000 pulse，4 mm/s，150 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+Block 1 T08_G2_3p0N_pvt 10500 → 16000 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.665/10.6219 mm/s，峰加 81.7672 mm/s²，Hermite 通过
+Block 1 T09_G1_1p0N_v10 10500 → 17179 → 17179 pulse，10 mm/s，200 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+Block 1 T10_G1_0p5N_v10 10500 → 16848 → 16848 pulse，10 mm/s，200 mm/s²，0.5 N，hold 2500 ms，V2 计划域通过
+Block 1 T11_G1_0p2N_v10 10500 → 16642 → 16642 pulse，10 mm/s，200 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+Block 1 T12_G1_3p0N_v4 10500 → 18266 → 18266 pulse，4 mm/s，150 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+Block 1 T13_G1_0p2N_v4 10500 → 16642 → 16642 pulse，4 mm/s，150 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+Block 1 T14_G2_1p0N_pvt 10500 → 16000 → 17179 pulse，10 mm/s，200 mm/s²，1 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～300 ms，步长 15 ms，均速/峰速 3.93/7.36875 mm/s，峰加 75.6329 mm/s²，Hermite 通过
+Block 1 T15_G1_0p5N_v4 10500 → 16848 → 16848 pulse，4 mm/s，150 mm/s²，0.5 N，hold 2500 ms，V2 计划域通过
+Block 1 T16_G1_3p0N_v10 10500 → 18266 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+Block 2 T17_G0_v10 10500 → 16000 → 16000 pulse，10 mm/s，200 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+Block 2 T18_G1_0p2N_v4 10500 → 16642 → 16642 pulse，4 mm/s，150 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+Block 2 T19_G3_0p2_3p0N_pvt 10500 → 16642 → 18266 pulse，4 mm/s，150 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 4.06/7.6125 mm/s，峰加 58.6011 mm/s²，Hermite 通过
+Block 2 T20_G1_3p0N_v10 10500 → 18266 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+Block 2 T21_G2_1p0N_pvt 10500 → 16000 → 17179 pulse，10 mm/s，200 mm/s²，1 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～300 ms，步长 15 ms，均速/峰速 3.93/7.36875 mm/s，峰加 75.6329 mm/s²，Hermite 通过
+Block 2 T22_G1_2p0N_v4 10500 → 17786 → 17786 pulse，4 mm/s，150 mm/s²，2 N，hold 2500 ms，V2 计划域通过
+Block 2 T23_G1_0p5N_v4 10500 → 16848 → 16848 pulse，4 mm/s，150 mm/s²，0.5 N，hold 2500 ms，V2 计划域通过
+Block 2 T24_G1_0p5N_v10 10500 → 16848 → 16848 pulse，10 mm/s，200 mm/s²，0.5 N，hold 2500 ms，V2 计划域通过
+Block 2 T25_G1_1p0N_v10 10500 → 17179 → 17179 pulse，10 mm/s，200 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+Block 2 T26_G1_0p2N_v10 10500 → 16642 → 16642 pulse，10 mm/s，200 mm/s²，0.2 N，hold 2500 ms，V2 计划域通过
+Block 2 T27_G2_3p0N_pvt 10500 → 16000 → 18266 pulse，10 mm/s，200 mm/s²，3 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 5.665/10.6219 mm/s，峰加 81.7672 mm/s²，Hermite 通过
+Block 2 T28_G1_2p0N_v10 10500 → 17786 → 17786 pulse，10 mm/s，200 mm/s²，2 N，hold 2500 ms，V2 计划域通过
+Block 2 T29_G1_3p0N_v4 10500 → 18266 → 18266 pulse，4 mm/s，150 mm/s²，3 N，hold 2500 ms，V2 计划域通过
+Block 2 T30_G2_2p0N_pvt 10500 → 16000 → 17786 pulse，10 mm/s，200 mm/s²，2 N，hold 2500 ms，V2 计划域通过，PVT 21 节点 0～400 ms，步长 20 ms，均速/峰速 4.465/8.37187 mm/s，峰加 64.4467 mm/s²，Hermite 通过
+Block 2 T31_G0_v4 10500 → 16000 → 16000 pulse，4 mm/s，150 mm/s²，0 N，hold 2000 ms，V2 计划域通过
+Block 2 T32_G1_1p0N_v4 10500 → 17179 → 17179 pulse，4 mm/s，150 mm/s²，1 N，hold 2500 ms，V2 计划域通过
+Exit 0
+== Debug x64 --self-test ==
+Endpoint tolerances 10/25 pulse and independent planner tolerance passed.
+P4-1 offline self-test passed: 4 + 32 schedule, 21-knot Hermite, protection, and trial IDs. No SDK calls.
+Exit 0
+== Python --self-test ==
+Validated frozen V2 plus MLP seeds 42/43/44, 11 variants, two held-out blocks and 704 trial-phase rows.
+P4-1 offline self-test passed: native tick wrap/gap, 5 ms hold tolerance, motion-epoch grids, paused-history reset/anchor lock, +486-frame alignment, SHA-256, CV and reports.
+Exit 0
+Build and replay temporary directories absent.

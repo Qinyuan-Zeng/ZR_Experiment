@@ -1,0 +1,302 @@
+{
+  "model_id": "ZR_P4_0_HARD_SPRING_V1",
+  "status": "characterized_for_P4_1_mainline",
+  "characterization_date": "2026-12-04",
+  "archived_date": "2026-12-05",
+  "protocol_id": "Z-P4-0-HARD-01",
+  "source_sessions": {
+    "pilot_1N": "Z-P4-0-HARD_20261204-172354_036_29924",
+    "full_3p2N": "Z-P4-0-HARD_20261204-172459_905_20972"
+  },
+  "source_sha256": {
+    "models/p4_0_ai_link_v1.json": "decf8526bf0dd3504e95960cdb3e0fdbeb37c98476dc9f94d1a96fb2dee62e4d",
+    "results/Z-P4-0-HARD_20261204-172354_036_29924.hard_spring.json": "5d0af2029411cd4b3422e088f27bae2f03ad27031dd2a4e946d06846451d262e",
+    "results/Z-P4-0-HARD_20261204-172459_905_20972.hard_spring.json": "87117f0dacdf51bddb84a6f0eca10c6dc8962f1388bd99cbf9caad4e678bbb4b"
+  },
+  "unloaded_start_pulse": 15500,
+  "contact_onset_full_3p2N": {
+    "3_gf": {
+      "threshold_gf": 3,
+      "first_frame": 63154,
+      "confirmed_frame": 63353,
+      "encoder_pulse": 16532.0,
+      "minimum_duration_ms": 10
+    },
+    "5_gf": {
+      "threshold_gf": 5,
+      "first_frame": 63716,
+      "confirmed_frame": 63915,
+      "encoder_pulse": 16546.0,
+      "minimum_duration_ms": 10
+    }
+  },
+  "contact_onset_pilot_1N": {
+    "3_gf": {
+      "threshold_gf": 3,
+      "first_frame": 62055,
+      "confirmed_frame": 62254,
+      "encoder_pulse": 16507.0,
+      "minimum_duration_ms": 10
+    },
+    "5_gf": {
+      "threshold_gf": 5,
+      "first_frame": 62943,
+      "confirmed_frame": 63142,
+      "encoder_pulse": 16528.0,
+      "minimum_duration_ms": 10
+    }
+  },
+  "stiffness_full_3p2N": {
+    "overall_0p2_to_3p0_N": {
+      "band_N": [
+        0.2,
+        3.0
+      ],
+      "samples": 65136,
+      "status": "ok",
+      "xc_pulse": 16576.66022934183,
+      "k_gf_per_mm": 173.1038503226846,
+      "k_N_per_mm": 1.697568873766955,
+      "rmse_gf": 5.15575864105489,
+      "rmse_N": 0.05056072047730093,
+      "max_abs_residual_gf": 13.46166324880511,
+      "max_abs_residual_N": 0.13201381989889463,
+      "observed_force_N": [
+        0.2002628151231469,
+        2.999784431784811
+      ]
+    },
+    "piecewise_bands": [
+      {
+        "band_N": [
+          0.2,
+          1.0
+        ],
+        "samples": 21535,
+        "status": "ok",
+        "xc_pulse": 16520.360359115864,
+        "k_gf_per_mm": 155.15616026134379,
+        "k_N_per_mm": 1.521562159026907,
+        "rmse_gf": 0.5145031637781479,
+        "rmse_N": 0.005045552451064974,
+        "max_abs_residual_gf": 1.6478064579496312,
+        "max_abs_residual_N": 0.016159461200851752,
+        "observed_force_N": [
+          0.2002628151231469,
+          0.9997093216007873
+        ]
+      },
+      {
+        "band_N": [
+          1.0,
+          2.0
+        ],
+        "samples": 24274,
+        "status": "ok",
+        "xc_pulse": 16577.665211391257,
+        "k_gf_per_mm": 167.90645810046738,
+        "k_N_per_mm": 1.6465998673309483,
+        "rmse_gf": 0.6461751973229659,
+        "rmse_N": 0.006336813998827264,
+        "max_abs_residual_gf": 1.4880555363048984,
+        "max_abs_residual_N": 0.014592839825104433,
+        "observed_force_N": [
+          1.000001090398772,
+          1.9987256858998532
+        ]
+      },
+      {
+        "band_N": [
+          2.0,
+          3.0
+        ],
+        "samples": 19327,
+        "status": "ok",
+        "xc_pulse": 16836.35388219365,
+        "k_gf_per_mm": 213.47703145861516,
+        "k_N_per_mm": 2.0934945305536283,
+        "rmse_gf": 0.42581378253008073,
+        "rmse_N": 0.004175806730448616,
+        "max_abs_residual_gf": 1.4865582689876362,
+        "max_abs_residual_N": 0.014578156648567603,
+        "observed_force_N": [
+          2.000184529889776,
+          2.999784431784811
+        ]
+      }
+    ],
+    "behavior_note": "Smooth progressive hardening from 1.522 N/mm (0.2-1.0 N) to 2.093 N/mm (2.0-3.0 N); each band internal RMSE <= 0.65 gf."
+  },
+  "hysteresis_full_3p2N": {
+    "force_band_N": [
+      0.2,
+      3.0
+    ],
+    "paired_bins": 29,
+    "unaligned": {
+      "mean_gf": 8.548962076168088,
+      "median_gf": 7.4037065913488505,
+      "max_abs_gf": 19.25003636369595
+    },
+    "aligned_plus_24p31ms": {
+      "mean_gf": 13.052422914083293,
+      "median_gf": 11.645473932799575,
+      "max_abs_gf": 23.23932977653193
+    },
+    "pilot_1N_aligned_median_gf": 11.659531827117593,
+    "usage_rule": "Keep P4-1 calibration and evaluation strictly unidirectional positive compression (+1) and loaded hold."
+  },
+  "force_targets_observed_0p2_to_3p0_N": [
+    {
+      "force_N": 0.2,
+      "force_gf": 20.394324259558566,
+      "target_pulse": 16642.317429875624,
+      "source": "observed",
+      "rounded_command_pulse": 16642
+    },
+    {
+      "force_N": 0.5,
+      "force_gf": 50.98581064889641,
+      "target_pulse": 16848.1235936409,
+      "source": "observed",
+      "rounded_command_pulse": 16848
+    },
+    {
+      "force_N": 1.0,
+      "force_gf": 101.97162129779282,
+      "target_pulse": 17178.696520558184,
+      "source": "observed",
+      "rounded_command_pulse": 17179
+    },
+    {
+      "force_N": 1.5,
+      "force_gf": 152.95743194668924,
+      "target_pulse": 17493.978815597646,
+      "source": "observed",
+      "rounded_command_pulse": 17494
+    },
+    {
+      "force_N": 2.0,
+      "force_gf": 203.94324259558564,
+      "target_pulse": 17785.549284034347,
+      "source": "observed",
+      "rounded_command_pulse": 17786
+    },
+    {
+      "force_N": 2.5,
+      "force_gf": 254.92905324448205,
+      "target_pulse": 18032.348586002474,
+      "source": "observed",
+      "rounded_command_pulse": 18032
+    },
+    {
+      "force_N": 3.0,
+      "force_gf": 305.9148638933785,
+      "target_pulse": 18266.480699868232,
+      "source": "observed",
+      "rounded_command_pulse": 18266
+    }
+  ],
+  "repeatability_pilot_vs_full": [
+    {
+      "force_N": 0.2,
+      "pilot_pulse": 16640.82627890274,
+      "full_pulse": 16642.317429875624,
+      "delta_pulse_full_minus_pilot": 1.4911509728844976
+    },
+    {
+      "force_N": 0.5,
+      "pilot_pulse": 16845.272142359616,
+      "full_pulse": 16848.1235936409,
+      "delta_pulse_full_minus_pilot": 2.8514512812835164
+    },
+    {
+      "force_N": 1.0,
+      "pilot_pulse": 17180.24894029731,
+      "full_pulse": 17178.696520558184,
+      "delta_pulse_full_minus_pilot": -1.5524197391277994
+    }
+  ],
+  "phase5_0p4s_quintic_v2_check": {
+    "model": "quintic (10u^3 - 15u^4 + 6u^5)",
+    "duration_s": 0.4,
+    "start_pulse": 16642.317429875624,
+    "end_pulse": 18266.480699868232,
+    "start_source": "observed",
+    "end_source": "observed",
+    "approach_start_pulse": 10500,
+    "unloaded_approach_to_xc_pulse": 6076.660229341829,
+    "approach_to_3gf_touch_pulse": 6032.0,
+    "v2_domain": {
+      "position_pulse": [
+        10000,
+        22000
+      ],
+      "speed_mm_s": [
+        2,
+        20
+      ],
+      "acceleration_mm_s2": [
+        50,
+        600
+      ]
+    },
+    "velocity_acceleration_scope": "Average and peak speed, and peak absolute acceleration. Quintic endpoints are at rest.",
+    "all_force_targets_observed": true,
+    "status": "evaluated",
+    "travel_pulse": 1624.1632699926085,
+    "travel_mm": 1.6241632699926085,
+    "average_speed_mm_s": 4.060408174981521,
+    "peak_speed_mm_s": 7.6132653280903515,
+    "peak_acceleration_mm_s2": 58.60694382113345,
+    "checks": {
+      "position": true,
+      "average_speed": true,
+      "peak_speed": true,
+      "peak_acceleration": true,
+      "precontact_approach_available": true
+    },
+    "within_v2_domain": true
+  },
+  "high_load_current_and_preview": {
+    "peak_hold_pulse": 18393.0,
+    "peak_hold_force_N": 3.2425360717079488,
+    "peak_hold_force_gf": 330.64666034863575,
+    "current": {
+      "absolute_peak_signed_raw": 1237,
+      "absolute_peak_signed_A": 1.4844,
+      "positive_peak_raw": 1237,
+      "negative_peak_raw": 391,
+      "peak_hold_median_raw": 1170.0,
+      "peak_hold_median_A": 1.404,
+      "A_per_raw": 0.0012
+    },
+    "quasistatic_KF_preview_0p2_to_3p0_N": {
+      "basis": "Frozen position_B_primary_v1; 0.5 mm/s positive-motion friction remains in the intercept.",
+      "usage": "Preview only. Formal P4-1 calibration uses Z-V2-MODEL-01.",
+      "status": "ok",
+      "samples": 65136,
+      "slope_gf_per_raw": 0.5229867749352844,
+      "slope_N_per_A": 4.273956880349257,
+      "intercept_gf": -43.35262067378025,
+      "intercept_N": -0.42514397753052713,
+      "rmse_gf": 3.621413427056281,
+      "rmse_N": 0.03551393398444148,
+      "peak_abs_residual_gf": 10.408057946393516,
+      "current_residual_range_raw": [
+        105.25,
+        665.464486493125
+      ]
+    },
+    "high_range_ai_visual_crosscheck": {
+      "status": "operator_visual_check",
+      "computed_force_gf": 330.64666034863575,
+      "operator_observed_meter_g": "approx_330",
+      "note": "Operator visually checked the L100-B display during the 2 s hold at 18,393 pulse and saw ~330 g, consistent with 330.65 gf extrapolated from p4_0_ai_link_v1.json."
+    }
+  },
+  "return_zero_drift_gf": {
+    "pilot_1N": -0.059504274749183524,
+    "full_3p2N": 0.17851282424755058
+  }
+}

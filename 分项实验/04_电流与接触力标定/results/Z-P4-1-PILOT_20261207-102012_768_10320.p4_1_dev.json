@@ -1,0 +1,352 @@
+{
+  "trial_count": 4,
+  "protocol": "Z-P4-1-DEV-01",
+  "alignment_frames": 486,
+  "alignment_ms": 24.3,
+  "scoring": "5 ms samples; hard/strict domain coverage retained; fit aligned labels in the other block; score both labels on the same frames.",
+  "trial_audit": [
+    {
+      "trial": {
+        "trial_index": "1",
+        "block": "0",
+        "trial_id": "T01_G0_v10",
+        "group": "G0",
+        "mode": "TRAP",
+        "target_force_n": "0",
+        "stage1_pulse": "16000",
+        "target_pulse": "16000",
+        "speed_mm_s": "10",
+        "acc_mm_s2": "200",
+        "pvt_duration_ms": "0",
+        "hold_ms": "2000",
+        "watch_frames": "103872",
+        "watch_discontinuities": "0",
+        "peak_force_gf_unaligned": "0.39793549066717626",
+        "peak_abs_current_raw": "592",
+        "current_warn_hit": "0",
+        "max_abs_follow_err_pulse": "24.5615234375",
+        "return_zero_drift_gf": "0.14876068687295882",
+        "outcome": "complete",
+        "watch_file": "Z-P4-1-PILOT_20261207-102012_768_10320/T01_G0_v10.watch.csv",
+        "events_file": "Z-P4-1-PILOT_20261207-102012_768_10320/T01_G0_v10.events.csv"
+      },
+      "v2_coverage": {
+        "Startup": {
+          "expected": 10,
+          "strict": 10,
+          "history_known": 10,
+          "aligned_valid": 10
+        },
+        "PreContact": {
+          "expected": 119,
+          "strict": 119,
+          "history_known": 119,
+          "aligned_valid": 119
+        },
+        "Loading": {
+          "expected": 0,
+          "strict": 0,
+          "history_known": 0,
+          "aligned_valid": 0
+        },
+        "Arrival": {
+          "expected": 40,
+          "strict": 40,
+          "history_known": 40,
+          "aligned_valid": 40
+        },
+        "Hold_0_0p2": {
+          "expected": 40,
+          "strict": 40,
+          "history_known": 40,
+          "aligned_valid": 40
+        },
+        "Hold_0p2_1p0": {
+          "expected": 160,
+          "strict": 160,
+          "history_known": 160,
+          "aligned_valid": 160
+        },
+        "Hold_1p0_2p0": {
+          "expected": 200,
+          "strict": 200,
+          "history_known": 200,
+          "aligned_valid": 200
+        },
+        "Hold_0p2_2p0": {
+          "expected": 360,
+          "strict": 360,
+          "history_known": 360,
+          "aligned_valid": 360
+        }
+      },
+      "empty_cruise_samples": 99,
+      "precontact_force_ge_5gf_samples": 0
+    },
+    {
+      "trial": {
+        "trial_index": "2",
+        "block": "0",
+        "trial_id": "T02_G1_1p0N_v4",
+        "group": "G1",
+        "mode": "TRAP",
+        "target_force_n": "1",
+        "stage1_pulse": "17179",
+        "target_pulse": "17179",
+        "speed_mm_s": "4",
+        "acc_mm_s2": "150",
+        "pvt_duration_ms": "0",
+        "hold_ms": "2500",
+        "watch_frames": "141219",
+        "watch_discontinuities": "0",
+        "peak_force_gf_unaligned": "103.39983508150385",
+        "peak_abs_current_raw": "808",
+        "current_warn_hit": "0",
+        "max_abs_follow_err_pulse": "43.625",
+        "return_zero_drift_gf": "0.059504274749183524",
+        "outcome": "complete",
+        "watch_file": "Z-P4-1-PILOT_20261207-102012_768_10320/T02_G1_1p0N_v4.watch.csv",
+        "events_file": "Z-P4-1-PILOT_20261207-102012_768_10320/T02_G1_1p0N_v4.events.csv"
+      },
+      "v2_coverage": {
+        "Startup": {
+          "expected": 10,
+          "strict": 10,
+          "history_known": 10,
+          "aligned_valid": 10
+        },
+        "PreContact": {
+          "expected": 268,
+          "strict": 268,
+          "history_known": 268,
+          "aligned_valid": 268
+        },
+        "Loading": {
+          "expected": 51,
+          "strict": 51,
+          "history_known": 51,
+          "aligned_valid": 51
+        },
+        "Arrival": {
+          "expected": 40,
+          "strict": 40,
+          "history_known": 40,
+          "aligned_valid": 40
+        },
+        "Hold_0_0p2": {
+          "expected": 40,
+          "strict": 40,
+          "history_known": 40,
+          "aligned_valid": 40
+        },
+        "Hold_0p2_1p0": {
+          "expected": 160,
+          "strict": 160,
+          "history_known": 160,
+          "aligned_valid": 160
+        },
+        "Hold_1p0_2p0": {
+          "expected": 200,
+          "strict": 200,
+          "history_known": 200,
+          "aligned_valid": 200
+        },
+        "Hold_0p2_2p0": {
+          "expected": 360,
+          "strict": 360,
+          "history_known": 360,
+          "aligned_valid": 360
+        }
+      },
+      "empty_cruise_samples": 268,
+      "precontact_force_ge_5gf_samples": 0
+    },
+    {
+      "trial": {
+        "trial_index": "3",
+        "block": "0",
+        "trial_id": "T03_G1_3p0N_v10",
+        "group": "G1",
+        "mode": "TRAP",
+        "target_force_n": "3",
+        "stage1_pulse": "18266",
+        "target_pulse": "18266",
+        "speed_mm_s": "10",
+        "acc_mm_s2": "200",
+        "pvt_duration_ms": "0",
+        "hold_ms": "2500",
+        "watch_frames": "133436",
+        "watch_discontinuities": "0",
+        "peak_force_gf_unaligned": "304.22676235999825",
+        "peak_abs_current_raw": "1183",
+        "current_warn_hit": "0",
+        "max_abs_follow_err_pulse": "86.64990234375",
+        "return_zero_drift_gf": "0.14876068687295882",
+        "outcome": "complete",
+        "watch_file": "Z-P4-1-PILOT_20261207-102012_768_10320/T03_G1_3p0N_v10.watch.csv",
+        "events_file": "Z-P4-1-PILOT_20261207-102012_768_10320/T03_G1_3p0N_v10.events.csv"
+      },
+      "v2_coverage": {
+        "Startup": {
+          "expected": 10,
+          "strict": 10,
+          "history_known": 10,
+          "aligned_valid": 10
+        },
+        "PreContact": {
+          "expected": 106,
+          "strict": 106,
+          "history_known": 106,
+          "aligned_valid": 106
+        },
+        "Loading": {
+          "expected": 105,
+          "strict": 105,
+          "history_known": 105,
+          "aligned_valid": 105
+        },
+        "Arrival": {
+          "expected": 40,
+          "strict": 40,
+          "history_known": 40,
+          "aligned_valid": 40
+        },
+        "Hold_0_0p2": {
+          "expected": 40,
+          "strict": 40,
+          "history_known": 40,
+          "aligned_valid": 40
+        },
+        "Hold_0p2_1p0": {
+          "expected": 160,
+          "strict": 160,
+          "history_known": 160,
+          "aligned_valid": 160
+        },
+        "Hold_1p0_2p0": {
+          "expected": 200,
+          "strict": 200,
+          "history_known": 200,
+          "aligned_valid": 200
+        },
+        "Hold_0p2_2p0": {
+          "expected": 360,
+          "strict": 360,
+          "history_known": 360,
+          "aligned_valid": 360
+        }
+      },
+      "empty_cruise_samples": 104,
+      "precontact_force_ge_5gf_samples": 0
+    },
+    {
+      "trial": {
+        "trial_index": "4",
+        "block": "0",
+        "trial_id": "T04_G2_3p0N_pvt",
+        "group": "G2",
+        "mode": "SEG_PVT",
+        "target_force_n": "3",
+        "stage1_pulse": "16000",
+        "target_pulse": "18266",
+        "speed_mm_s": "10",
+        "acc_mm_s2": "200",
+        "pvt_duration_ms": "400",
+        "hold_ms": "2500",
+        "watch_frames": "158568",
+        "watch_discontinuities": "0",
+        "peak_force_gf_unaligned": "303.18543755188756",
+        "peak_abs_current_raw": "1177",
+        "current_warn_hit": "0",
+        "max_abs_follow_err_pulse": "77.576446533203125",
+        "return_zero_drift_gf": "0.11900854949836705",
+        "outcome": "complete",
+        "watch_file": "Z-P4-1-PILOT_20261207-102012_768_10320/T04_G2_3p0N_pvt.watch.csv",
+        "events_file": "Z-P4-1-PILOT_20261207-102012_768_10320/T04_G2_3p0N_pvt.events.csv"
+      },
+      "v2_coverage": {
+        "Startup": {
+          "expected": 20,
+          "strict": 20,
+          "history_known": 20,
+          "aligned_valid": 20
+        },
+        "PreContact": {
+          "expected": 118,
+          "strict": 118,
+          "history_known": 118,
+          "aligned_valid": 118
+        },
+        "Loading": {
+          "expected": 106,
+          "strict": 106,
+          "history_known": 106,
+          "aligned_valid": 106
+        },
+        "Arrival": {
+          "expected": 40,
+          "strict": 40,
+          "history_known": 40,
+          "aligned_valid": 40
+        },
+        "Hold_0_0p2": {
+          "expected": 40,
+          "strict": 40,
+          "history_known": 40,
+          "aligned_valid": 40
+        },
+        "Hold_0p2_1p0": {
+          "expected": 160,
+          "strict": 160,
+          "history_known": 160,
+          "aligned_valid": 160
+        },
+        "Hold_1p0_2p0": {
+          "expected": 200,
+          "strict": 200,
+          "history_known": 200,
+          "aligned_valid": 200
+        },
+        "Hold_0p2_2p0": {
+          "expected": 360,
+          "strict": 360,
+          "history_known": 360,
+          "aligned_valid": 360
+        }
+      },
+      "empty_cruise_samples": 99,
+      "precontact_force_ge_5gf_samples": 0
+    }
+  ],
+  "calibration_status": "pilot_only_no_cross_block_fit",
+  "session_id": "Z-P4-1-PILOT_20261207-102012_768_10320",
+  "input_sha256": {
+    "manifest/Z-P4-1-PILOT_20261207-102012_768_10320.txt": "7ed872e433010c1015ef7ffcbde9442cfea57761330c760ad708bfe9f40e96db",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320.trials.csv": "44a1c51d0dd5719bad7067bd5002ceee0a75e6cc5b2c39b22c3972093abb166b",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320.monitor.csv": "ae8da2742ee820c7f04472cbe74499737a81fa982c21d6eaca5653cbac65a23a",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320/T01_G0_v10.watch.csv": "691bf0cf475617615de356f34f04cce91fd0a647e80a9e8fcaa5bb56cc40b37c",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320/T01_G0_v10.batches.csv": "2b5f1c71f5c2dc6cbad82fdc511eae607f01e71bd6dd9a40c095bf730dcdc36b",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320/T01_G0_v10.events.csv": "a6aadfc3f6880db56b1a9ff46889ba7e621ae9d5c64f7d36fa10e76096af2d01",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320/T02_G1_1p0N_v4.watch.csv": "e3da18b515ad749fab108ac09cd5f21f08c276da32437d1094a3339a70a44db4",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320/T02_G1_1p0N_v4.batches.csv": "44e4c9cfcc733c649322763568fd0e9134217db2c80ff182e80954b72afa0eac",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320/T02_G1_1p0N_v4.events.csv": "0faed4033014322fd23d3112f257e7f9b8bdaf9e7b1897443f6fa4f64bf1822f",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320/T03_G1_3p0N_v10.watch.csv": "af31fc2de81ae8ecfa30d6db6733c22c44e42717af22921d2ad654d792c9237e",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320/T03_G1_3p0N_v10.batches.csv": "faf6acea24990907fad62dd8423e1437414d08a5a22b4d5e626f805a908c208a",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320/T03_G1_3p0N_v10.events.csv": "d320f13a9dfda6a296642f1e390f2300de8f2612c8129c8f6ed103f5f714bb13",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320/T04_G2_3p0N_pvt.watch.csv": "4df06f0b44fdee8e3bb6a6520a404b48d1603c500fdb159dd023562640a7fd48",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320/T04_G2_3p0N_pvt.batches.csv": "81b255fdcb7230b4e677a5a87163d15d5345c2cdc7d4d266588fa5d67b7b73ee",
+    "data/raw/Z-P4-1-PILOT_20261207-102012_768_10320/T04_G2_3p0N_pvt.events.csv": "c4c36735214274d0a4740e7a1e0c6b44d0aa08c3509bcc87d95c4b9eb0f1fce3"
+  },
+  "frozen_input_sha256": {
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\freeze\\freeze_seal.json": "0b222aabb847e384e6cb6eb0253cda73889dce1b1e12ec553c3185b6998c8587",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\方法对比_MLP基线\\results\\frozen_baseline\\mlp_frozen_model.npz": "737209f4811bf8b0ea6c5458a345d4c266428f039d5a6041308e6541a8fc83a8",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\04_电流与接触力标定\\models\\p4_0_ai_link_v1.json": "decf8526bf0dd3504e95960cdb3e0fdbeb37c98476dc9f94d1a96fb2dee62e4d",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\04_电流与接触力标定\\models\\p4_0_hard_spring_v1.json": "8c2279dc5775329cee5789d5583c1603ad0069e84e00e96beb6c55e5b602baf8",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\01_位置相关空载电流辨识\\models\\position_B_primary_v1.json": "e854bcf3816a68e2b3a3952936c7fb1ef970fb2979cdd947c788e3a75e49e195",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\冻结前定型_Z-V2-DEV\\release\\Z-V2-MODEL-01_frozen_model.json": "38724712ab5fbf289bf3082c33d92ba7436bbfeaa2deacc9e829fe4c7af8c954",
+    "E:\\A_ZQY\\ZR_Experiment\\分项实验\\03_摩擦与残差补偿\\空载基准_V2\\冻结前定型_Z-V2-DEV\\release\\v2_frozen_inference.py": "7ad64dbda0f6e8af10f648da98fa28d854f3c238f2ae9071249a24a9dd5d5f70"
+  },
+  "first_trial_preceding_direction": 1,
+  "first_trial_history_source": "observed transfer",
+  "startup_evidence": "not_verified"
+}

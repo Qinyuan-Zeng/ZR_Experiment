@@ -1,0 +1,5 @@
+trial_id,block,peak_abs_current_raw,watch_frames
+T01_G0_v10,0,592,103872
+T02_G1_1p0N_v4,0,808,141219
+T03_G1_3p0N_v10,0,1183,133436
+T04_G2_3p0N_pvt,0,1177,158568

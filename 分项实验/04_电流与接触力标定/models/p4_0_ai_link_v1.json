@@ -1,0 +1,183 @@
+{
+  "model_id": "ZR_P4_0_AI_LINK_V1",
+  "status": "frozen_under_current_L100B_settings",
+  "calibration_date": "2026-12-04",
+  "platform": {
+    "axis": "ZRA a33 (core 2, axis 1)",
+    "pulse_per_mm": 1000,
+    "adc_channel": 1,
+    "watch_core_period_ns": 50000,
+    "watch_6ch_codes": [
+      1201,
+      30000,
+      61201,
+      6000,
+      6001,
+      33000
+    ],
+    "watch_6ch_names": [
+      "PRF_LOOP",
+      "ENC_POS",
+      "ATL_TORQUE",
+      "PRF_POS",
+      "PRF_VEL",
+      "AI"
+    ],
+    "watch_6ch_verified_session": "Z-P4-0-W6_20261204-112005_836_47928",
+    "watch_6ch_verified_frames": 40218,
+    "watch_6ch_verified_threshold_frames": 6100805,
+    "instrument_filter_setting_policy": "keep_as_is_20261204"
+  },
+  "source_sessions": {
+    "watch_6ch_probe": "Z-P4-0-W6_20261204-112005_836_47928",
+    "ai_staircase_calibration": [
+      "Z-P4-0-AI_20261204-145016_466_24068",
+      "Z-P4-0-AI_20261204-145231_986_33064"
+    ],
+    "dynamic_timing": "Z-P4-0-TIM_20261204-154226_753_39952"
+  },
+  "source_result_sha256": {
+    "results/Z-P4-0-W6_20261204-112005_836_47928.probe.json": "c77723922176bdda871a273aef46b3e0a3a5602f30653f1d617e275c79412f05",
+    "results/Z-P4-0-AI_20261204-145016_466_24068.ai_calibration.json": "64bd4ebc2bf4df90a2902621b8e46a0097f5cafd084741104023fcf2b8763283",
+    "results/Z-P4-0-AI_20261204-145231_986_33064.ai_calibration.json": "af231c730b3c83d022f74d5e4eb263271302295eb01b5b4fc10c38eb195c3aaa",
+    "results/Z-P4-0-TIM_20261204-154226_753_39952.dynamic_timing.json": "f6d2aa774bc727c72ef8d49f349dec51bbaebd61eabb6d10584d7095c03ff4aa"
+  },
+  "ai_channel_semantics": {
+    "watch_ai_equals_adc_count_1_to_1": true,
+    "session1_slope_vs_adc_count": 1.0000048013221023,
+    "session2_slope_vs_adc_count": 1.000010011992121,
+    "max_abs_median_diff_count": 1.0,
+    "nominal_adc_v_per_count": 0.00030517578125
+  },
+  "force_calibration_pooled_14pt": {
+    "model": "F = slope * signal + intercept",
+    "force_N_per_gf": 0.00980665,
+    "observed_meter_range_g": [
+      -0.4,
+      126.7
+    ],
+    "ai_sdk": {
+      "gf": {
+        "slope": 0.029752137374591762,
+        "intercept": 0.011157704797483348,
+        "rmse": 0.11902117396034233,
+        "max_abs_residual": 0.29214915529911634,
+        "cross_session_s1_to_s2_rmse": 0.09661859591947698,
+        "cross_session_s2_to_s1_rmse": 0.14464384311890643,
+        "session1_slope": 0.02974800679386105,
+        "session1_intercept": 0.0011430855490672798,
+        "session2_slope": 0.029756292034908507,
+        "session2_intercept": 0.021143310540594484
+      },
+      "N": {
+        "slope": 0.0002917687979845403,
+        "intercept": 0.00010941970575224007,
+        "rmse": 0.0011671989956181911,
+        "max_abs_residual": 0.0028650045138140794
+      }
+    },
+    "adc_v": {
+      "gf": {
+        "slope": 97.48662477553003,
+        "intercept": 0.020136354741836726,
+        "rmse": 0.11768718959504755,
+        "max_abs_residual": 0.2713835703553468,
+        "cross_session_s1_to_s2_rmse": 0.1028671567599234,
+        "cross_session_s2_to_s1_rmse": 0.13984753336254593,
+        "session1_slope": 97.46612576916468,
+        "session1_intercept": 0.012563706798054852,
+        "session2_slope": 97.50722199020578,
+        "session2_intercept": 0.027676211431533204
+      },
+      "N": {
+        "slope": 0.9560172088549516,
+        "intercept": 0.00019747018322903312,
+        "rmse": 0.001154117077842273,
+        "max_abs_residual": 0.002661363690225262
+      }
+    },
+    "zero_noise_ai_sd_sdk_range": [
+      2.164788525396158,
+      3.4695543039586614
+    ],
+    "zero_noise_force_sd_gf_range": [
+      0.06440708559452642,
+      0.10322665627998419
+    ],
+    "zero_noise_force_sd_N_range": [
+      0.0006316177459455625,
+      0.001012307688808107
+    ],
+    "range_3N_extrapolation": {
+      "target_N": 3.0,
+      "target_gf": 305.9148638933785,
+      "outside_observed_meter_range": true,
+      "projected_ai_sdk": 10281.738832310644,
+      "projected_ai_full_scale_fraction": 0.3137833439836007,
+      "projected_adc_v": 3.137812271611426,
+      "projected_adc_v_full_scale_fraction": 0.3137812271611426,
+      "note": "Current L100-B analog full scale is ~975 gf / 10 V (~0.956 N/V), not historical 9.81 N/V."
+    }
+  },
+  "dynamic_timing": {
+    "status": "common_compensation",
+    "recommended_common_delay_ms": 24.3125,
+    "recommended_lag_frames_50us": 486,
+    "recommended_lag_grid_5ms": 5,
+    "by_direction_time_component_ms": {
+      "press": 24.075,
+      "release": 24.55
+    },
+    "by_group_pure_delay_ms": {
+      "10_press": {
+        "count": 3,
+        "median_ms": 22.8,
+        "range_ms": 0.14999999999999858,
+        "dead_time_median_ms": 12.200000000000001,
+        "lpf_tau_median_ms": 10.700000000000001,
+        "dead_plus_tau_median_ms": 22.900000000000002
+      },
+      "10_release": {
+        "count": 3,
+        "median_ms": 24.85,
+        "range_ms": 0.40000000000000213,
+        "dead_time_median_ms": 13.5,
+        "lpf_tau_median_ms": 11.5,
+        "dead_plus_tau_median_ms": 24.900000000000002
+      },
+      "5_press": {
+        "count": 2,
+        "median_ms": 21.525000000000002,
+        "range_ms": 0.3500000000000014,
+        "dead_time_median_ms": 13.8,
+        "lpf_tau_median_ms": 7.7,
+        "dead_plus_tau_median_ms": 21.5
+      },
+      "5_release": {
+        "count": 2,
+        "median_ms": 25.150000000000002,
+        "range_ms": 0.0,
+        "dead_time_median_ms": 15.600000000000001,
+        "lpf_tau_median_ms": 9.600000000000001,
+        "dead_plus_tau_median_ms": 25.200000000000003
+      }
+    },
+    "spatial_component_pulse": {
+      "press": -12.749999999999986,
+      "release": 3.000000000000007
+    },
+    "usage_rule": "AI lags encoder/mechanical force by +24.3125 ms (+486 native 50 us frames / ~+5 5ms grid steps) under current L100-B settings. Apply only to offline ground-truth AI alignment when evaluating dynamic loading; always report unaligned and aligned metrics side by side. Online causal force estimation uses ENC/PRF/ATL_TORQUE only."
+  },
+  "soft_spring_reference_bounds": {
+    "unloaded_zero_pulse": 14330,
+    "linear_effective_contact_pulse": 14852.79194815938,
+    "tested_linear_range_pulse": [
+      15600,
+      20100
+    ],
+    "stiffness_gf_per_mm": 24.176666666666662,
+    "stiffness_N_per_mm": 0.23709210816666662,
+    "linear_fit_rmse_gf": 0.17906004579469947,
+    "note": "Physical light touch starts near ~14,600 pulse; linear elastic zone starts <=15,600 pulse."
+  }
+}

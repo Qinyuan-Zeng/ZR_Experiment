@@ -1,0 +1,92 @@
+{
+  "model_id": "ZR_P4_2_FORCE_MODEL_V1",
+  "status": "frozen_for_P4_3_independent_validation",
+  "frozen_date": "2026-12-07",
+  "protocol_source": "Z-P4-1-DEV-01",
+  "source_session": "Z-P4-1-DEV_20261207-103323_009_15236",
+  "source_pilot_session": "Z-P4-1-PILOT_20261207-102012_768_10320",
+  "source_sha256": {
+    "manifest/Z-P4-1-DEV_20261207-103323_009_15236.txt": "7e97d53f5281aae222502fec5eff8ebf8f21140d7c20bb43f38f5954818bf6ac",
+    "results/Z-P4-1-DEV_20261207-103323_009_15236.p4_1_dev.json": "2cf5ebb64fed8358c4e1b6039aad396714e5aedc7ad16d7f81548f49f4061d10",
+    "models/p4_0_ai_link_v1.json": "decf8526bf0dd3504e95960cdb3e0fdbeb37c98476dc9f94d1a96fb2dee62e4d",
+    "models/p4_0_hard_spring_v1.json": "8c2279dc5775329cee5789d5583c1603ad0069e84e00e96beb6c55e5b602baf8",
+    "../03_摩擦与残差补偿/空载基准_V2/freeze/freeze_seal.json": "0b222aabb847e384e6cb6eb0253cda73889dce1b1e12ec553c3185b6998c8587"
+  },
+  "unloaded_baseline": {
+    "method_id": "A2",
+    "v2_model_id": "Z-V2-MODEL-01",
+    "v2_candidate": "C0_base_clamped",
+    "v2_seal_sha256": "0b222aabb847e384e6cb6eb0253cda73889dce1b1e12ec553c3185b6998c8587",
+    "anchor_enabled": true,
+    "tau_anchor_s": 0.25,
+    "mandatory_guardrails": [
+      "contact_risk=True pre-contact latch (16,000 pulse on current hard-spring fixture)",
+      "0..50 ms startup transient blanking for contact-trigger decisions",
+      "free-air positive cruise (>=30 ms, >=2,000 pulse/s) or same-launch anchor inheritance for segmented PVT",
+      "positive (+1) free-air approach after any negative (-1) return before zeroing or loading"
+    ]
+  },
+  "force_map": {
+    "form": "linear",
+    "formula_gf": "F_hat_gf = K_F_gf_per_raw * (I_fb_raw - I0_hat_raw) + b_F_gf",
+    "formula_N": "F_hat_N = K_F_N_per_raw * (I_fb_raw - I0_hat_raw) + b_F_N",
+    "fit_scope": "All 32 trials of Z-P4-1-DEV_20261207-103323_009_15236, Loading union Hold_0p2_2p0, +486-frame (24.30 ms) aligned AI truth (n = 13,346 5 ms frames)",
+    "K_F_gf_per_raw": 0.5407741695579416,
+    "b_F_gf": -2.246705158303302,
+    "K_F_N_per_raw": 0.005303182510185388,
+    "b_F_N": -0.02203265134071708,
+    "K_F_N_per_A": 4.419318758487823,
+    "c2_gf_per_raw2": 0.0,
+    "A_per_raw": 0.0012,
+    "N_per_gf": 0.00980665,
+    "selection_rationale": "Linear model selected over quadratic based on P4-1 OOF tail trade-off: quadratic lowers joint RMSE from 4.408 to 3.864 gf but increases max abs error from 16.189 to 17.642 gf (+1.453 gf). Cross-block K_F repeatability is 0.04% (0.540661 vs 0.540886 gf/raw)."
+  },
+  "development_oof_summary_gf": {
+    "alignment_frames_50us": 486,
+    "alignment_ms": 24.3,
+    "Startup_aligned_RMSE": 19.882,
+    "PreContact_aligned_RMSE": 3.777,
+    "Loading_raw_RMSE": 18.273,
+    "Loading_aligned_RMSE": 5.877,
+    "Arrival_aligned_RMSE": 5.453,
+    "Hold_0p2_2p0_raw_RMSE": 4.129,
+    "Hold_0p2_2p0_aligned_RMSE": 4.128,
+    "Hold_0p2_2p0_aligned_P95": 8.147,
+    "joint_linear_aligned_RMSE": 4.408,
+    "joint_linear_aligned_Max": 16.189
+  },
+  "contact_threshold_F_min": {
+    "status": "candidate_not_frozen",
+    "unloaded_precontact_oof_gf": {
+      "n": 5781,
+      "P95": 2.778,
+      "P99": 4.649,
+      "P99.9": 13.793,
+      "Max": 16.189
+    },
+    "audit_candidates_for_P4_3": [
+      {
+        "name": "cand_15gf_2ticks",
+        "threshold_gf": 15.0,
+        "consecutive_5ms_ticks": 2,
+        "startup_blanking_ms": 50
+      },
+      {
+        "name": "cand_20gf_1tick",
+        "threshold_gf": 20.0,
+        "consecutive_5ms_ticks": 1,
+        "startup_blanking_ms": 50
+      }
+    ],
+    "note": "Not frozen in P4-2 because P4-1 nominal 0.2 N trials produced 5.66..6.85 gf actual hold force. P4-3 audits TPR/FPR/latency on real ~20 gf contact; downstream Stage 5 may also directly supply known contact position instead of force-threshold auto-detection."
+  },
+  "valid_domain": {
+    "platform": "ZRA a33 (core 2, axis 1, 1000 pulse/mm, DriverStudio 1.200 Arms / 1000 raw)",
+    "direction": "+1 (positive compression only)",
+    "position_pulse": [10000, 22000],
+    "speed_mm_s": [2.0, 20.0],
+    "acceleration_mm_s2": [50.0, 600.0],
+    "verified_force_range_N": [0.0, 3.0],
+    "ai_truth_caveat": "Direct 14-point AI staircase calibration covers -0.4..126.7 g (RMSE 0.119 gf); higher forces use linear extrapolation checked visually at ~330 g."
+  }
+}

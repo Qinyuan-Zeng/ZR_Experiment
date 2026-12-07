@@ -1,0 +1,74 @@
+{
+  "criteria_id": "Z-P4-3-VAL-01_FROZEN_CRITERIA_V1",
+  "protocol_id": "Z-P4-3-VAL-01",
+  "frozen_date": "2026-12-07",
+  "status": "frozen_before_independent_capture",
+  "evaluated_model": "models/p4_2_force_model_v1.json",
+  "evaluation_rules": {
+    "refit_prohibited": true,
+    "causal_5ms_grid": true,
+    "chronological_anchor_state": true,
+    "first_trial_warmup_allowed": true,
+    "report_both_raw_and_aligned": true,
+    "primary_pass_truth": "aligned_plus_486_frames_24p30ms",
+    "per_session_and_pooled_reporting": true,
+    "independent_startup_evidence_rule": "Verify via traceable card/device records; mark not_verified if PCIe card remains powered with host."
+  },
+  "phase_thresholds_gf": {
+    "Hold_0p2_2p0": {
+      "role": "primary_gate",
+      "target_RMSE_gf": 8.0,
+      "extreme_floor_RMSE_gf": 10.0,
+      "target_P95_gf": 15.0,
+      "target_RMSE_N": 0.07845,
+      "extreme_floor_RMSE_N": 0.09807
+    },
+    "Loading": {
+      "role": "primary_gate_aligned_only",
+      "target_RMSE_gf": 10.0,
+      "target_RMSE_N": 0.09807,
+      "unaligned_reported_for_reference_only": true
+    },
+    "Arrival": {
+      "role": "primary_gate",
+      "target_RMSE_gf": 9.0,
+      "target_RMSE_N": 0.08826
+    },
+    "PreContact": {
+      "role": "primary_gate",
+      "target_RMSE_gf": 6.0,
+      "target_RMSE_N": 0.05884
+    },
+    "Startup": {
+      "role": "audit_only_blanked_0_to_50ms",
+      "gating": false
+    }
+  },
+  "f_min_audit": {
+    "role": "audit_only_non_gating",
+    "metrics": [
+      "false_positive_rate_precontact_all_trials",
+      "false_positive_rate_precontact_warm_trials_T02_to_T16",
+      "detection_rate_by_target_force_level",
+      "trigger_latency_ms_relative_to_aligned_5gf_and_15gf_truth"
+    ],
+    "candidates": [
+      {
+        "name": "cand_15gf_2ticks",
+        "threshold_gf": 15.0,
+        "consecutive_5ms_ticks": 2
+      },
+      {
+        "name": "cand_20gf_1tick",
+        "threshold_gf": 20.0,
+        "consecutive_5ms_ticks": 1
+      }
+    ]
+  },
+  "data_integrity_gates": {
+    "required_trials_per_session": 16,
+    "watch_discontinuities_allowed": 0,
+    "strict_v2_domain_coverage_min_ratio": 1.0,
+    "hard_protection_triggers_allowed": 0
+  }
+}
