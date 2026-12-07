@@ -43,6 +43,16 @@
     <TargetName Condition="'$(EntryPoint)'=='a0_open_loop_handover'">ZRForceOpenLoopHandover</TargetName>
     <OutDir Condition="'$(EntryPoint)'=='p4_0_soft_contact'">$(OutDir)$(EntryPoint)\</OutDir>
     <TargetName Condition="'$(EntryPoint)'=='p4_0_soft_contact'">ZRP4SoftContact</TargetName>
+    <OutDir Condition="'$(EntryPoint)'=='p4_0_ai_staircase'">$(OutDir)$(EntryPoint)\</OutDir>
+    <TargetName Condition="'$(EntryPoint)'=='p4_0_ai_staircase'">ZRP4AiStaircase</TargetName>
+    <OutDir Condition="'$(EntryPoint)'=='p4_0_dynamic_timing'">$(OutDir)$(EntryPoint)\</OutDir>
+    <TargetName Condition="'$(EntryPoint)'=='p4_0_dynamic_timing'">ZRP4DynamicTiming</TargetName>
+    <OutDir Condition="'$(EntryPoint)'=='p4_0_hard_spring_probe'">$(OutDir)$(EntryPoint)\</OutDir>
+    <TargetName Condition="'$(EntryPoint)'=='p4_0_hard_spring_probe'">ZRP4HardSpringProbe</TargetName>
+    <OutDir Condition="'$(EntryPoint)'=='p4_1_loaded_dev'">$(OutDir)$(EntryPoint)\</OutDir>
+    <OutDir Condition="'$(EntryPoint)'=='p4_3_independent_val'">$(OutDir)$(EntryPoint)\</OutDir>
+    <TargetName Condition="'$(EntryPoint)'=='p4_1_loaded_dev'">ZRP4LoadedDev</TargetName>
+    <TargetName Condition="'$(EntryPoint)'=='p4_3_independent_val'">ZRP4IndependentVal</TargetName>
     <LocalDebuggerWorkingDirectory>$(OutDir)</LocalDebuggerWorkingDirectory>
     <DebuggerFlavor>WindowsLocalDebugger</DebuggerFlavor>
   </PropertyGroup>
@@ -58,6 +68,11 @@
       <SubSystem>Console</SubSystem>
       <AdditionalLibraryDirectories>$(ProjectDir)..\00_平台配置与基础调试\sdk\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>gts.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <DelayLoadDLLs Condition="'$(EntryPoint)'=='p4_0_ai_staircase'">gts.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+      <DelayLoadDLLs Condition="'$(EntryPoint)'=='p4_0_dynamic_timing'">gts.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+      <DelayLoadDLLs Condition="'$(EntryPoint)'=='p4_0_hard_spring_probe'">gts.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+      <DelayLoadDLLs Condition="'$(EntryPoint)'=='p4_1_loaded_dev'">gts.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
+      <DelayLoadDLLs Condition="'$(EntryPoint)'=='p4_3_independent_val'">gts.dll;%(DelayLoadDLLs)</DelayLoadDLLs>
       <GenerateDebugInformation>true</GenerateDebugInformation>
     </Link>
     <PostBuildEvent>
@@ -75,6 +90,21 @@
     <ClCompile Include="src\p4_0_soft_contact.cpp">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='p4_0_soft_contact'">true</ExcludedFromBuild>
     </ClCompile>
+    <ClCompile Include="src\p4_0_ai_staircase.cpp">
+      <ExcludedFromBuild Condition="'$(EntryPoint)'!='p4_0_ai_staircase'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="src\p4_0_dynamic_timing.cpp">
+      <ExcludedFromBuild Condition="'$(EntryPoint)'!='p4_0_dynamic_timing'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="src\p4_0_hard_spring_probe.cpp">
+      <ExcludedFromBuild Condition="'$(EntryPoint)'!='p4_0_hard_spring_probe'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="src\p4_1_loaded_dev.cpp">
+      <ExcludedFromBuild Condition="'$(EntryPoint)'!='p4_1_loaded_dev'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="src\p4_3_independent_val.cpp">
+      <ExcludedFromBuild Condition="'$(EntryPoint)'!='p4_3_independent_val'">true</ExcludedFromBuild>
+    </ClCompile>
     <ClCompile Include="src\a0_force_capture.cpp">
       <ExcludedFromBuild Condition="'$(EntryPoint)'!='a0_force_capture'">true</ExcludedFromBuild>
     </ClCompile>
@@ -86,7 +116,7 @@
     <None Include="README.md" />
   </ItemGroup>
   <Target Name="ValidateEntryPoint" BeforeTargets="PrepareForBuild"
-          Condition="'$(EntryPoint)'!='a0_force_capture' And '$(EntryPoint)'!='a0_force_guard' And '$(EntryPoint)'!='a0_open_loop_observer' And '$(EntryPoint)'!='a0_open_loop_handover' And '$(EntryPoint)'!='p4_0_soft_contact'">
+          Condition="'$(EntryPoint)'!='a0_force_capture' And '$(EntryPoint)'!='a0_force_guard' And '$(EntryPoint)'!='a0_open_loop_observer' And '$(EntryPoint)'!='a0_open_loop_handover' And '$(EntryPoint)'!='p4_0_soft_contact' And '$(EntryPoint)'!='p4_0_ai_staircase' And '$(EntryPoint)'!='p4_0_dynamic_timing' And '$(EntryPoint)'!='p4_0_hard_spring_probe' And '$(EntryPoint)'!='p4_1_loaded_dev' And '$(EntryPoint)'!='p4_3_independent_val'">
     <Error Text="Unknown EntryPoint: $(EntryPoint)" />
   </Target>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

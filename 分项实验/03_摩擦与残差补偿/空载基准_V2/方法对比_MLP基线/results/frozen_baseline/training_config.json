@@ -1,0 +1,102 @@
+{
+  "model_id": "V2-MLP-BASELINE-v2",
+  "seal_sha256": "0b222aabb847e384e6cb6eb0253cda73889dce1b1e12ec553c3185b6998c8587",
+  "train_trials": 230,
+  "source_sha256": "ac67fdb1418b83128e5b9c8beb9f0df1b8f3b2971283a9482b5ca7f155d63e50",
+  "protocol_sha256": "33ece214f4b1f4684fcce9a8a64387c9b3d7d0129079a70697b1f6cf72c456c1",
+  "script_sha256": "324dd16515cc37a60cca0f811480be0d800e9f3b371fc3a6af1df62429d9bc24",
+  "sealed_model_sha256": "38724712ab5fbf289bf3082c33d92ba7436bbfeaa2deacc9e829fe4c7af8c954",
+  "model_sha256": "737209f4811bf8b0ea6c5458a345d4c266428f039d5a6041308e6541a8fc83a8",
+  "development_sessions": {
+    "S1": {
+      "actual_session_id": "S1-20261202T143059-487c4419",
+      "trials": 58,
+      "accepted_sha256": "bb212a323cef15ff35716e0544a2dc6715581a0cf32f6bb1ddb597412b21f038"
+    },
+    "S2": {
+      "actual_session_id": "S2-20261202T170413-fe46301c",
+      "trials": 58,
+      "accepted_sha256": "98eec91053b982650a31914ef4861f29249fc7ea90552ffaa4b7ca7594141773"
+    },
+    "S3": {
+      "actual_session_id": "S3-20261202T192709-6e291c92",
+      "trials": 57,
+      "accepted_sha256": "6e6e382d4a3be6c6b0ccab70d3966328ed09e88ace5152e33cda70400df21b0d"
+    },
+    "S4": {
+      "actual_session_id": "S4-20261202T202426-f0a86db8",
+      "trials": 57,
+      "accepted_sha256": "1784b553e0acef32ecf17a710dd5323ba419ac0b9e170daf46bdbeb068334f98"
+    }
+  },
+  "features": [
+    "position_pulse",
+    "velocity_pulse_s",
+    "speed_pulse_s",
+    "acceleration_pulse_s2",
+    "direction_memory",
+    "smooth_moving",
+    "log1p_causal_hold_s",
+    "peak_speed_pulse_s"
+  ],
+  "architecture": [
+    8,
+    64,
+    32,
+    1
+  ],
+  "activation": "tanh",
+  "optimizer": "Adam",
+  "training_loss": "phase/trial balanced MSE on standardized residual + L2/2 on weights only",
+  "phase_weighting": "Loading, Arrival, Hold equal mass; equal trial mass within each phase",
+  "phase_mass": {
+    "S1_S3": {
+      "Arrival": 0.3333333333333333,
+      "Hold": 0.33333333333333337,
+      "Loading": 0.3333333333333333
+    },
+    "S4": {
+      "Arrival": 0.33333333333333337,
+      "Hold": 0.33333333333333337,
+      "Loading": 0.3333333333333333
+    },
+    "S1_S4": {
+      "Arrival": 0.33333333333333337,
+      "Hold": 0.33333333333333337,
+      "Loading": 0.33333333333333337
+    }
+  },
+  "encoder_states": "5 ms grid; x0 padding; v 25 ms backward and a 15 ms spaced backward second difference",
+  "stop_feature": "consecutive <=500 pulse/s bins times 5 ms from first row; >500 resets",
+  "training_mask": "fit_valid",
+  "early_stopping": "minimum S4 phase/trial balanced RMSE over fit_valid, earliest tie",
+  "s4_results": [
+    {
+      "seed": 42,
+      "epoch": 33,
+      "rmse_raw": 8.925753994370204
+    },
+    {
+      "seed": 43,
+      "epoch": 32,
+      "rmse_raw": 8.869305259389453
+    },
+    {
+      "seed": 44,
+      "epoch": 26,
+      "rmse_raw": 8.853834307733438
+    }
+  ],
+  "selected_seed": 43,
+  "seed_rule": "middle S4 RMSE among three seeds; ascending seed breaks equal-RMSE ties",
+  "lr": 0.001,
+  "batch": 512,
+  "l2": 0.0001,
+  "patience": 10,
+  "max_epochs": 80,
+  "numpy": "2.3.5",
+  "label": "current_raw - R0_encoder",
+  "development_open_rows": 127861,
+  "validation_rows": 40158,
+  "final_train_rows": 168019
+}

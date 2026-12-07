@@ -1,0 +1,36 @@
+{
+  "tau_anchor_s": 0.25,
+  "seal_sha256": "0b222aabb847e384e6cb6eb0253cda73889dce1b1e12ec553c3185b6998c8587",
+  "seed": 43,
+  "baseline_weights_sha256": "737209f4811bf8b0ea6c5458a345d4c266428f039d5a6041308e6541a8fc83a8",
+  "baseline_training_config_sha256": "7d48a40c930ab615d922935967696e8508ec4e97a610ff0b042a4e71ddf5a5e4",
+  "baseline_evaluation_provenance_sha256": "196fdb698442fe8e9bcf220d2c7b08bac326c59a309d227c0593e2abb61fc77f",
+  "source_sha256": {
+    "S5_full_replay.csv.gz": "a350586d6f99f6bb1c945c5560f30415d2ce35deff10474f4e056f5664261e8d",
+    "predictions_5ms.csv.gz": "0d520c5b380851084b87bb9373f0c7df9b14e481ff1fe3c20d37e6018b70a653"
+  },
+  "manifests": {
+    "S5": {
+      "actual_session_id": "S5-20261203T093604-e815b6e1",
+      "trials": 40,
+      "accepted_sha256": "93002d81e9b17ada5e99a3bf24f27865262cb199b2d06cbed14763afffb0e4c1"
+    },
+    "B1": {
+      "actual_session_id": "B1-20261203T143731-c588dc93",
+      "trials": 45,
+      "accepted_sha256": "30f3407d0bfa7260236b5aec07982a4451151f31ed03e26ba0634b9364a5558a"
+    },
+    "B2": {
+      "actual_session_id": "B2-20261203T153412-0468aa88",
+      "trials": 45,
+      "accepted_sha256": "5eeb26e025d8af32cc19cb5a728fa46817fd464e34e158a186affba6537f4a34"
+    }
+  },
+  "gate": "frozen V2 fused speed, cruise, strict reference/speed, known history",
+  "reset": "per actual session and launch; latch reset each trial; earlier accepted E negative trials in chronology",
+  "retrospective": true,
+  "replayed_trials": 130,
+  "scored_trials": 117,
+  "formal_v2_prediction_reproduction_max_raw": 1.7053025658242404e-13,
+  "formal_v2_bias_reproduction_max_raw": 1.7763568394002505e-14
+}
